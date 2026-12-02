@@ -141,7 +141,7 @@ export function buildVisitMessage(
   const time = now.toLocaleString('de-DE', { timeZone: 'Europe/Berlin' });
 
   const lines = [
-    `${report.hot ? '🔥' : '👀'} labrity.com${report.part === 'more' ? ' (продолжение визита)' : ''}`,
+    `${report.hot ? '🔥' : '👀'} Визит на сайте labrity.com${report.part === 'more' ? ' (продолжение)' : ''}`,
     report.part === 'first'
       ? `Откуда: ${report.referrer || 'напрямую / неизвестно'}`
       : null,
