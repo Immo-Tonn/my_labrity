@@ -15,7 +15,7 @@
 | `https://www.labrity.com/`, `/en`, `robots.txt`, `sitemap.xml` с User-Agent Googlebot | 200 OK                                                                                     |
 | `robots.txt`                                                                          | `Allow: /`, указан Sitemap                                                                 |
 | `noindex` / `X-Robots-Tag` на боевом домене                                           | нет (запрет стоит только для `*.vercel.app`)                                               |
-| Sitemap                                                                               | корректный, после этого PR в нём 136 адресов (4 языка)                                     |
+| Sitemap                                                                               | корректный, после PR про Handwerker и Autowerkstatt в нём 144 адреса (4 языка)             |
 | `labrity.com` → `www.labrity.com`                                                     | **307 (временный)**, нужен постоянный                                                      |
 | Домен зарегистрирован                                                                 | 05.02.2026 (новому домену около 9,5 месяцев)                                               |
 | DNS-серверы                                                                           | `rzone.de` (Strato)                                                                        |
@@ -88,8 +88,8 @@
 ### 4.2. Sitemap
 
 1. **Sitemaps** → ввести `sitemap.xml` → Submit. Статус должен стать Success.
-2. Отправлять нужно **после merge и деплоя** этого PR, чтобы Google увидел 136
-   адресов, а не старые 116. Повторно отправить через 2 недели.
+2. Отправлять нужно **после merge и деплоя** этого PR, чтобы Google увидел 144
+   адреса, а не старые 116. Повторно отправить через 2 недели.
 
 ### 4.3. Индексация ключевых страниц (после merge)
 
@@ -124,6 +124,13 @@ https://www.labrity.com/website-relaunch
 https://www.labrity.com/landingpage-erstellen-lassen
 https://www.labrity.com/blog
 https://www.labrity.com/contact
+```
+
+День 3 (две новые страницы из PR про Handwerker и Autowerkstatt):
+
+```
+https://www.labrity.com/website-fuer-handwerker
+https://www.labrity.com/website-fuer-autowerkstatt
 ```
 
 Дальше можно по списку из `Labrity-Google-Reindex-Instruction.pdf`. Остальное
@@ -177,7 +184,7 @@ curl -s https://www.labrity.com/sitemap.xml | grep -c "<loc>"
 BASE_URL=https://www.labrity.com npm run seo:smoke
 ```
 
-Ожидание: `308`, `136`, «All checks passed».
+Ожидание: `308`, `144`, «All checks passed».
 
 ## 7. Порядок действий (коротко)
 

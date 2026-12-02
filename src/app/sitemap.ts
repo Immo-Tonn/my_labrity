@@ -62,6 +62,16 @@ const PAGES: {
     priority: 0.8,
   },
   {
+    path: '/website-fuer-handwerker',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    path: '/website-fuer-autowerkstatt',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
     path: '/landingpage-erstellen-lassen',
     changeFrequency: 'weekly',
     priority: 0.9,
