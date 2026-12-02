@@ -73,6 +73,18 @@
       "description": "An accommodation presence with floor plans, location, equipment and a simple enquiry.",
       "href": "/website-fuer-apartments",
       "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for tradespeople",
+      "description": "A presence for painters, renovation, clearance and removals, with trade, region and direct enquiry.",
+      "href": "/website-fuer-handwerker",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for a car garage",
+      "description": "A garage presence with clear services, honest costs and a quick booking request.",
+      "href": "/website-fuer-autowerkstatt",
+      "linkLabel": "Learn more"
     }
   ],
   "description": "We work with businesses across North Rhine-Westphalia and beyond.",

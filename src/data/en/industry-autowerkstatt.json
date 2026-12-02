@@ -1,0 +1,165 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Website for a Car Garage in Münster | Labrity",
+    "description": "Websites for car garages and auto repair shops in Münster: clear services, honest costs, quick booking. Concept example: Kfz-Werkstatt."
+  },
+  "hero": {
+    "kicker": "Website for a car garage in Münster",
+    "title": "A garage website in Münster that builds trust before anyone picks up the phone.",
+    "description": "For auto repair shops, master garages and independent workshops: services, process and costs explained clearly, and a booking path that works in seconds on mobile."
+  },
+  "imageAlt": "Kfz-Werkstatt concept project from the Labrity portfolio: home page of a garage website with a large headline and a booking button",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What a garage website has to do.",
+    "description": "People looking for a garage fear one thing above all: a nasty surprise on the bill. The page has to show what is done, how the work is done and how to get an appointment quickly.",
+    "items": [
+      {
+        "title": "Services clearly explained",
+        "description": "Inspection, repair, diagnostics, MOT, brakes, tyres: each service described on its own, without jargon."
+      },
+      {
+        "title": "Costs explained honestly",
+        "description": "A visible process with a cost estimate before the repair takes away the fear of the bill."
+      },
+      {
+        "title": "Findable in Münster",
+        "description": "Trade, city and services sit at the top of the page, with a clean foundation for local search."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Kfz-Werkstatt: an example project from our portfolio.",
+    "description": "Kfz-Werkstatt is an example project that we built as a concept to show how a garage can present itself clearly and credibly. It is not a client project. Company name and contact details are placeholders.",
+    "facts": [
+      {
+        "title": "A process in six steps",
+        "description": "From booking to hand-over, with a cost estimate before every repair."
+      },
+      {
+        "title": "Guides and small helpers",
+        "description": "Articles and an MOT sticker calculator answer questions drivers ask Google."
+      },
+      {
+        "title": "Booking in seconds",
+        "description": "By form or WhatsApp, plus notes for emergencies when the car breaks down."
+      }
+    ],
+    "button": "View Kfz-Werkstatt",
+    "note": "Example project. Reviews and proof are deliberately left empty instead of inventing anything."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for a garage website.",
+    "description": "Which building blocks you need depends on your business. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Home page with a path to booking",
+        "description": "Trade, city, phone number and booking button on the first screen."
+      },
+      {
+        "title": "Service pages",
+        "description": "Each service explained on its own, clear for drivers and good for search."
+      },
+      {
+        "title": "Process and costs",
+        "description": "How a job works and when you receive the cost estimate."
+      },
+      {
+        "title": "Guides",
+        "description": "Answers to common questions about MOT, tyres, brakes and servicing."
+      },
+      {
+        "title": "Booking request",
+        "description": "Form or WhatsApp, reachable on mobile without detours."
+      },
+      {
+        "title": "Technology and visibility",
+        "description": "Fast pages, local foundations for search and room for genuine reviews."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Trust, not promises.",
+    "description": "A garage website convinces through clear services and honest costs, not big words. Reviews and proof belong on the page only if they are real. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Is it just about a single campaign or offer?",
+        "linkLabel": "More on Landing page creation",
+        "href": "/landingpage-erstellen-lassen"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "How much does a website for a car garage cost?",
+        "answer": "It depends on the scope: number of pages, guides, languages and the features you want. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+      },
+      {
+        "question": "Do you build websites for garages in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for auto repair businesses in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      },
+      {
+        "question": "Is Kfz-Werkstatt a real client project?",
+        "answer": "No. Kfz-Werkstatt is an example project that we built as a concept to show our work on a garage topic. Concept projects are labelled as such in the portfolio."
+      },
+      {
+        "question": "Can customers request an appointment online?",
+        "answer": "In the concept, appointments are requested by form or WhatsApp. A booking system with a calendar is possible as an extension; we discuss what suits your garage."
+      },
+      {
+        "question": "What material do I need to get started?",
+        "answer": "Ideally photos of the garage and the team, the list of services, opening hours and contact details. If something is missing, we clarify in a conversation how to proceed."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  }
+}

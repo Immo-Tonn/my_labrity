@@ -1,0 +1,165 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Handwerker in Münster | Labrity",
+    "description": "Websites für Handwerker, Maler, Entrümpelung und Umzug in Münster: Leistungen, Einsatzgebiet, Anfrage. Mit Konzeptbeispiel Entrümpelung, Maler & Umzug."
+  },
+  "hero": {
+    "kicker": "Website für Handwerker in Münster",
+    "title": "Maler, Renovierung, Entrümpelung und Umzug: alles aus einer Hand zeigen.",
+    "description": "Wer renovieren, ausziehen oder eine Wohnung auflösen muss, sucht einen Betrieb, der alles übernimmt. Die Seite zeigt Gewerk, Region und Leistungen sofort und führt auf dem Handy direkt zur Anfrage."
+  },
+  "imageAlt": "Konzeptprojekt Entrümpelung, Maler & Umzug aus dem Labrity Portfolio: Startseite einer Handwerker-Website mit großer Überschrift und Anfrage-Button",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Was eine Handwerker-Website leisten muss.",
+    "description": "Kunden vergleichen schnell. Sie wollen sehen, ob Sie ihr Gewerk anbieten, ob Sie in ihrer Region arbeiten und wie sie ein Angebot bekommen.",
+    "items": [
+      {
+        "title": "Gewerk und Region sofort sichtbar",
+        "description": "Maler, Boden, Trockenbau, Bad, Entrümpelung oder Umzug: Leistungen und Einsatzgebiet stehen im ersten Bildschirm."
+      },
+      {
+        "title": "Anfrage ohne Umwege",
+        "description": "Klickbare Telefonnummer, Formular oder WhatsApp, auf dem Handy mit einem Tipp erreichbar."
+      },
+      {
+        "title": "Auffindbar in Münster",
+        "description": "Regionale Begriffe auf den Leistungsseiten und saubere Grundlagen für die lokale Suche."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "Entrümpelung, Maler & Umzug: ein Beispielprojekt aus unserem Portfolio.",
+    "description": "Entrümpelung, Maler & Umzug ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um zu zeigen, wie ein Betrieb mit mehreren Leistungen verständlich und anfragestark auftreten kann. Es ist kein Kundenprojekt. Firmenname und Kontaktdaten sind Platzhalter.",
+    "facts": [
+      {
+        "title": "Sechs Leistungen einzeln erklärt",
+        "description": "Entrümpelung, Malerarbeiten, Laminat, Trockenbau, Bad und Umzugshilfe."
+      },
+      {
+        "title": "Ablauf, FAQ und Ratgeber",
+        "description": "Ablauf in vier Schritten, häufige Fragen und Ratgeberseiten rund um Auszug und Renovierung."
+      },
+      {
+        "title": "Anfrage per Formular oder WhatsApp",
+        "description": "Dazu wählbare Farbthemen als Demo, in vier Sprachen."
+      }
+    ],
+    "button": "Entrümpelung, Maler & Umzug ansehen",
+    "note": "Beispielprojekt. Alle Inhalte dienen ausschließlich der Konzeptdarstellung."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Bausteine für eine Handwerker-Website.",
+    "description": "Welche Bausteine Sie brauchen, hängt von Ihrem Betrieb ab. Das ist eine Auswahl, kein festes Paket.",
+    "items": [
+      {
+        "title": "Startseite mit Gewerk und Region",
+        "description": "Ein Einstieg, der sofort zeigt, was Sie tun und wo Sie arbeiten."
+      },
+      {
+        "title": "Leistungsseiten",
+        "description": "Jede Leistung einzeln erklärt, verständlich für Kunden und gut für die Suche."
+      },
+      {
+        "title": "Referenzen statt Stockfotos",
+        "description": "Eigene Projektfotos mit kurzer Beschreibung und Region, wenn Sie welche haben."
+      },
+      {
+        "title": "Ablauf und Einsatzgebiet",
+        "description": "Wie ein Auftrag abläuft und in welchen Orten Sie arbeiten."
+      },
+      {
+        "title": "Anfrage",
+        "description": "Telefon, Formular oder WhatsApp, auf dem Handy ohne Umwege."
+      },
+      {
+        "title": "Technik und Sichtbarkeit",
+        "description": "Schnelle Seiten, lokale Grundlagen für die Suche und Platz für echte Bewertungen."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Zeigen, was Sie können.",
+    "description": "Eine gute Handwerker-Website lebt von echten Arbeiten, klaren Leistungen und einem sichtbaren Kontakt. Erfundene Bewertungen oder Referenzen gehören nicht dazu. Und: Platzierungen bei Google kann niemand seriös zusichern."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Vielleicht passt eine dieser Seiten besser.",
+    "items": [
+      {
+        "label": "Es geht nur um eine einzelne Aktion oder ein Angebot?",
+        "linkLabel": "Mehr zu Landingpage erstellen lassen",
+        "href": "/landingpage-erstellen-lassen"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Was Sie vorher wissen möchten.",
+    "items": [
+      {
+        "question": "Wie viel kostet eine Website für Handwerker?",
+        "answer": "Das hängt vom Umfang ab: Anzahl der Seiten, Fotos, Sprachen und gewünschte Funktionen. Eine Orientierung geben unsere Pakete und Preise. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch, ohne Verpflichtung."
+      },
+      {
+        "question": "Erstellen Sie Websites für Handwerksbetriebe in Münster und Umgebung?",
+        "answer": "Ja. Wir erstellen Websites für Maler, Renovierungs- und Umzugsbetriebe in Münster, im Münsterland und in ganz Deutschland. Abstimmung und Umsetzung laufen bequem online."
+      },
+      {
+        "question": "Ist Entrümpelung, Maler & Umzug ein echtes Kundenprojekt?",
+        "answer": "Nein. Es ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um unsere Arbeit an einem Handwerksthema zu zeigen. Konzeptprojekte sind im Portfolio entsprechend gekennzeichnet."
+      },
+      {
+        "question": "Kann ich meine Leistungen auf einzelnen Seiten darstellen?",
+        "answer": "Ja. Jede Leistung, zum Beispiel Malerarbeiten oder Entrümpelung, kann eine eigene Seite bekommen. Das hilft Kunden bei der Orientierung und der Suche."
+      },
+      {
+        "question": "Welches Material brauche ich für den Start?",
+        "answer": "Idealerweise Fotos Ihrer Arbeiten, die Leistungsliste, Einsatzgebiet und Kontaktdaten. Ist noch nicht alles vorhanden, klären wir im Gespräch, wie wir vorgehen."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Mehr dazu im Blog.",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Betrieb verdient einen starken Auftritt.",
+    "description": "Erzählen Sie uns kurz von Ihrem Betrieb und Ihrem Vorhaben. Wir melden uns mit einer ehrlichen Einschätzung.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  }
+}

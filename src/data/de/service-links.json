@@ -73,6 +73,18 @@
       "description": "Unterkunfts-Auftritt mit Grundrissen, Lage, Ausstattung und einfacher Anfrage.",
       "href": "/website-fuer-apartments",
       "linkLabel": "Mehr erfahren"
+    },
+    {
+      "title": "Website für Handwerker",
+      "description": "Auftritt für Maler, Renovierung, Entrümpelung und Umzug mit Gewerk, Region und direkter Anfrage.",
+      "href": "/website-fuer-handwerker",
+      "linkLabel": "Mehr erfahren"
+    },
+    {
+      "title": "Website für Autowerkstatt",
+      "description": "Werkstatt-Auftritt mit klaren Leistungen, ehrlichen Kosten und schneller Terminanfrage.",
+      "href": "/website-fuer-autowerkstatt",
+      "linkLabel": "Mehr erfahren"
     }
   ],
   "description": "Wir arbeiten mit Unternehmen im gesamten Nordrhein-Westfalen und darüber hinaus zusammen.",

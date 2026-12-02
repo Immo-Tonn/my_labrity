@@ -1,0 +1,165 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Website for Tradespeople in Münster | Labrity",
+    "description": "Websites for tradespeople, painters, clearance and removals in Münster: services, area and enquiry made clear. Concept example: Clearance, Painting & Removals."
+  },
+  "hero": {
+    "kicker": "Website for tradespeople in Münster",
+    "title": "Painting, renovation, clearance and removals: show everything from one source.",
+    "description": "Anyone who has to renovate, move out or clear a flat looks for a business that takes care of everything. The page shows trade, region and services at once and leads straight to an enquiry on mobile."
+  },
+  "imageAlt": "Clearance, Painting & Removals concept project from the Labrity portfolio: home page of a tradespeople website with a large headline and an enquiry button",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What a tradesperson's website has to do.",
+    "description": "Customers compare quickly. They want to see whether you offer their trade, whether you work in their region and how to get a quote.",
+    "items": [
+      {
+        "title": "Trade and region at a glance",
+        "description": "Painting, flooring, drywall, bathrooms, clearance or removals: services and area are on the first screen."
+      },
+      {
+        "title": "Enquiry without detours",
+        "description": "A tappable phone number, a form or WhatsApp, reachable on mobile with one tap."
+      },
+      {
+        "title": "Findable in Münster",
+        "description": "Regional terms on the service pages and a clean foundation for local search."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Clearance, Painting & Removals: an example project from our portfolio.",
+    "description": "Clearance, Painting & Removals is an example project that we built as a concept to show how a business with several services can present itself clearly and drive enquiries. It is not a client project. Company name and contact details are placeholders.",
+    "facts": [
+      {
+        "title": "Six services explained one by one",
+        "description": "Clearance, painting, laminate, drywall, bathrooms and removal help."
+      },
+      {
+        "title": "Process, FAQ and guides",
+        "description": "A four-step process, common questions and guide pages about moving out and renovation."
+      },
+      {
+        "title": "Enquiry by form or WhatsApp",
+        "description": "Plus selectable colour themes as a demo, in four languages."
+      }
+    ],
+    "button": "View Entrümpelung, Maler & Umzug",
+    "note": "Example project. All content serves only to present the concept."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for a tradesperson's website.",
+    "description": "Which building blocks you need depends on your business. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Home page with trade and region",
+        "description": "An opening that shows at once what you do and where you work."
+      },
+      {
+        "title": "Service pages",
+        "description": "Each service explained on its own, clear for customers and good for search."
+      },
+      {
+        "title": "References instead of stock photos",
+        "description": "Your own project photos with a short description and region, if you have them."
+      },
+      {
+        "title": "Process and service area",
+        "description": "How a job works and which places you cover."
+      },
+      {
+        "title": "Enquiry",
+        "description": "Phone, form or WhatsApp, on mobile without detours."
+      },
+      {
+        "title": "Technology and visibility",
+        "description": "Fast pages, local foundations for search and room for genuine reviews."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Show what you can do.",
+    "description": "A good tradesperson's website lives on real work, clear services and a visible contact. Invented reviews or references do not belong on it. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Is it just about a single campaign or offer?",
+        "linkLabel": "More on Landing page creation",
+        "href": "/landingpage-erstellen-lassen"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "How much does a website for tradespeople cost?",
+        "answer": "It depends on the scope: number of pages, photos, languages and the features you want. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+      },
+      {
+        "question": "Do you build websites for trade businesses in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for painters, renovation and removal businesses in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      },
+      {
+        "question": "Is Clearance, Painting & Removals a real client project?",
+        "answer": "No. It is an example project that we built as a concept to show our work on a trades topic. Concept projects are labelled as such in the portfolio."
+      },
+      {
+        "question": "Can I present my services on separate pages?",
+        "answer": "Yes. Each service, such as painting or clearance, can have its own page. This helps customers find their way and helps search."
+      },
+      {
+        "question": "What material do I need to get started?",
+        "answer": "Ideally photos of your work, the list of services, your service area and contact details. If something is missing, we clarify in a conversation how to proceed."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  }
+}

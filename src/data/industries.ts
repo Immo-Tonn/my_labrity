@@ -68,6 +68,28 @@ export const INDUSTRIES = {
     demoHost: 'apartament-demo',
     demoLangs: ['de', 'en', 'ru'],
   },
+  autowerkstatt: {
+    path: '/website-fuer-autowerkstatt',
+    dataFile: 'industry-autowerkstatt',
+    image: {
+      src: '/images/projects/kfz-werkstatt.webp',
+      width: 1600,
+      height: 974,
+    },
+    demoHost: 'sto-werkstatt-demo',
+    demoLangs: ['de', 'en', 'ru', 'uk'],
+  },
+  handwerker: {
+    path: '/website-fuer-handwerker',
+    dataFile: 'industry-handwerker',
+    image: {
+      src: '/images/projects/renovierung-entruempelung.webp',
+      width: 1600,
+      height: 960,
+    },
+    demoHost: 'remont-rot',
+    demoLangs: ['de', 'en', 'ru'],
+  },
 } as const satisfies Record<string, IndustryConfig>;
 
 export type IndustrySlug = keyof typeof INDUSTRIES;

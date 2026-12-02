@@ -165,7 +165,9 @@
       "Apartament Demo": "Apartments & Unterkunft",
       "Billyard": "Freizeit & Billard",
       "Pizza & Döner": "Gastronomie",
-      "Hausarztpraxis Weber": "Gesundheit & Praxis"
+      "Hausarztpraxis Weber": "Gesundheit & Praxis",
+      "Entrümpelung, Maler & Umzug": "Handwerk & Renovierung",
+      "Kfz-Werkstatt": "Kfz & Werkstatt"
     },
     "blackSection": {
       "kicker": "In Entwicklung",
@@ -341,6 +343,26 @@
         "kind": "concept",
         "detailLabel": "Websites für Arztpraxen",
         "detailHref": "/website-fuer-arztpraxis"
+      },
+      {
+        "title": "Entrümpelung, Maler & Umzug",
+        "description": "Beispielprojekt: eine mehrsprachige Website für einen Betrieb, der Entrümpelung, Malerarbeiten, Boden, Trockenbau, Bad und Umzug aus einer Hand anbietet — mit Leistungsübersicht, Ablauf, FAQ, Ratgeber und Anfrage per WhatsApp.",
+        "imageVariant": "second",
+        "image": "/images/projects/renovierung-entruempelung.webp",
+        "href": "https://remont-rot.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Websites für Handwerker",
+        "detailHref": "/website-fuer-handwerker"
+      },
+      {
+        "title": "Kfz-Werkstatt",
+        "description": "Beispielprojekt: eine mehrsprachige Website für eine Kfz-Werkstatt — mit einzeln erklärten Leistungen, Ablauf in sechs Schritten, Kostenvoranschlag vor der Reparatur, Ratgeber mit HU-Plakette-Rechner und Terminanfrage per Formular oder WhatsApp.",
+        "imageVariant": "first",
+        "image": "/images/projects/kfz-werkstatt.webp",
+        "href": "https://sto-werkstatt-demo.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Websites für Autowerkstätten",
+        "detailHref": "/website-fuer-autowerkstatt"
       }
     ]
   },
