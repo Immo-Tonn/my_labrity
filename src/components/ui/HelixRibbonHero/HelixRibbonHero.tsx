@@ -1,6 +1,8 @@
 'use client';
 
 import * as React from 'react';
+import { createLiquidHeadline } from './liquidHeadline';
+import type { LiquidHeadline } from './liquidHeadline';
 
 /**
  * HelixRibbonHero — a portfolio hero on a flat colour field. The name lands
@@ -20,6 +22,10 @@ export type HelixProject = {
   src: string;
   /** Caption under the card in the closing grid. */
   title: string;
+  /** Custom tile content instead of the image. */
+  node?: React.ReactNode;
+  /** Show this tile on phones only. */
+  mobileOnly?: boolean;
 };
 
 export interface HelixRibbonHeroProps {
@@ -39,6 +45,8 @@ export interface HelixRibbonHeroProps {
   gallery?: HelixProject[];
   /** Closing-row columns on wide screens (default 3). */
   gridCols?: number;
+  /** closing grid: tiles fly in scattered, then merge into one photo */
+  mosaic?: boolean;
   /** Closing-row tile width / height (default 1.5). */
   tileRatio?: number;
   /** Decorative layer behind everything; fades out as the closing row arrives. */
@@ -64,6 +72,8 @@ export interface HelixRibbonHeroProps {
   headlineTransform?: string;
   /** CSS letter-spacing of the headline. */
   headlineTracking?: string;
+  /** glass (transparent, iridescent) headline letters */
+  headlineGlass?: boolean;
   /** Where the pinned stage sticks, e.g. under a fixed header. */
   stickyTop?: string;
   /** Show the component's own top bar (off when the site already has a header). */
@@ -123,6 +133,16 @@ export const PHASE = {
 };
 
 /** Cards per helix turn, and the turn's rise in card heights. */
+/** Mosaic scatter per tile: x and y factors and tilt in degrees. */
+const MOSAIC_JIT = [
+  [-1, -0.7, -6],
+  [0.6, -1, 5],
+  [1, -0.6, -4],
+  [-0.8, 0.9, 5],
+  [0.5, 1, -6],
+  [1, 0.8, 4],
+];
+
 export const HELIX = {
   perTurn: 7,
   slices: 4,
@@ -189,6 +209,11 @@ const CSS = [
   '.hrh-slice{position:absolute;left:0;top:0;transform-origin:0 0;background-repeat:no-repeat;backface-visibility:hidden}',
   '.hrh-line{position:absolute;left:0;top:0;white-space:nowrap;font-family:var(--hrh-head);font-weight:var(--hrh-hw,400);line-height:1;letter-spacing:var(--hrh-ls,-0.005em);text-transform:var(--hrh-tt,uppercase)}',
   '.hrh-ch{display:inline-block}',
+  '.hrh-glass .hrh-ch{color:#fff}',
+  '.hrh-glass .hrh-line{filter:url(#hrh-liquid)}',
+  '.hrh-liq{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:0}',
+  '.hrh-root[data-ready=true][data-liquid=on] .hrh-liq{opacity:1;transition:opacity .9s ease .3s}',
+  '.hrh-root[data-liquid=on] .hrh-line{opacity:0!important;filter:none}',
   '.hrh-port{position:absolute;left:0;top:0;overflow:hidden;background:#1c1c1c}',
   '.hrh-root:not([data-ready=true]) .hrh-view,.hrh-root:not([data-ready=true]) .hrh-count,.hrh-root:not([data-ready=true]) .hrh-fade{visibility:hidden}',
   '.hrh-root[data-ready=true] .hrh-ch{animation:hrh-rise .7s cubic-bezier(.2,.75,.2,1) both}',
@@ -201,13 +226,15 @@ const CSS = [
   '.hrh-links{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:.7em;white-space:nowrap}',
   '.hrh-links span{opacity:.75}',
   '.hrh-foot{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:var(--hrh-g)}',
-  '.hrh-bio{margin:0;max-width:24em;font-size:clamp(14px,1.3vw,19px);font-weight:600;line-height:1.22;letter-spacing:-0.01em}',
+  '@media (max-width:767px){.hrh-foot{flex-direction:column;align-items:flex-start;gap:14px}.hrh-bio{margin-left:0!important;max-width:none!important;padding-right:64px}.hrh-foot>div{margin-right:0!important}}',
+  '.hrh-bio{margin:0 0 0 clamp(0px,9vw,150px);max-width:24em;font-size:clamp(14px,1.3vw,19px);font-weight:600;line-height:1.22;letter-spacing:-0.01em}',
   '.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-grid{position:absolute;inset:0;z-index:5;pointer-events:none}',
   '.hrh-card{position:absolute;left:0;top:0;opacity:0}',
   '.hrh-card-img{position:relative;overflow:hidden;background:#eee}',
-  '.hrh-card-img img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}',
+  '.hrh-card-img a{pointer-events:auto}',
+  '.hrh-card-img img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}',
   '.hrh-cap{display:flex;justify-content:space-between;padding-top:10px;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;line-height:1}',
   '@keyframes hrh-rise{from{transform:translateY(60%);filter:blur(12px);opacity:0}60%{opacity:1}to{transform:none;filter:blur(0);opacity:1}}',
   '@keyframes hrh-port{from{clip-path:inset(0 0 100% 0);filter:blur(8px)}to{clip-path:inset(0 0 0 0);filter:blur(0)}}',
@@ -236,6 +263,7 @@ export default function HelixRibbonHero({
   projects = DEFAULT_PROJECTS,
   gallery,
   gridCols = 3,
+  mosaic = false,
   tileRatio = 1.5,
   backdrop,
   brand = 'Kedhareswer',
@@ -252,6 +280,7 @@ export default function HelixRibbonHero({
   headlineWeight = 400,
   headlineTransform = 'uppercase',
   headlineTracking = '-0.005em',
+  headlineGlass = false,
   stickyTop = '0px',
   showNav = true,
   actions,
@@ -269,6 +298,7 @@ export default function HelixRibbonHero({
   const footRef = React.useRef(null as HTMLDivElement | null);
   const gridRef = React.useRef(null as HTMLDivElement | null);
   const bgRef = React.useRef(null as HTMLDivElement | null);
+  const liqRef = React.useRef(null as HTMLCanvasElement | null);
   // The ribbon's lower end leaves the screen last, while the grid lands, so
   // the grid's six sit at its upper end and are gone before their tiles arrive.
   const ribbon = projects.slice().reverse();
@@ -332,6 +362,13 @@ export default function HelixRibbonHero({
     const cards = Array.from(grid.children) as HTMLDivElement[];
     const n = ribbon.length;
     const S = HELIX.slices;
+    const liq: LiquidHeadline | null =
+      headlineGlass && liqRef.current
+        ? createLiquidHeadline(liqRef.current)
+        : null;
+    if (liq) root.setAttribute('data-liquid', 'on');
+    let liqWordLine: number[] = [0, 1];
+    let liqT0 = 0;
 
     // ---- layout, redone on resize and when the fonts land ----
     const L = {
@@ -439,12 +476,12 @@ export default function HelixRibbonHero({
       const o2 = lead1 ? lead1.offsetWidth / 100 : 0.5;
       const pw = 0;
       const gap = 0;
-      const lg = cap * 0.1;
+      const lg = cap * 0.24;
       const bw = Math.max(w1 / 100 + gap + pw, o2 + w2 / 100);
       const bh = cap * 2 + lg;
       const f = Math.min(
-        ((mobile ? 0.94 : 0.9) * W) / bw,
-        ((mobile ? 0.4 : 0.56) * H) / bh,
+        ((mobile ? 0.94 : 0.98) * W) / bw,
+        ((mobile ? 0.4 : 0.8) * H) / bh,
       );
       const capH = cap * f;
       const left = -(bw * f) / 2 + (mobile ? 0 : W * 0.015);
@@ -458,6 +495,88 @@ export default function HelixRibbonHero({
       place(l2, left + o2 * f, topY + capH + lg * f);
       L.l1x = left;
       L.l2x = left + o2 * f;
+      if (liq) {
+        const em = parseFloat(headlineTracking);
+        const spacing = headlineTracking.trim().endsWith('em')
+          ? em * f
+          : em || 0;
+        const font =
+          headlineWeight + ' ' + f + 'px ' + resolveFont(root, headlineFont);
+        const mk = (
+          chars: string[],
+          x: number,
+          wUnits: number,
+          capTopY: number,
+        ) => ({
+          chars,
+          font,
+          size: f,
+          spacing,
+          spaceW: 0.12 * f,
+          x: W / 2 + x,
+          y: H / 2 + (capTopY - base * f + capH),
+          width: wUnits * f + 20,
+          baseline: base * f,
+        });
+        // one quad per word, so the words can fly in separately
+        const mctx = document.createElement('canvas').getContext('2d');
+        if (mctx) mctx.font = font;
+        const split = (
+          chars: string[],
+          x: number,
+          wUnits: number,
+          capTopY: number,
+          lineIdx: number,
+        ) => {
+          const whole = mk(chars, x, wUnits, capTopY);
+          const words: { chars: string[]; x: number; w: number }[] = [];
+          let cx = 0;
+          let cur: string[] = [];
+          let cx0 = 0;
+          const flush = () => {
+            if (cur.length)
+              words.push({ chars: cur, x: cx0, w: cx - cx0 - spacing });
+            cur = [];
+          };
+          for (const c of chars) {
+            if (c === ' ') {
+              flush();
+              cx += 0.12 * f + spacing;
+              cx0 = cx;
+              continue;
+            }
+            if (!cur.length) cx0 = cx;
+            cur.push(c);
+            cx += (mctx ? mctx.measureText(c).width : f * 0.6) + spacing;
+          }
+          flush();
+          return words.map(w => ({
+            ...whole,
+            chars: w.chars,
+            x: whole.x + w.x,
+            width: w.w + 20,
+            lineIdx,
+          }));
+        };
+        const words = [
+          ...split(
+            Array.from(firstWord + ' ' + restWords.trimStart()),
+            left,
+            w1 / 100,
+            topY,
+            0,
+          ),
+          ...split(
+            Array.from(name),
+            left + o2 * f,
+            w2 / 100,
+            topY + capH + lg * f,
+            1,
+          ),
+        ];
+        liqWordLine = words.map(w => w.lineIdx);
+        liq.setLines(words, W, H);
+      }
       port.style.display = 'none';
       port.style.width = px((pw * f) / s);
       port.style.height = px(capH / s);
@@ -475,29 +594,39 @@ export default function HelixRibbonHero({
       }
 
       // grid
-      const cols = mobile ? 2 : gridCols;
-      const gx = mobile ? 12 : Math.round(g * 0.9);
-      const gy = mobile ? 22 : Math.round(g * 1.2);
+      const cols = mosaic ? 3 : mobile ? 2 : gridCols;
+      const gx = mosaic ? 0 : mobile ? 12 : Math.round(g * 0.9);
+      const gy = mosaic ? 0 : mobile ? 22 : Math.round(g * 1.2);
       const navEl = stage.querySelector('.hrh-nav') as HTMLElement | null;
       const navH = navEl ? navEl.offsetHeight : 0;
       L.cols = cols;
+      L.top = navH + (mobile ? 12 : g * 0.6);
       L.tw = (W - 2 * g - (cols - 1) * gx) / cols;
       L.th = L.tw / (mobile ? 1.25 : tileRatio);
-      const capRow = 22;
-      const rows = Math.ceil(tiles.length / cols);
+      let ox = g;
+      if (mosaic) {
+        // one seamless photo, centred, fitted to what is left of the screen
+        L.tw = Math.floor(((W - 2 * g) * (mobile ? 1 : 0.9)) / cols);
+        const room = H - L.top - g;
+        L.th = Math.floor(Math.min(room / 2, mobile ? L.tw * 1.5 : room));
+        ox = Math.round((W - L.tw * cols) / 2);
+      }
+      const capRow = mosaic ? 0 : 22;
+      const shown = tiles.filter(t => mobile || !t.mobileOnly).length;
+      const rows = Math.ceil(shown / cols);
       L.gridH = rows * (L.th + capRow) + (rows - 1) * gy;
-      L.top = navH + (mobile ? 12 : g * 0.6);
       L.slot = tiles.map((_, i) => ({
-        x: g + (i % cols) * (L.tw + gx),
+        x: ox + (i % cols) * (L.tw + gx),
         y: Math.floor(i / cols) * (L.th + capRow + gy),
       }));
-      cards.forEach(c => {
+      cards.forEach((c, ci) => {
+        c.style.display = mobile || !tiles[ci]?.mobileOnly ? '' : 'none';
         const img = c.firstElementChild as HTMLElement;
         img.style.width = px(L.tw);
         img.style.height = px(L.th);
         c.style.width = px(L.tw);
       });
-      const capRowH = 22;
+      const capRowH = mosaic ? 0 : 22;
       const tail = Math.max(0, H - L.top - (L.gridH - capRowH) - 40);
       root.style.marginBottom = px(-tail);
       draw(true);
@@ -507,6 +636,15 @@ export default function HelixRibbonHero({
     let cur = 0;
     let goal = 0;
     const shade = new Float32Array(slices.length).fill(-1);
+    // words fly in from alternating sides and settle
+    const introOffset = (wi: number) => {
+      if (reduced) return 0;
+      if (!liqT0) liqT0 = performance.now() + 250;
+      const t = (performance.now() - liqT0 - wi * 140) / 1250;
+      if (t >= 1) return 0;
+      const k = 1 - Math.pow(1 - Math.max(0, t), 4);
+      return (wi % 2 === 0 ? -1 : 1) * (1 - k) * L.W * 0.75;
+    };
     const draw = (force?: boolean) => {
       const p = cur;
       const { W, H } = L;
@@ -580,10 +718,19 @@ export default function HelixRibbonHero({
         }
       }
 
-      if (bgRef.current)
-        bgRef.current.style.opacity = String(
-          calm ? 1 - seg(p, 0.1, 0.4) : 1 - seg(p, 0.6, 0.82),
-        );
+      const bgOp = calm ? 1 - seg(p, 0.1, 0.4) : 1 - seg(hx.t, 0, 0.35);
+      if (bgRef.current) bgRef.current.style.opacity = String(bgOp);
+      if (liq) {
+        liq.render({
+          dx: liqWordLine.map((li, wi) => {
+            const base = calm ? 0 : (li === 0 ? hd.l1 : hd.l2) * shift;
+            return base + introOffset(wi);
+          }),
+          alpha: calm ? out : hd.gone ? 0 : 1,
+          bgOpacity: bgOp,
+          bg: stage.querySelector('.dr-main') as HTMLCanvasElement | null,
+        });
+      }
 
       // grid
       const scrollY = gridScroll(p);
@@ -621,8 +768,15 @@ export default function HelixRibbonHero({
         // the first row from the left, the top and the right, later rows from below
         const row = Math.floor(i / L.cols);
         const col = i % L.cols;
-        const sx = slot.x - (w - L.tw) / 2;
-        const sy = baseY + slot.y;
+        // mosaic: tiles land scattered and tilted, then merge into one photo
+        const u = mosaic ? 1 - seg(p, 0.6, 0.86) : 0;
+        const jit = MOSAIC_JIT[i % MOSAIC_JIT.length];
+        const spreadX = u
+          ? ((col - (L.cols - 1) / 2) * 0.22 + jit[0] * 0.1) * L.tw * u
+          : 0;
+        const spreadY = u ? ((row - 0.5) * 0.3 + jit[1] * 0.1) * L.th * u : 0;
+        const sx = slot.x - (w - L.tw) / 2 + spreadX;
+        const sy = baseY + slot.y + spreadY;
         let fromX = sx;
         let fromY = sy;
         if (row > 0) fromY = H + h * 0.1;
@@ -641,7 +795,9 @@ export default function HelixRibbonHero({
           px(x) +
           ',' +
           px(y) +
-          ') perspective(' +
+          ') rotate(' +
+          (u ? jit[2] * u : 0).toFixed(2) +
+          'deg) perspective(' +
           px(L.persp) +
           ') rotateX(' +
           (k * 16).toFixed(2) +
@@ -720,10 +876,13 @@ export default function HelixRibbonHero({
       window.removeEventListener('touchstart', onUser);
       window.removeEventListener('keydown', onUser);
       window.removeEventListener('scroll', onScroll);
+      liq?.destroy();
+      root.removeAttribute('data-liquid');
     };
   }, [
     ready,
     reduced,
+    mosaic,
     autoPlay,
     greeting,
     name,
@@ -753,7 +912,11 @@ export default function HelixRibbonHero({
   return (
     <section
       ref={rootRef}
-      className={'hrh-root' + (className ? ' ' + className : '')}
+      className={
+        'hrh-root' +
+        (headlineGlass ? ' hrh-glass' : '') +
+        (className ? ' ' + className : '')
+      }
       style={{
         height:
           'calc(' + height + ' * ' + (screens + 1) + ' + ' + stickyTop + ')',
@@ -770,6 +933,70 @@ export default function HelixRibbonHero({
     >
       {fontHref && <link rel="stylesheet" href={fontHref} />}
       <style>{CSS}</style>
+      {headlineGlass && (
+        <svg
+          width="0"
+          height="0"
+          style={{ position: 'absolute' }}
+          aria-hidden="true"
+          focusable="false"
+        >
+          <filter
+            id="hrh-liquid"
+            x="-5%"
+            y="-15%"
+            width="110%"
+            height="130%"
+            colorInterpolationFilters="sRGB"
+          >
+            <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="b" />
+            <feSpecularLighting
+              in="b"
+              surfaceScale="7"
+              specularConstant="0.95"
+              specularExponent="30"
+              lightingColor="#ffffff"
+              result="s1"
+            >
+              <feDistantLight azimuth="225" elevation="38" />
+            </feSpecularLighting>
+            <feComposite in="s1" in2="SourceAlpha" operator="in" result="h1" />
+            <feSpecularLighting
+              in="b"
+              surfaceScale="7"
+              specularConstant="0.7"
+              specularExponent="26"
+              lightingColor="#8fb4ff"
+              result="s2"
+            >
+              <feDistantLight azimuth="45" elevation="30" />
+            </feSpecularLighting>
+            <feComposite in="s2" in2="SourceAlpha" operator="in" result="h2" />
+            <feMorphology
+              in="SourceAlpha"
+              operator="erode"
+              radius="1.5"
+              result="er"
+            />
+            <feComposite
+              in="SourceAlpha"
+              in2="er"
+              operator="out"
+              result="ring"
+            />
+            <feFlood floodColor="#cfdcff" floodOpacity="0.28" />
+            <feComposite in2="ring" operator="in" result="rim" />
+            <feFlood floodColor="#d7e3ff" floodOpacity="0.015" />
+            <feComposite in2="SourceAlpha" operator="in" result="body" />
+            <feMerge>
+              <feMergeNode in="body" />
+              <feMergeNode in="rim" />
+              <feMergeNode in="h2" />
+              <feMergeNode in="h1" />
+            </feMerge>
+          </filter>
+        </svg>
+      )}
       <div
         ref={stageRef}
         className="hrh-stage"
@@ -784,6 +1011,9 @@ export default function HelixRibbonHero({
           <div ref={bgRef} className="hrh-bg" aria-hidden="true">
             {backdrop}
           </div>
+        )}
+        {headlineGlass && (
+          <canvas ref={liqRef} className="hrh-liq" aria-hidden="true" />
         )}
         <div ref={viewRef} className="hrh-view">
           <div className="hrh-scene">
@@ -847,15 +1077,19 @@ export default function HelixRibbonHero({
           {tiles.map((pr, i) => (
             <div key={i} className="hrh-card">
               <div className="hrh-card-img">
-                <img
-                  src={pr.src}
-                  alt={pr.title}
-                  width={720}
-                  height={480}
-                  style={{ maxWidth: 'none' }}
-                  loading="lazy"
-                  draggable={false}
-                />
+                {pr.node ? (
+                  pr.node
+                ) : (
+                  <img
+                    src={pr.src}
+                    alt={pr.title}
+                    width={720}
+                    height={480}
+                    style={{ maxWidth: 'none' }}
+                    loading="lazy"
+                    draggable={false}
+                  />
+                )}
               </div>
               <div
                 className="hrh-cap"
@@ -875,7 +1109,11 @@ export default function HelixRibbonHero({
           {actions ? (
             <div
               className="hrh-fade"
-              style={{ position: 'relative', zIndex: 7 }}
+              style={{
+                position: 'relative',
+                zIndex: 7,
+                marginRight: 'clamp(70px,10vw,170px)',
+              }}
             >
               {actions}
             </div>

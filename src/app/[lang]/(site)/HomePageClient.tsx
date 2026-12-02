@@ -12,6 +12,7 @@ import { Preloader } from '@/components/ui';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 import { Accordion } from '@/components/ui/Accordion';
 import HomeHelixHero from './HomeHelixHero';
+import LiquidTitle from '@/components/ui/LiquidTitle/LiquidTitle';
 import s from './home.module.css';
 
 type StatItem = {
@@ -782,12 +783,10 @@ export default function HomePageClient({
               </div>
 
               <div className="p-6 md:p-10 lg:col-span-9 xl:p-14">
-                <h2
-                  {...rv(0.05)}
-                  className={`${s.rv} max-w-[900px] font-montserrat text-[34px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[56px] xl:text-[72px]`}
-                >
-                  {content.differences.title}
-                </h2>
+                <LiquidTitle
+                  text={content.differences.title}
+                  className="max-w-[900px] font-montserrat text-[34px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[56px] xl:text-[72px]"
+                />
               </div>
             </div>
 

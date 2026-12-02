@@ -3,7 +3,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import { notFound } from 'next/navigation';
-import { Montserrat, Tenor_Sans } from 'next/font/google';
+import { Inter_Tight, Montserrat, Tenor_Sans } from 'next/font/google';
 
 import CookieConsent from '@/components/common/CookieConsent';
 // import SiteBackground from '@/components/common/SiteBackground';
@@ -31,6 +31,13 @@ const montserrat = Montserrat({
   weight: ['400', '600'],
   display: 'swap',
   variable: '--font-montserrat',
+});
+
+const interTight = Inter_Tight({
+  subsets: ['cyrillic', 'latin'],
+  weight: ['700'],
+  display: 'swap',
+  variable: '--font-intertight',
 });
 
 const tenor = Tenor_Sans({
@@ -180,6 +187,7 @@ export default async function RootLayout({
         className={classnames(
           montserrat.variable,
           tenor.variable,
+          interTight.variable,
           'flex min-h-screen flex-col overflow-x-hidden bg-mainBcg',
         )}
       >

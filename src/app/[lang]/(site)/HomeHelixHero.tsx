@@ -1,5 +1,6 @@
 'use client';
 
+import DataRain from '@/components/ui/DataRain';
 import HelixRibbonHero from '@/components/ui/HelixRibbonHero/HelixRibbonHero';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 
@@ -13,14 +14,11 @@ type HeroData = {
 
 type Project = { title: string; image: string };
 
-// Photos for the closing row.
-const GALLERY = [
-  'hero-posters',
-  'hero-hall',
-  'hero-living',
-  'hero-monitor',
-  'hero-laptop',
-].map(name => ({ src: `/images/home/gallery/${name}.webp`, title: '' }));
+// Closing mosaic: six photos that scatter, then merge into one picture.
+const GALLERY = [1, 2, 3, 4, 5, 6].map(n => ({
+  src: `/images/home/mosaic/mosaic-${n}.webp`,
+  title: '',
+}));
 
 // Pre-cropped 3:2 versions of all project screenshots.
 const helixSrc = (image: string) =>
@@ -47,7 +45,25 @@ export default function HomeHelixHero({
       greeting={greeting}
       name={name}
       gallery={GALLERY}
-      gridCols={5}
+      backdrop={
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            WebkitMaskImage:
+              'linear-gradient(to bottom, transparent 0, #000 90px)',
+            maskImage: 'linear-gradient(to bottom, transparent 0, #000 90px)',
+          }}
+        >
+          <DataRain
+            fullscreen={false}
+            count={1000}
+            palette={{ calm: '#8E99B0', mid: '#6F8DE0', hot: '#C9D6F5' }}
+          />
+        </div>
+      }
+      gridCols={3}
+      mosaic
       tileRatio={0.8}
       portrait="/images/home/hero-tablet.jpg"
       portraitAlt=""
@@ -61,10 +77,11 @@ export default function HomeHelixHero({
       background="#111111"
       foreground="#F7F7F5"
       fontHref={null}
-      headlineFont="var(--font-montserrat)"
-      headlineWeight={600}
+      headlineFont="var(--font-intertight)"
+      headlineWeight={700}
+      headlineGlass
       headlineTransform="none"
-      headlineTracking="-0.045em"
+      headlineTracking="-0.04em"
       showNav={false}
       actions={
         <div className="flex flex-wrap justify-end gap-3">
