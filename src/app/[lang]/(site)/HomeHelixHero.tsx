@@ -1,5 +1,7 @@
 'use client';
 
+import { useEffect } from 'react';
+
 import DataRain from '@/components/ui/DataRain';
 import HelixRibbonHero from '@/components/ui/HelixRibbonHero/HelixRibbonHero';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
@@ -33,6 +35,23 @@ export default function HomeHelixHero({
   projects: Project[];
   scrollLabel: string;
 }) {
+  // The ribbon paints its project shots as CSS backgrounds, which the browser
+  // only fetches and decodes once they scroll into view. Warm them up now.
+  const warmKey = [
+    ...projects.map(project => helixSrc(project.image)),
+    ...GALLERY.map(tile => tile.src),
+  ].join('|');
+
+  useEffect(() => {
+    const images = warmKey.split('|').map(src => {
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = src;
+      return img;
+    });
+    images.forEach(img => img.decode?.().catch(() => undefined));
+  }, [warmKey]);
+
   const words = hero.titleFirst.trim().split(/\s+/);
   const name = words.pop() ?? '';
   const greeting = words.join(' ');

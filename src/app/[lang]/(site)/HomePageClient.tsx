@@ -554,13 +554,16 @@ export default function HomePageClient({
       >
         <div className="px-2 pb-2 pt-[77px] md:px-3 md:pb-3 md:pt-[83px] xl:pt-[73px]">
           {/* HERO */}
-          <HomeHelixHero
-            hero={content.hero}
-            projects={content.portfolio.items.filter(
-              p => !HOME_HIDDEN.has(p.image),
-            )}
-            scrollLabel={content.featuredProjects.scrollLabel}
-          />
+          {/* Full-bleed: cancels the page frame's side padding. */}
+          <div className="-mx-2 md:-mx-3">
+            <HomeHelixHero
+              hero={content.hero}
+              projects={content.portfolio.items.filter(
+                p => !HOME_HIDDEN.has(p.image),
+              )}
+              scrollLabel={content.featuredProjects.scrollLabel}
+            />
+          </div>
 
           {/* 01 — FEATURED PROJECTS */}
           <section className="relative z-10 -mt-px border border-[#111] bg-[#F7F7F5]">

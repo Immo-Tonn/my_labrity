@@ -754,7 +754,7 @@ export default function CurvedLensCarousel({
       aria-roledescription="carousel"
       aria-label={typeof label === 'string' ? label : 'Carousel'}
     >
-      <style>{CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <div
         className="clc-stage"
         style={{ '--clc-h': height } as React.CSSProperties}

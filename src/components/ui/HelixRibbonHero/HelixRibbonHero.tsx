@@ -144,12 +144,15 @@ const MOSAIC_JIT = [
 ];
 
 export const HELIX = {
-  perTurn: 7,
+  perTurn: 8,
   slices: 4,
   pitch: 1.34,
   tiltZ: -17,
   tiltX: -9,
 };
+
+/** Phones: more, narrower cards per turn (the same ring, flatter faces). */
+const MOBILE_PER_TURN = 12;
 
 /** Headline lines slide apart: line one right, line two left, by this fraction of the width. */
 export function headline(p: number) {
@@ -403,9 +406,13 @@ export default function HelixRibbonHero({
 
       // helix
       const U = Math.max(Math.min(W, H * 1.6), H * 0.62);
-      L.cw = U * 0.5;
+      // The ring's radius is cw * perTurn / 2π. On a phone the cards get
+      // narrower and more of them make a turn, so the radius stays put while
+      // each face covers a smaller arc and bends less.
+      const perTurn = mobile ? MOBILE_PER_TURN : HELIX.perTurn;
+      L.cw = U * 0.5 * (HELIX.perTurn / perTurn);
       L.ch = L.cw / 1.5;
-      L.dTheta = (Math.PI * 2) / HELIX.perTurn;
+      L.dTheta = (Math.PI * 2) / perTurn;
       L.R = L.cw / L.dTheta;
       L.pitch = L.ch * HELIX.pitch;
       L.persp = U * 1.05;
@@ -932,7 +939,9 @@ export default function HelixRibbonHero({
       aria-label={greeting + ' ' + name}
     >
       {fontHref && <link rel="stylesheet" href={fontHref} />}
-      <style>{CSS}</style>
+      {/* Raw text: React would escape ">" in selectors, and a <style> never
+          decodes entities, so server and client text would differ. */}
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
       {headlineGlass && (
         <svg
           width="0"

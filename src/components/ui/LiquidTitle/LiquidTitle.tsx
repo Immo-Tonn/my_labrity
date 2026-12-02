@@ -141,7 +141,12 @@ export default function LiquidTitle({
       className={`relative ${className}`}
       style={{ position: 'relative' }}
     >
-      <style>{`.lt-w{display:inline}h2[data-liquid=on] .lt-w{color:transparent}.lt-canvas{position:absolute;pointer-events:none;max-width:none}`}</style>
+      <style
+        dangerouslySetInnerHTML={{
+          __html:
+            '.lt-w{display:inline}h2[data-liquid=on] .lt-w{color:transparent}.lt-canvas{position:absolute;pointer-events:none;max-width:none}',
+        }}
+      />
       {words.map((w, i) => (
         <React.Fragment key={i}>
           <span className="lt-w">{w}</span>

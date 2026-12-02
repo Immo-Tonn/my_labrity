@@ -984,7 +984,7 @@ export default function DataRain(props: DataRainProps) {
 
   return (
     <div ref={rootRef} className={cls} aria-hidden="true">
-      <style>{DR_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: DR_CSS }} />
       <canvas ref={bloomRef} className="dr-bloom" />
       <canvas ref={mainRef} className="dr-main" />
       <div className="dr-vignette" />
