@@ -188,7 +188,9 @@
       "Apartament Demo": "Apartments & Stays",
       "Billyard": "Leisure & Billiards",
       "Pizza & Döner": "Food & Delivery",
-      "Hausarztpraxis Weber": "Health & Practice"
+      "Hausarztpraxis Weber": "Health & Practice",
+      "Clearance, Painting & Removals": "Trades & Renovation",
+      "Car Garage": "Automotive & Garage"
     },
     "blackSection": {
       "kicker": "In Development",
@@ -364,6 +366,26 @@
         "kind": "concept",
         "detailLabel": "Websites for medical practices",
         "detailHref": "/website-fuer-arztpraxis"
+      },
+      {
+        "title": "Clearance, Painting & Removals",
+        "description": "Example project: a multilingual website for a company that offers house clearance, painting, flooring, drywall, bathrooms and removals from one source — with services overview, process, FAQ, guide pages and WhatsApp enquiry.",
+        "imageVariant": "second",
+        "image": "/images/projects/renovierung-entruempelung.webp",
+        "href": "https://remont-rot.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for tradespeople",
+        "detailHref": "/website-fuer-handwerker"
+      },
+      {
+        "title": "Car Garage",
+        "description": "Example project: a multilingual website for a car garage, with individually explained services, a six-step process, a quote before the repair, guides with an inspection-sticker helper and appointment requests by form or WhatsApp.",
+        "imageVariant": "first",
+        "image": "/images/projects/kfz-werkstatt.webp",
+        "href": "https://sto-werkstatt-demo.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for car garages",
+        "detailHref": "/website-fuer-autowerkstatt"
       }
     ]
   },

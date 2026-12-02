@@ -188,7 +188,9 @@
       "Apartament Demo": "Апартаменти та житло",
       "Billyard": "Дозвілля та більярд",
       "Pizza & Döner": "Гастрономія",
-      "Hausarztpraxis Weber": "Здоров’я та практика"
+      "Hausarztpraxis Weber": "Здоров’я та практика",
+      "Вивезення сміття, маляри та переїзд": "Ремесло та ремонт",
+      "Автомайстерня": "Авто й майстерня"
     },
     "blackSection": {
       "kicker": "У розробці",
@@ -364,6 +366,26 @@
         "kind": "concept",
         "detailLabel": "Сайти для лікарських практик",
         "detailHref": "/website-fuer-arztpraxis"
+      },
+      {
+        "title": "Вивезення сміття, маляри та переїзд",
+        "description": "Приклад проєкту: багатомовний сайт для компанії, яка пропонує вивезення сміття, малярні роботи, підлогу, гіпсокартон, ванну кімнату та переїзд з одних рук — з оглядом послуг, порядком роботи, FAQ, сторінками-порадами та заявкою у WhatsApp.",
+        "imageVariant": "second",
+        "image": "/images/projects/renovierung-entruempelung.webp",
+        "href": "https://remont-rot.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайти для ремісничих компаній",
+        "detailHref": "/website-fuer-handwerker"
+      },
+      {
+        "title": "Автомайстерня",
+        "description": "Приклад проєкту: багатомовний сайт для автомайстерні — з окремо описаними послугами, порядком роботи в шість кроків, кошторисом до ремонту, статтями з помічником щодо наклейки техогляду та записом через форму або WhatsApp.",
+        "imageVariant": "first",
+        "image": "/images/projects/kfz-werkstatt.webp",
+        "href": "https://sto-werkstatt-demo.vercel.app/uk",
+        "kind": "concept",
+        "detailLabel": "Сайти для автосервісів",
+        "detailHref": "/website-fuer-autowerkstatt"
       }
     ]
   },
