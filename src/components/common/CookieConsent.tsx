@@ -186,6 +186,7 @@ export default function CookieConsent() {
           type="button"
           aria-label={label}
           title={label}
+          data-cookie-trigger=""
           onClick={() => CookieConsentApi.showPreferences()}
           className="group fixed bottom-4 left-4 z-[900] flex h-11 w-11 items-center justify-center rounded-full border border-black/15 bg-white text-black shadow-md transition hover:scale-105 hover:bg-black hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
         >

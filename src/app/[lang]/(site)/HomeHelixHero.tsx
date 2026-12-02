@@ -61,6 +61,7 @@ export default function HomeHelixHero({
       height="calc(100svh - 77px)"
       stickyTop="77px"
       screens={4}
+      mobileScreens={3.7}
       greeting={greeting}
       name={name}
       gallery={GALLERY}
@@ -104,20 +105,85 @@ export default function HomeHelixHero({
       showNav={false}
       actions={
         <div className="flex flex-wrap justify-end gap-3">
-          <LocalizedLink
-            href="/contact"
-            className="inline-flex min-h-[48px] items-center justify-center border border-[#F7F7F5] bg-[#F7F7F5] px-6 font-montserrat text-[13px] font-medium text-[#111] transition-colors duration-300 hover:border-[#FF3830] hover:bg-[#FF3830] hover:text-[#111]"
-          >
+          <GlassLink href="/contact" strong>
             {hero.primaryButton}
-          </LocalizedLink>
-          <LocalizedLink
-            href="/portfolio"
-            className="inline-flex min-h-[48px] items-center justify-center border border-[#F7F7F5]/60 px-6 font-montserrat text-[13px] font-medium text-[#F7F7F5] transition-colors duration-300 hover:bg-[#F7F7F5] hover:text-[#111]"
-          >
-            {hero.secondaryButton}
-          </LocalizedLink>
+          </GlassLink>
+          <GlassLink href="/portfolio">{hero.secondaryButton}</GlassLink>
+          <GlassFilter />
         </div>
       }
     />
+  );
+}
+
+const GLASS_RING =
+  'shadow-[0_0_8px_rgba(0,0,0,0.03),0_2px_6px_rgba(0,0,0,0.08),inset_3px_3px_0.5px_-3.5px_rgba(255,255,255,0.09),inset_-3px_-3px_0.5px_-3.5px_rgba(255,255,255,0.85),inset_1px_1px_1px_-0.5px_rgba(255,255,255,0.6),inset_-1px_-1px_1px_-0.5px_rgba(255,255,255,0.6),inset_0_0_6px_6px_rgba(255,255,255,0.12),inset_0_0_2px_2px_rgba(255,255,255,0.06),0_0_12px_rgba(0,0,0,0.15)]';
+
+/** Liquid-glass button: refracts whatever is behind it (the DataRain canvas). */
+function GlassLink({
+  href,
+  strong,
+  children,
+}: {
+  href: string;
+  strong?: boolean;
+  children: React.ReactNode;
+}) {
+  return (
+    <LocalizedLink
+      href={href}
+      className="hrh-btn group relative inline-flex min-h-[48px] items-center justify-center rounded-none px-7 font-montserrat text-[13px] font-medium text-[#F7F7F5] transition-transform duration-300 hover:scale-105 active:scale-[0.97]"
+    >
+      <span
+        aria-hidden
+        className={`absolute inset-0 z-0 rounded-none transition-all ${GLASS_RING} ${strong ? 'bg-white/10' : ''}`}
+      />
+      <span
+        aria-hidden
+        className="absolute inset-0 -z-10 overflow-hidden rounded-none backdrop-blur-[6px]"
+        style={{ backdropFilter: 'url("#hero-container-glass") blur(2px)' }}
+      />
+      <span className="relative z-10">{children}</span>
+    </LocalizedLink>
+  );
+}
+
+function GlassFilter() {
+  return (
+    <svg className="hidden" aria-hidden>
+      <defs>
+        <filter
+          id="hero-container-glass"
+          x="0%"
+          y="0%"
+          width="100%"
+          height="100%"
+          colorInterpolationFilters="sRGB"
+        >
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.05 0.05"
+            numOctaves="1"
+            seed="1"
+            result="turbulence"
+          />
+          <feGaussianBlur
+            in="turbulence"
+            stdDeviation="2"
+            result="blurredNoise"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="blurredNoise"
+            scale="70"
+            xChannelSelector="R"
+            yChannelSelector="B"
+            result="displaced"
+          />
+          <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur" />
+          <feComposite in="finalBlur" in2="finalBlur" operator="over" />
+        </filter>
+      </defs>
+    </svg>
   );
 }

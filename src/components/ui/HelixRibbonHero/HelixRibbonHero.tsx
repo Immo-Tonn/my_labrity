@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import { createLiquidHeadline } from './liquidHeadline';
-import type { LiquidHeadline } from './liquidHeadline';
+import type { LiquidHeadline, LiquidLine } from './liquidHeadline';
 
 /**
  * HelixRibbonHero — a portfolio hero on a flat colour field. The name lands
@@ -33,6 +33,8 @@ export interface HelixRibbonHeroProps {
   height?: string;
   /** Screen heights of scroll the story takes. */
   screens?: number;
+  /** Scroll length on phones, in screens (default: same as screens). The helix keeps its pace; only what follows it is compressed. */
+  mobileScreens?: number;
   /** First line of the headline. */
   greeting?: string;
   /** Second line, set under the first. */
@@ -202,7 +204,8 @@ function resolveFont(el: Element | null, family: string): string {
 }
 
 const CSS = [
-  '.hrh-root{position:relative;width:100%;isolation:isolate}',
+  '.hrh-root{position:relative;width:100%;isolation:isolate;height:var(--hrh-hd)}',
+  '@media (max-width:719px){.hrh-root{height:var(--hrh-hm)}}',
   '.hrh-root img{max-width:none;display:block}',
   '.hrh-stage{position:sticky;top:0;overflow:hidden;color:var(--hrh-fg);background:var(--hrh-bg);--hrh-g:clamp(16px,2.2vw,32px);font-family:inherit}',
   '.hrh-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}',
@@ -231,8 +234,13 @@ const CSS = [
   '.hrh-foot{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:var(--hrh-g)}',
   '@media (max-width:767px){.hrh-foot{flex-direction:column;align-items:flex-start;gap:14px}.hrh-bio{margin-left:0!important;max-width:none!important;padding-right:64px}.hrh-foot>div{margin-right:0!important}}',
   '.hrh-bio{margin:0 0 0 clamp(0px,9vw,150px);max-width:24em;font-size:clamp(14px,1.3vw,19px);font-weight:600;line-height:1.22;letter-spacing:-0.01em}',
+  // Phones: the hero's small texts take the headline's face and silver tint,
+  // and the description sits higher, leaving a row for the cookie button.
+  '.hrh-root .hrh-bio,.hrh-root .hrh-count{font-family:var(--hrh-head);font-weight:600;letter-spacing:-0.02em;text-transform:none;background:linear-gradient(180deg,#f6f8ff 0%,#aab6d3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}',
+  '.hrh-root[data-liqtext=on] .hrh-bio,.hrh-root[data-liqtext=on] .hrh-count{background:none;-webkit-text-fill-color:transparent;color:transparent}',
+  '@media (max-width:767px){.hrh-bio{margin-bottom:52px}.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
   '.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
-  '.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
+  '.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:18px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-grid{position:absolute;inset:0;z-index:5;pointer-events:none}',
   '.hrh-card{position:absolute;left:0;top:0;opacity:0}',
   '.hrh-card-img{position:relative;overflow:hidden;background:#eee}',
@@ -259,6 +267,7 @@ function prefersReduced() {
 export default function HelixRibbonHero({
   height = '100svh',
   screens = 5,
+  mobileScreens,
   greeting = "Hey, I'm",
   name = 'Kedhar’',
   portrait = IMG + 'portrait.webp',
@@ -324,6 +333,7 @@ export default function HelixRibbonHero({
             ' 100px ' +
             resolveFont(rootRef.current, headlineFont),
         ),
+        fonts.load('600 16px ' + resolveFont(rootRef.current, headlineFont)),
       ])
         .catch(() => undefined)
         .then(go);
@@ -371,12 +381,14 @@ export default function HelixRibbonHero({
         : null;
     if (liq) root.setAttribute('data-liquid', 'on');
     let liqWordLine: number[] = [0, 1];
+    let liqHead: LiquidLine[] = [];
     let liqT0 = 0;
 
     // ---- layout, redone on resize and when the fonts land ----
     const L = {
       W: 0,
       H: 0,
+      mobile: false,
       R: 0,
       cw: 0,
       ch: 0,
@@ -401,6 +413,7 @@ export default function HelixRibbonHero({
       L.W = W;
       L.H = H;
       const mobile = W < 720;
+      L.mobile = mobile;
       const g = parseFloat(getComputedStyle(foot).paddingLeft) || 24;
       L.g = g;
 
@@ -480,14 +493,16 @@ export default function HelixRibbonHero({
         // keep the defaults
       }
       const lead1 = l1.querySelector('[data-lead]') as HTMLElement | null;
-      const o2 = lead1 ? lead1.offsetWidth / 100 : 0.5;
+      // On phones the second line is not indented, so the longer line can use
+      // the whole width and the headline comes out larger.
+      const o2 = mobile ? 0 : lead1 ? lead1.offsetWidth / 100 : 0.5;
       const pw = 0;
       const gap = 0;
       const lg = cap * 0.24;
       const bw = Math.max(w1 / 100 + gap + pw, o2 + w2 / 100);
       const bh = cap * 2 + lg;
       const f = Math.min(
-        ((mobile ? 0.94 : 0.98) * W) / bw,
+        ((mobile ? 0.96 : 0.98) * W) / bw,
         ((mobile ? 0.4 : 0.8) * H) / bh,
       );
       const capH = cap * f;
@@ -581,8 +596,7 @@ export default function HelixRibbonHero({
             1,
           ),
         ];
-        liqWordLine = words.map(w => w.lineIdx);
-        liq.setLines(words, W, H);
+        liqHead = words;
       }
       port.style.display = 'none';
       port.style.width = px((pw * f) / s);
@@ -636,7 +650,86 @@ export default function HelixRibbonHero({
       const capRowH = mosaic ? 0 : 22;
       const tail = Math.max(0, H - L.top - (L.gridH - capRowH) - 40);
       root.style.marginBottom = px(-tail);
+      if (liq) {
+        const small = measureSmallWords();
+        const all = [...liqHead, ...small];
+        liqWordLine = all.map(w => w.lineIdx ?? 0);
+        liq.setLines(all, W, H);
+        root.setAttribute('data-liqtext', small.length ? 'on' : 'off');
+      }
       draw(true);
+    };
+
+    // The kicker and the description are drawn by the glass too, word by word,
+    // where the browser has laid them out; the DOM text stays for readers and
+    // as a fallback, and turns transparent while the glass shows it.
+    const measureSmallWords = (): LiquidLine[] => {
+      const out: LiquidLine[] = [];
+      const sr = stage.getBoundingClientRect();
+      const ox = sr.left + stage.clientLeft;
+      const oy = sr.top + stage.clientTop;
+      const countText = countEl.firstElementChild as HTMLElement | null;
+      const bioEl = foot.querySelector('.hrh-bio') as HTMLElement | null;
+      const parts: [HTMLElement | null, number][] = [
+        [countText, 2],
+        [bioEl, 3],
+      ];
+      // measure without the scroll transforms and fade animations
+      const held = [countEl, countText, foot, bioEl].map(el => {
+        if (!el) return null;
+        const keep = [el.style.transform, el.style.animation];
+        el.style.transform = 'none';
+        el.style.animation = 'none';
+        return keep;
+      });
+      const mctx = document.createElement('canvas').getContext('2d');
+      for (const [el, kind] of parts) {
+        if (!el) continue;
+        const cs = getComputedStyle(el);
+        const size = parseFloat(cs.fontSize);
+        const spacing = parseFloat(cs.letterSpacing) || 0;
+        const font =
+          cs.fontWeight + ' ' + size + 'px ' + resolveFont(root, headlineFont);
+        let ascent = size * 0.95;
+        if (mctx) {
+          mctx.font = font;
+          const m = mctx.measureText('H');
+          if (m.fontBoundingBoxAscent > 0) ascent = m.fontBoundingBoxAscent;
+        }
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        const range = document.createRange();
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+          const text = node.textContent ?? '';
+          for (const m of text.matchAll(/\S+/g)) {
+            const at = m.index ?? 0;
+            range.setStart(node, at);
+            range.setEnd(node, at + m[0].length);
+            const rect = range.getClientRects()[0];
+            if (!rect || rect.width < 1) continue;
+            out.push({
+              chars: Array.from(m[0]),
+              font,
+              size,
+              spacing,
+              spaceW: 0,
+              x: rect.left - ox,
+              y: rect.top - oy,
+              width: rect.width,
+              baseline: ascent,
+              lineIdx: kind,
+              radius: Math.max(1.3, size * 0.07),
+              lift: 0.6,
+            });
+          }
+        }
+      }
+      [countEl, countText, foot, bioEl].forEach((el, i) => {
+        const keep = held[i];
+        if (!el || !keep) return;
+        el.style.transform = keep[0];
+        el.style.animation = keep[1];
+      });
+      return out;
     };
 
     // ---- per frame ----
@@ -728,11 +821,22 @@ export default function HelixRibbonHero({
       const bgOp = calm ? 1 - seg(p, 0.1, 0.4) : 1 - seg(hx.t, 0, 0.35);
       if (bgRef.current) bgRef.current.style.opacity = String(bgOp);
       if (liq) {
+        const dx = liqWordLine.map((li, wi) => {
+          if (li === 2) return calm ? 0 : -cT * 30;
+          if (li === 3) return 0;
+          const base = calm ? 0 : (li === 0 ? hd.l1 : hd.l2) * shift;
+          return base + introOffset(wi);
+        });
+        // the small texts fade in like the DOM ones (0.7 s after 0.3 s)
+        const fadeIn = calm
+          ? 1
+          : clamp01((performance.now() - liqT0 - 300) / 700);
         liq.render({
-          dx: liqWordLine.map((li, wi) => {
-            const base = calm ? 0 : (li === 0 ? hd.l1 : hd.l2) * shift;
-            return base + introOffset(wi);
-          }),
+          dx,
+          dy: liqWordLine.map(li => (li === 3 ? bioT * 40 : 0)),
+          a: liqWordLine.map(li =>
+            li === 2 ? fadeIn * (1 - cT) : li === 3 ? fadeIn * (1 - bioT) : 1,
+          ),
           alpha: calm ? out : hd.gone ? 0 : 1,
           bgOpacity: bgOp,
           bg: stage.querySelector('.dr-main') as HTMLCanvasElement | null,
@@ -818,7 +922,17 @@ export default function HelixRibbonHero({
       const r = root.getBoundingClientRect();
       const run = r.height - stage.offsetHeight;
       const top = parseFloat(getComputedStyle(stage).top) || 0;
-      return run > 0 ? clamp01(-(r.top - top) / run) : 0;
+      const raw = run > 0 ? clamp01(-(r.top - top) / run) : 0;
+      if (!L.mobile || !mobileScreens || mobileScreens >= screens) return raw;
+      // Shorter run on phones: up to the helix's end one scrolled pixel is
+      // still one old pixel (same pace), the tail is squeezed into what is left.
+      const ratio = mobileScreens / screens;
+      const end = PHASE.helix[1];
+      if (ratio <= end) return raw;
+      const knee = end / ratio;
+      return raw <= knee
+        ? raw * ratio
+        : end + ((raw - knee) * (1 - end)) / (1 - knee);
     };
     // autoplay only from the top of the scene, and never under reduced motion
     let auto = autoPlay && !reduced && target() < 0.002;
@@ -925,8 +1039,16 @@ export default function HelixRibbonHero({
         (className ? ' ' + className : '')
       }
       style={{
-        height:
+        ['--hrh-hd' as string]:
           'calc(' + height + ' * ' + (screens + 1) + ' + ' + stickyTop + ')',
+        ['--hrh-hm' as string]:
+          'calc(' +
+          height +
+          ' * ' +
+          ((mobileScreens ?? screens) + 1) +
+          ' + ' +
+          stickyTop +
+          ')',
         marginTop: 'calc(-1 * ' + stickyTop + ')',
         ['--hrh-bg' as string]: background,
         ['--hrh-fg' as string]: foreground,

@@ -36,7 +36,7 @@ const montserrat = Montserrat({
 
 const interTight = Inter_Tight({
   subsets: ['cyrillic', 'latin'],
-  weight: ['700'],
+  weight: ['600', '700'],
   display: 'swap',
   variable: '--font-intertight',
 });

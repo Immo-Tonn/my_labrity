@@ -172,6 +172,7 @@ export default function FakeAiChat() {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages]);
 
+  /* Teaser timers temporarily disabled together with the bubble below.
   // Original brand behaviour: a short speech bubble shows up above the badge
   // after 4 s and disappears after 14 s (same timing as before).
   useEffect(() => {
@@ -189,6 +190,7 @@ export default function FakeAiChat() {
       window.clearTimeout(hide);
     };
   }, [content]);
+  */
 
   useEffect(() => {
     if (isOpen) setTeaser(null);
@@ -253,14 +255,80 @@ export default function FakeAiChat() {
 
   return (
     <>
+      {/* Teaser bubble temporarily disabled (not needed for now).
       {teaser && !isOpen && (
         <div
           role="status"
-          className="fixed bottom-[92px] right-6 z-50 max-w-[230px] animate-bounce rounded-2xl border border-neutral-200 bg-white px-4 py-3 text-sm text-black shadow-[0_12px_35px_rgba(0,0,0,0.14)]"
+          className="ai-teaser fixed bottom-[92px] right-6 z-50 max-w-[250px] text-[#F7F7F5]"
         >
-          {teaser}
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 z-0 bg-black/70 shadow-[0_0_8px_rgba(0,0,0,0.03),0_2px_6px_rgba(0,0,0,0.08),inset_3px_3px_0.5px_-3.5px_rgba(255,255,255,0.09),inset_-3px_-3px_0.5px_-3.5px_rgba(255,255,255,0.85),inset_1px_1px_1px_-0.5px_rgba(255,255,255,0.6),inset_-1px_-1px_1px_-0.5px_rgba(255,255,255,0.6),inset_0_0_6px_6px_rgba(255,255,255,0.12),inset_0_0_2px_2px_rgba(255,255,255,0.06),0_0_12px_rgba(0,0,0,0.15)]"
+          />
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 overflow-hidden"
+            style={{
+              backdropFilter: 'url("#ai-teaser-glass") blur(2px)',
+              WebkitBackdropFilter: 'blur(8px)',
+            }}
+          />
+          <p
+            className="relative z-10 py-3 pl-4 pr-9 text-sm font-semibold leading-snug tracking-[-0.01em]"
+            style={{ fontFamily: 'var(--font-intertight), sans-serif' }}
+          >
+            {teaser}
+          </p>
+          <button
+            type="button"
+            onClick={() => setTeaser(null)}
+            aria-label={content.header.closeLabel}
+            className="absolute right-1 top-1 z-10 flex h-7 w-7 items-center justify-center text-base leading-none text-[#F7F7F5]/70 transition-colors hover:text-[#FF3830]"
+          >
+            ×
+          </button>
+          <svg className="hidden" aria-hidden="true">
+            <defs>
+              <filter
+                id="ai-teaser-glass"
+                x="0%"
+                y="0%"
+                width="100%"
+                height="100%"
+                colorInterpolationFilters="sRGB"
+              >
+                <feTurbulence
+                  type="fractalNoise"
+                  baseFrequency="0.05 0.05"
+                  numOctaves="1"
+                  seed="1"
+                  result="turbulence"
+                />
+                <feGaussianBlur
+                  in="turbulence"
+                  stdDeviation="2"
+                  result="blurredNoise"
+                />
+                <feDisplacementMap
+                  in="SourceGraphic"
+                  in2="blurredNoise"
+                  scale="70"
+                  xChannelSelector="R"
+                  yChannelSelector="B"
+                  result="displaced"
+                />
+                <feGaussianBlur
+                  in="displaced"
+                  stdDeviation="4"
+                  result="finalBlur"
+                />
+                <feComposite in="finalBlur" in2="finalBlur" operator="over" />
+              </filter>
+            </defs>
+          </svg>
         </div>
       )}
+      */}
 
       <button
         type="button"

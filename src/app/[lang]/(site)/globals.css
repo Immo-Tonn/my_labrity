@@ -808,3 +808,30 @@ header[data-tone='dark'] button[aria-label='Change language']:hover span {
 header[data-tone='dark'] button[aria-haspopup='dialog'] svg path {
   fill: #f7f7f5;
 }
+
+/* Phones, home hero: lift the cookie button above the hero's two buttons. */
+@media (max-width: 767px) {
+  body:has(.hrh-root) [data-cookie-trigger] {
+    bottom: 76px;
+  }
+}
+
+/* AI chat teaser: soft entrance (replaces the old bounce) */
+@keyframes ai-teaser-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.ai-teaser {
+  animation: ai-teaser-in 400ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-teaser {
+    animation: none;
+  }
+}

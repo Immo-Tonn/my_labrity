@@ -14,10 +14,18 @@ export interface LiquidLine {
   width: number; // css px
   baseline: number; // css px from the top of the line box
   lineIdx?: number;
+  /** Tap radius in css px; defaults to a share of the font size (too coarse for small text). */
+  radius?: number;
+  /** 0 to 1: lifts the glass toward a light silver so small text stays legible. */
+  lift?: number;
 }
 
 export interface LiquidFrame {
   dx: number[];
+  /** Optional vertical offset per line, css px. */
+  dy?: number[];
+  /** Optional opacity per line, multiplied with alpha. */
+  a?: number[];
   alpha: number;
   bgOpacity: number;
   bg: HTMLCanvasElement | null;
@@ -48,6 +56,7 @@ uniform float uAlpha;
 uniform float uBgOp;
 uniform float uHasBg;
 uniform float uLight;
+uniform float uLift;
 varying vec2 vUv;
 
 float m(vec2 uv) { return texture2D(uMask, uv).a; }
@@ -128,6 +137,8 @@ void main() {
     lc += vec3(0.45, 0.6, 0.95) * s2 * 0.5;
     col = lc;
   }
+  // small text: lift the dark glass body toward silver, keep the streaks
+  col = mix(col, vec3(0.84, 0.89, 0.98) * (0.72 + 0.28 * depth) + (col - refr * 0.85) * 0.6, uLift);
   gl_FragColor = vec4(col, cov * uAlpha);
 }`;
 
@@ -195,6 +206,7 @@ export function createLiquidHeadline(
   const uAlpha = U('uAlpha');
   const uBgOp = U('uBgOp');
   const uHasBg = U('uHasBg');
+  const uLift = U('uLift');
   gl.uniform1f(U('uLight'), light ? 1 : 0);
   gl.uniform1i(U('uMask'), 0);
   gl.uniform1i(U('uBg'), 1);
@@ -292,17 +304,18 @@ export function createLiquidHeadline(
       }
     }
     g.uniform2f(uStage, stageW, stageH);
-    g.uniform1f(uAlpha, f.alpha);
     g.uniform1f(uBgOp, f.bgOpacity);
     g.uniform1f(uHasBg, hasBg);
     g.activeTexture(g.TEXTURE0);
     prepared.forEach((p, i) => {
       g.bindTexture(g.TEXTURE_2D, p.tex);
-      g.uniform1f(uR, Math.max(4, p.line.size * 0.055));
+      g.uniform1f(uAlpha, f.alpha * (f.a?.[i] ?? 1));
+      g.uniform1f(uLift, p.line.lift ?? 0);
+      g.uniform1f(uR, p.line.radius ?? Math.max(4, p.line.size * 0.055));
       g.uniform4f(
         uRect,
         p.line.x - PAD + (f.dx[i] ?? 0),
-        p.line.y - PAD,
+        p.line.y - PAD + (f.dy?.[i] ?? 0),
         p.boxW,
         p.boxH,
       );
