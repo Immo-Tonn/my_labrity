@@ -5,6 +5,7 @@ import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import { Montserrat, Tenor_Sans } from 'next/font/google';
 
+import { ActivityTracker } from '@/components/common/ActivityTracker/ActivityTracker';
 import CookieConsent from '@/components/common/CookieConsent';
 // import SiteBackground from '@/components/common/SiteBackground';
 import NavProgress from '@/components/common/NavProgress';
@@ -234,6 +235,7 @@ export default async function RootLayout({
           </QuizProvider>
 
           <CookieConsent />
+          <ActivityTracker />
 
           <SwissMotion />
           <NavProgress />
