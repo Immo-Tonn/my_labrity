@@ -1,0 +1,185 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Webdesign für Malerbetriebe Münster: Website erstellen lassen",
+    "description": "Webdesign für Malerbetriebe in Münster: Homepage und Webseite für Maler und Bodenleger mit Farbberater, Vorher-nachher und Anfrage. Bundesweit."
+  },
+  "hero": {
+    "kicker": "Website für Malerbetrieb & Bodenleger in Münster",
+    "title": "Anfragen für Anstrich, Tapete und Boden.",
+    "description": "Wer Wände streichen, tapezieren oder einen neuen Boden verlegen lassen will, vergleicht meist mehrere Betriebe und fragt dort an, wo er sofort versteht, was geboten wird. Ihre Homepage muss deshalb zeigen, was Sie können, wie ein Festpreis zustande kommt und wie man Sie erreicht. Wir entwickeln Websites für Malerbetriebe, Maler und Lackierer sowie Bodenleger mit klaren Leistungen, Farbberater und direktem Weg zur Anfrage."
+  },
+  "imageAlt": "Beispielprojekt Malerarbeiten und Böden aus dem Labrity Portfolio: Startseite einer Website für einen Malerbetrieb mit großer Überschrift und Anfrage-Button",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Worauf Kunden vor der Anfrage achten.",
+    "description": "Wer einen Maler beauftragt, lässt Fremde in die eigene Wohnung. Deshalb entscheidet die Seite, ob jemand anfragt.",
+    "items": [
+      {
+        "title": "Welche Arbeiten gibt es?",
+        "description": "Streichen, Tapezieren, Spachteln, Boden: jede Leistung einzeln und verständlich erklärt."
+      },
+      {
+        "title": "Preis und Ablauf klar",
+        "description": "Wie der Preis zustande kommt, ob es einen Festpreis vorab gibt, wie lange es dauert und was vorher auszuräumen ist."
+      },
+      {
+        "title": "Arbeiten Sie in meiner Stadt?",
+        "description": "Einsatzgebiet, Telefon und WhatsApp sind sofort sichtbar, dazu saubere Grundlagen für die Suche in Münster."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "Malerarbeiten und Böden: Beispielprojekt.",
+    "description": "Dieses Projekt ist ein Beispiel von Labrity, kein Kundenauftrag: eine Muster-Website für einen Malerbetrieb mit Bodenverlegung. Firmenname, Kontaktdaten und Zahlen sind Platzhalter und werden für Ihren Betrieb ersetzt.",
+    "facts": [
+      {
+        "title": "Acht Leistungen einzeln erklärt",
+        "description": "Von Malerarbeiten über Tapezieren bis Laminat und Vinyl, mit Ablauf in vier Schritten."
+      },
+      {
+        "title": "Farbberater und Vorher-nachher",
+        "description": "Wandfarbe und Boden direkt auf der Seite ausprobieren, dazu ein Vorher-nachher-Vergleich für fertige Räume."
+      },
+      {
+        "title": "Bereich für Hausverwaltungen",
+        "description": "Eigener Bereich für Mieterwechsel, Treppenhäuser und Gewerbe, dazu Anfrage per Formular, fertig vorbereitet für WhatsApp."
+      }
+    ],
+    "button": "Malerarbeiten und Böden ansehen",
+    "note": "Beispielprojekt. Firmenname, Kontaktdaten und Zahlen sind Platzhalter."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Was eine Website für Malerbetriebe können sollte.",
+    "description": "Ein Malerbetrieb verkauft sichtbare Ergebnisse und Verlässlichkeit. Die Website zeigt deshalb Leistungen, Ablauf und Arbeitsweise, nicht nur Farbeimer. Das ist eine Auswahl, kein festes Paket.",
+    "items": [
+      {
+        "title": "Leistungen einzeln erklärt",
+        "description": "Streichen, Tapezieren, Spachteln, Laminat, Vinyl und Trockenbau, jeweils mit eigener Seite."
+      },
+      {
+        "title": "Farbberater",
+        "description": "Kunden probieren Wandfarben direkt auf der Seite aus und fragen den Wunschton an."
+      },
+      {
+        "title": "Vorher-nachher-Vergleich",
+        "description": "Ein Beleg für saubere Arbeit, mit Ihren echten Fotos."
+      },
+      {
+        "title": "Ablauf und Festpreis",
+        "description": "Von der Nachricht über den Festpreis bis zur Abnahme in klaren Schritten."
+      },
+      {
+        "title": "Hausverwaltungen und Gewerbe",
+        "description": "Ein eigener Bereich für Mieterwechsel, Treppenhäuser und Büros."
+      },
+      {
+        "title": "Ratgeber und lokale Sichtbarkeit",
+        "description": "Fragen zu Kosten, Trocknungszeit und Farbwahl, Einsatzgebiet und Platz für echte Bewertungen."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Zeigen, was Sie können.",
+    "description": "Eine gute Malerbetrieb-Website lebt von echten Arbeiten, klaren Leistungen und einem sichtbaren Kontakt. Erfundene Bewertungen oder Referenzen gehören nicht dazu. Und: Platzierungen bei Google kann niemand seriös zusichern."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Vielleicht passt eine dieser Seiten besser.",
+    "items": [
+      {
+        "label": "Sie bieten mehrere Gewerke an?",
+        "linkLabel": "Website für Handwerker",
+        "href": "/website-fuer-handwerker"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Was Sie vorher wissen möchten.",
+    "items": [
+      {
+        "question": "Braucht ein Malerbetrieb eine eigene Website?",
+        "answer": "Ja, wenn Sie neue Kunden gewinnen möchten. Viele suchen bei Google nach einem Maler in ihrer Stadt. Eine eigene Website zeigt Leistungen, Ablauf, Einsatzgebiet und Anfrage an einem Ort und macht Sie unabhängig von Vergleichsportalen."
+      },
+      {
+        "question": "Was gehört auf die Website eines Malerbetriebs?",
+        "answer": "Die wichtigsten Bausteine sind: Leistungen einzeln erklärt (Streichen, Tapezieren, Spachteln, Boden), Projektfotos und Vorher-nachher-Vergleiche, der Ablauf bis zur Abnahme, das Einsatzgebiet, Kontakt per Telefon, Formular oder WhatsApp sowie Impressum und Datenschutzerklärung. Bewertungen und Nachweise kommen dazu, sobald es echte gibt."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen Homepage und Website?",
+        "answer": "Im Alltag meinen beide meist dasselbe: Ihren Internetauftritt. Genau genommen ist die Homepage die Startseite, die Website umfasst alle Unterseiten wie Leistungen, Ablauf und Kontakt. Für einen Malerbetrieb lohnt sich eine Website mit eigener Seite je Leistung, damit Kunden und Google genau finden, was sie suchen."
+      },
+      {
+        "question": "Ist das gezeigte Projekt ein echter Kunde?",
+        "answer": "Nein. Es ist ein Beispielprojekt von Labrity mit Platzhaltern. Es zeigt, wie eine solche Website aufgebaut sein kann. Name, Kontaktdaten, Bilder und Zahlen werden für Ihren Betrieb ersetzt."
+      },
+      {
+        "question": "Können Kunden direkt über die Website anfragen?",
+        "answer": "Ja. Die Anfrage kann über ein Formular laufen, dessen Text fertig in WhatsApp erscheint, oder über Telefon und E-Mail. Welcher Weg zu Ihren Kunden passt, klären wir im Erstgespräch."
+      },
+      {
+        "question": "Kann ich Vorher-nachher-Fotos und Farbberater einbauen?",
+        "answer": "Ja. Der Vorher-nachher-Vergleich lebt von Ihren echten Fotos. Der Farbberater zeigt Wandfarben und Böden als Annäherung, den genauen Ton besprechen Sie wie gewohnt mit dem Kunden vor Ort."
+      },
+      {
+        "question": "Ist eine mehrsprachige Website möglich?",
+        "answer": "Ja. Das Beispielprojekt läuft auf Deutsch, Englisch, Russisch und Arabisch. Welche Sprachen sinnvoll sind, hängt von Ihren Kunden ab."
+      },
+      {
+        "question": "Erstellen Sie Websites für Malerbetriebe in Münster und Umgebung?",
+        "answer": "Ja. Wir erstellen Websites für Malerbetriebe in Münster, im Münsterland und in ganz Deutschland. Abstimmung und Umsetzung laufen bequem online."
+      },
+      {
+        "question": "Wird meine Website bei Google in meiner Stadt gefunden?",
+        "answer": "Das Ziel ist, dass Kunden Sie bei Suchen wie „Maler“ plus Ihre Stadt, zum Beispiel „Maler Münster“, finden. Dafür sorgen klare Leistungsseiten, genannte Einsatzorte, saubere Technik, ein Google-Unternehmensprofil und echte Bewertungen. Eine Platzierung kann niemand garantieren, aber diese Grundlagen setzen wir gemeinsam."
+      },
+      {
+        "question": "Passt die Website auch für Maler und Lackierer mit Fassade und Lackierarbeiten?",
+        "answer": "Ja. Das Beispielprojekt zeigt Innenarbeiten und Böden. Bietet Ihr Betrieb Fassade, Lackierarbeiten oder Holzschutz an, bekommen diese Leistungen eigene Abschnitte mit Ihren Fotos."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Mehr dazu im Blog.",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Betrieb verdient einen starken Auftritt.",
+    "description": "Erzählen Sie uns kurz von Ihrem Betrieb und Ihrem Vorhaben. Wir melden uns mit einer ehrlichen Einschätzung.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  }
+}

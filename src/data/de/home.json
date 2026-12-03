@@ -166,8 +166,9 @@
       "Billyard": "Freizeit & Billard",
       "Pizza & Döner": "Gastronomie",
       "Hausarztpraxis Weber": "Gesundheit & Praxis",
-      "Entrümpelung, Maler & Umzug": "Handwerk & Renovierung",
-      "Kfz-Werkstatt": "Kfz & Werkstatt"
+      "Kfz-Werkstatt": "Kfz & Werkstatt",
+      "Entrümpelung, Renovierung & Umzug": "Handwerk & Renovierung",
+      "Malerarbeiten und Böden": "Handwerk & Malerei"
     },
     "blackSection": {
       "kicker": "In Entwicklung",
@@ -345,7 +346,7 @@
         "detailHref": "/website-fuer-arztpraxis"
       },
       {
-        "title": "Entrümpelung, Maler & Umzug",
+        "title": "Entrümpelung, Renovierung & Umzug",
         "description": "Beispielprojekt: eine mehrsprachige Website für einen Betrieb, der Entrümpelung, Malerarbeiten, Boden, Trockenbau, Bad und Umzug aus einer Hand anbietet — mit Leistungsübersicht, Ablauf, FAQ, Ratgeber und Anfrage per WhatsApp.",
         "imageVariant": "second",
         "image": "/images/projects/renovierung-entruempelung.webp",
@@ -363,6 +364,16 @@
         "kind": "concept",
         "detailLabel": "Websites für Autowerkstätten",
         "detailHref": "/website-fuer-autowerkstatt"
+      },
+      {
+        "title": "Malerarbeiten und Böden",
+        "description": "Beispielprojekt: eine mehrsprachige Website für einen Malerbetrieb mit Bodenverlegung — mit acht einzeln erklärten Leistungen, Farbberater, Vorher-nachher-Vergleich, Bereich für Hausverwaltungen, FAQ, Ratgeber und Anfrage per WhatsApp.",
+        "imageVariant": "second",
+        "image": "/images/projects/maler-boden.webp",
+        "href": "https://remont-blau-demo.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Websites für Malerbetriebe",
+        "detailHref": "/website-fuer-malerbetrieb"
       }
     ]
   },

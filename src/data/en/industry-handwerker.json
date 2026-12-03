@@ -2,14 +2,14 @@
   "breadcrumbParentLabel": "Services",
   "meta": {
     "title": "Website for Tradespeople in Münster | Labrity",
-    "description": "Websites for tradespeople, painters, clearance and removals in Münster: services, area and enquiry made clear. Concept example: Clearance, Painting & Removals."
+    "description": "Websites for tradespeople, renovation, clearance and removals in Münster: services, area, enquiry. Example: Clearance, Renovation & Removals."
   },
   "hero": {
     "kicker": "Website for tradespeople in Münster",
-    "title": "Painting, renovation, clearance and removals: show everything from one source.",
+    "title": "Renovation, clearance and removals: show everything from one source.",
     "description": "Anyone who has to renovate, move out or clear a flat looks for a business that takes care of everything. The page shows trade, region and services at once and leads straight to an enquiry on mobile."
   },
-  "imageAlt": "Clearance, Painting & Removals concept project from the Labrity portfolio: home page of a tradespeople website with a large headline and an enquiry button",
+  "imageAlt": "Clearance, Renovation & Removals concept project from the Labrity portfolio: home page of a tradespeople website with a large headline and an enquiry button",
   "needs": {
     "kicker": "What matters",
     "title": "What a tradesperson's website has to do.",
@@ -31,8 +31,8 @@
   },
   "example": {
     "kicker": "Concept project",
-    "title": "Clearance, Painting & Removals: an example project from our portfolio.",
-    "description": "Clearance, Painting & Removals is an example project that we built as a concept to show how a business with several services can present itself clearly and drive enquiries. It is not a client project. Company name and contact details are placeholders.",
+    "title": "Clearance, Renovation & Removals: an example project from our portfolio.",
+    "description": "Clearance, Renovation & Removals is an example project that we built as a concept to show how a business with several services can present itself clearly and drive enquiries. It is not a client project. Company name and contact details are placeholders.",
     "facts": [
       {
         "title": "Six services explained one by one",
@@ -47,7 +47,7 @@
         "description": "Plus selectable colour themes as a demo, in four languages."
       }
     ],
-    "button": "View Entrümpelung, Maler & Umzug",
+    "button": "View Entrümpelung, Renovierung & Umzug",
     "note": "Example project. All content serves only to present the concept."
   },
   "offer": {
@@ -91,9 +91,9 @@
     "title": "Maybe one of these pages fits better.",
     "items": [
       {
-        "label": "Is it just about a single campaign or offer?",
-        "linkLabel": "More on Landing page creation",
-        "href": "/landingpage-erstellen-lassen"
+        "label": "Are you a painting or flooring firm?",
+        "linkLabel": "Website for painters",
+        "href": "/website-fuer-malerbetrieb"
       },
       {
         "label": "Do you need a general company website?",
@@ -125,7 +125,7 @@
         "answer": "Yes. We build websites for painters, renovation and removal businesses in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
       },
       {
-        "question": "Is Clearance, Painting & Removals a real client project?",
+        "question": "Is Clearance, Renovation & Removals a real client project?",
         "answer": "No. It is an example project that we built as a concept to show our work on a trades topic. Concept projects are labelled as such in the portfolio."
       },
       {

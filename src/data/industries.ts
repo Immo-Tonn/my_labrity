@@ -90,6 +90,17 @@ export const INDUSTRIES = {
     demoHost: 'remont-rot',
     demoLangs: ['de', 'en', 'ru'],
   },
+  malerbetrieb: {
+    path: '/website-fuer-malerbetrieb',
+    dataFile: 'industry-malerbetrieb',
+    image: {
+      src: '/images/projects/maler-boden.webp',
+      width: 1600,
+      height: 960,
+    },
+    demoHost: 'remont-blau-demo',
+    demoLangs: ['de', 'en', 'ru'],
+  },
 } as const satisfies Record<string, IndustryConfig>;
 
 export type IndustrySlug = keyof typeof INDUSTRIES;
