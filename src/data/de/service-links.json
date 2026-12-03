@@ -76,7 +76,7 @@
     },
     {
       "title": "Website für Handwerker",
-      "description": "Auftritt für Maler, Renovierung, Entrümpelung und Umzug mit Gewerk, Region und direkter Anfrage.",
+      "description": "Auftritt für Renovierung, Entrümpelung und Umzug mit Gewerk, Region und direkter Anfrage.",
       "href": "/website-fuer-handwerker",
       "linkLabel": "Mehr erfahren"
     },
@@ -84,6 +84,12 @@
       "title": "Website für Autowerkstatt",
       "description": "Werkstatt-Auftritt mit klaren Leistungen, ehrlichen Kosten und schneller Terminanfrage.",
       "href": "/website-fuer-autowerkstatt",
+      "linkLabel": "Mehr erfahren"
+    },
+    {
+      "title": "Website für Malerbetrieb",
+      "description": "Auftritt für Maler, Lackierer und Bodenleger mit Leistungen, Farbberater und direkter Anfrage.",
+      "href": "/website-fuer-malerbetrieb",
       "linkLabel": "Mehr erfahren"
     }
   ],

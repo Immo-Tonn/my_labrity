@@ -72,6 +72,11 @@ const PAGES: {
     priority: 0.8,
   },
   {
+    path: '/website-fuer-malerbetrieb',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
     path: '/landingpage-erstellen-lassen',
     changeFrequency: 'weekly',
     priority: 0.9,

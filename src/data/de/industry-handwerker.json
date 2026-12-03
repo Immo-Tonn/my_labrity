@@ -2,14 +2,14 @@
   "breadcrumbParentLabel": "Leistungen",
   "meta": {
     "title": "Website für Handwerker in Münster | Labrity",
-    "description": "Websites für Handwerker, Maler, Entrümpelung und Umzug in Münster: Leistungen, Einsatzgebiet, Anfrage. Mit Konzeptbeispiel Entrümpelung, Maler & Umzug."
+    "description": "Websites für Handwerker, Renovierung, Entrümpelung und Umzug in Münster: Leistungen, Gebiet, Anfrage. Beispiel: Entrümpelung, Renovierung & Umzug."
   },
   "hero": {
     "kicker": "Website für Handwerker in Münster",
-    "title": "Maler, Renovierung, Entrümpelung und Umzug: alles aus einer Hand zeigen.",
+    "title": "Renovierung, Entrümpelung und Umzug: alles aus einer Hand zeigen.",
     "description": "Wer renovieren, ausziehen oder eine Wohnung auflösen muss, sucht einen Betrieb, der alles übernimmt. Die Seite zeigt Gewerk, Region und Leistungen sofort und führt auf dem Handy direkt zur Anfrage."
   },
-  "imageAlt": "Konzeptprojekt Entrümpelung, Maler & Umzug aus dem Labrity Portfolio: Startseite einer Handwerker-Website mit großer Überschrift und Anfrage-Button",
+  "imageAlt": "Konzeptprojekt Entrümpelung, Renovierung & Umzug aus dem Labrity Portfolio: Startseite einer Handwerker-Website mit großer Überschrift und Anfrage-Button",
   "needs": {
     "kicker": "Worauf es ankommt",
     "title": "Was eine Handwerker-Website leisten muss.",
@@ -31,8 +31,8 @@
   },
   "example": {
     "kicker": "Konzeptprojekt",
-    "title": "Entrümpelung, Maler & Umzug: ein Beispielprojekt aus unserem Portfolio.",
-    "description": "Entrümpelung, Maler & Umzug ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um zu zeigen, wie ein Betrieb mit mehreren Leistungen verständlich und anfragestark auftreten kann. Es ist kein Kundenprojekt. Firmenname und Kontaktdaten sind Platzhalter.",
+    "title": "Entrümpelung, Renovierung & Umzug: ein Beispielprojekt aus unserem Portfolio.",
+    "description": "Entrümpelung, Renovierung & Umzug ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um zu zeigen, wie ein Betrieb mit mehreren Leistungen verständlich und anfragestark auftreten kann. Es ist kein Kundenprojekt. Firmenname und Kontaktdaten sind Platzhalter.",
     "facts": [
       {
         "title": "Sechs Leistungen einzeln erklärt",
@@ -47,7 +47,7 @@
         "description": "Dazu wählbare Farbthemen als Demo, in vier Sprachen."
       }
     ],
-    "button": "Entrümpelung, Maler & Umzug ansehen",
+    "button": "Entrümpelung, Renovierung & Umzug ansehen",
     "note": "Beispielprojekt. Alle Inhalte dienen ausschließlich der Konzeptdarstellung."
   },
   "offer": {
@@ -91,9 +91,9 @@
     "title": "Vielleicht passt eine dieser Seiten besser.",
     "items": [
       {
-        "label": "Es geht nur um eine einzelne Aktion oder ein Angebot?",
-        "linkLabel": "Mehr zu Landingpage erstellen lassen",
-        "href": "/landingpage-erstellen-lassen"
+        "label": "Sie sind Maler- oder Bodenlegerbetrieb?",
+        "linkLabel": "Website für Malerbetrieb",
+        "href": "/website-fuer-malerbetrieb"
       },
       {
         "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
@@ -125,7 +125,7 @@
         "answer": "Ja. Wir erstellen Websites für Maler, Renovierungs- und Umzugsbetriebe in Münster, im Münsterland und in ganz Deutschland. Abstimmung und Umsetzung laufen bequem online."
       },
       {
-        "question": "Ist Entrümpelung, Maler & Umzug ein echtes Kundenprojekt?",
+        "question": "Ist Entrümpelung, Renovierung & Umzug ein echtes Kundenprojekt?",
         "answer": "Nein. Es ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um unsere Arbeit an einem Handwerksthema zu zeigen. Konzeptprojekte sind im Portfolio entsprechend gekennzeichnet."
       },
       {

@@ -189,8 +189,9 @@
       "Billyard": "Leisure & Billiards",
       "Pizza & Döner": "Food & Delivery",
       "Hausarztpraxis Weber": "Health & Practice",
-      "Clearance, Painting & Removals": "Trades & Renovation",
-      "Car Garage": "Automotive & Garage"
+      "Car Garage": "Automotive & Garage",
+      "Clearance, Renovation & Removals": "Trades & Renovation",
+      "Painting and Floors": "Painting & Flooring"
     },
     "blackSection": {
       "kicker": "In Development",
@@ -368,7 +369,7 @@
         "detailHref": "/website-fuer-arztpraxis"
       },
       {
-        "title": "Clearance, Painting & Removals",
+        "title": "Clearance, Renovation & Removals",
         "description": "Example project: a multilingual website for a company that offers house clearance, painting, flooring, drywall, bathrooms and removals from one source — with services overview, process, FAQ, guide pages and WhatsApp enquiry.",
         "imageVariant": "second",
         "image": "/images/projects/renovierung-entruempelung.webp",
@@ -386,6 +387,16 @@
         "kind": "concept",
         "detailLabel": "Websites for car garages",
         "detailHref": "/website-fuer-autowerkstatt"
+      },
+      {
+        "title": "Painting and Floors",
+        "description": "Example project: a multilingual website for a painting firm that also fits floors — with eight services explained one by one, a colour picker, a before-and-after comparison, a section for property managers, FAQ, guides and enquiries via WhatsApp.",
+        "imageVariant": "second",
+        "image": "/images/projects/maler-boden.webp",
+        "href": "https://remont-blau-demo.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for painters",
+        "detailHref": "/website-fuer-malerbetrieb"
       }
     ]
   },

@@ -76,7 +76,7 @@
     },
     {
       "title": "Website for tradespeople",
-      "description": "A presence for painters, renovation, clearance and removals, with trade, region and direct enquiry.",
+      "description": "A presence for renovation, clearance and removals, with trade, region and direct enquiry.",
       "href": "/website-fuer-handwerker",
       "linkLabel": "Learn more"
     },
@@ -84,6 +84,12 @@
       "title": "Website for a car garage",
       "description": "A garage presence with clear services, honest costs and a quick booking request.",
       "href": "/website-fuer-autowerkstatt",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for a painting firm",
+      "description": "A presence for painters, decorators and floor fitters with services, colour picker and direct enquiry.",
+      "href": "/website-fuer-malerbetrieb",
       "linkLabel": "Learn more"
     }
   ],

@@ -1,0 +1,185 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Web Design for Painters & Decorators in Münster",
+    "description": "Website for painting and decorating firms and floor fitters in Münster: clear services, colour picker, fixed-price enquiry. Nationwide."
+  },
+  "hero": {
+    "kicker": "Website for painters & floor fitters in Münster",
+    "title": "Enquiries for paint, wallpaper and floors.",
+    "description": "Anyone who wants walls painted, wallpapered or a new floor fitted usually compares several firms and enquires where they understand at once what is on offer. Your homepage therefore has to show what you do, how a fixed price comes about and how to reach you. We build websites for painting and decorating firms and floor fitters with clearly explained services, a colour picker and a short route to an enquiry."
+  },
+  "imageAlt": "Malerarbeiten und Böden example project from the Labrity portfolio: home page of a painting firm website with a large headline and an enquiry button",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What customers check before they enquire.",
+    "description": "Hiring a painter means letting strangers into your home. That is why the page decides whether someone gets in touch.",
+    "items": [
+      {
+        "title": "Which jobs are offered?",
+        "description": "Painting, wallpapering, filling, flooring: each service explained on its own and in plain terms."
+      },
+      {
+        "title": "Price and process made clear",
+        "description": "How the price is worked out, whether there is a fixed price upfront, how long it takes and what to clear beforehand."
+      },
+      {
+        "title": "Do you work in my town?",
+        "description": "Service area, phone number and WhatsApp are visible at once, with a clean foundation for search in Münster."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Painting and floors: an example project.",
+    "description": "This project is an example by Labrity, not a client project: a sample website for a painting firm that also fits floors. Company name, contact details and figures are placeholders and are replaced for your business.",
+    "facts": [
+      {
+        "title": "Eight services explained one by one",
+        "description": "From painting and wallpapering to laminate and vinyl, with a four-step process."
+      },
+      {
+        "title": "Colour picker and before-and-after",
+        "description": "Try wall colours and floors directly on the page, plus a before-and-after comparison for finished rooms."
+      },
+      {
+        "title": "A section for property managers",
+        "description": "A separate area for tenant changes, stairwells and commercial work, plus an enquiry form prepared for WhatsApp."
+      }
+    ],
+    "button": "View Malerarbeiten und Böden",
+    "note": "Example project. Company name, contact details and figures are placeholders."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "What a website for a painting firm should be able to do.",
+    "description": "A painting firm sells visible results and reliability. The website therefore shows services, process and way of working, not just paint buckets. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Services explained one by one",
+        "description": "Painting, wallpapering, filling, laminate, vinyl and drywall, each with its own page."
+      },
+      {
+        "title": "Colour picker",
+        "description": "Customers try wall colours on the page and ask for their preferred shade."
+      },
+      {
+        "title": "Before-and-after comparison",
+        "description": "Proof of clean work, with your own genuine photos."
+      },
+      {
+        "title": "Process and fixed price",
+        "description": "From the message to the fixed price to the final inspection, in clear steps."
+      },
+      {
+        "title": "Property managers and commercial",
+        "description": "A separate area for tenant changes, stairwells and offices."
+      },
+      {
+        "title": "Guides and local visibility",
+        "description": "Questions on costs, drying time and colour choice, service area and room for genuine reviews."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Show what you can do.",
+    "description": "A good painting firm website lives on real work, clear services and a visible contact. Invented reviews or references do not belong on it. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Do you offer several trades?",
+        "linkLabel": "Website for tradespeople",
+        "href": "/website-fuer-handwerker"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "Does a painting firm need its own website?",
+        "answer": "Yes, if you want to win new customers. Many people search Google for a painter in their town. A website of your own shows services, process, service area and enquiry in one place and makes you independent of comparison portals."
+      },
+      {
+        "question": "What belongs on a painting firm's website?",
+        "answer": "The key building blocks are: services explained one by one (painting, wallpapering, filling, flooring), project photos and before-and-after comparisons, the process up to handover, the service area, contact by phone, form or WhatsApp, plus legal notice and privacy policy. Reviews and credentials follow as soon as genuine ones exist."
+      },
+      {
+        "question": "What is the difference between a homepage and a website?",
+        "answer": "In everyday use both mean the same thing: your online presence. Strictly speaking, the homepage is the start page, while the website covers all subpages such as services, process and contact. For a painting firm, a website with a page for each service pays off, so that customers and Google find exactly what they search for."
+      },
+      {
+        "question": "Is the project shown a real client?",
+        "answer": "No. It is an example project by Labrity with placeholders. It shows how such a website can be built. Name, contact details, images and figures are replaced for your business."
+      },
+      {
+        "question": "Can customers enquire directly through the website?",
+        "answer": "Yes. The enquiry can go through a form whose text appears ready-made in WhatsApp, or by phone and email. Which route suits your customers we decide in the first call."
+      },
+      {
+        "question": "Can I add before-and-after photos and a colour picker?",
+        "answer": "Yes. The before-and-after comparison relies on your own photos. The colour picker shows wall and floor colours as an approximation; you still agree the exact shade with the customer on site."
+      },
+      {
+        "question": "Is a multilingual website possible?",
+        "answer": "Yes. The example project runs in German, English, Russian and Arabic. Which languages make sense depends on your customers."
+      },
+      {
+        "question": "Do you build websites for painting firms in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for painting firms in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      },
+      {
+        "question": "Will my website be found on Google in my town?",
+        "answer": "The aim is that customers find you when they search for “painter” plus your town. Clear service pages, named service locations, clean technical foundations, a Google business profile and genuine reviews help with that. Nobody can guarantee a ranking, but we set up these foundations together."
+      },
+      {
+        "question": "Does the website also suit painters and varnishers doing facades and lacquer work?",
+        "answer": "Yes. The example project shows interior work and floors. If your firm offers facades, lacquer work or wood protection, those services get their own sections with your photos."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  }
+}

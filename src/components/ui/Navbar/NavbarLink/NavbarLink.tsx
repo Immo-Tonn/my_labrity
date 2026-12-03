@@ -22,6 +22,7 @@ const PARENT_SECTION: Record<string, string> = {
   '/website-fuer-apartments': '/services',
   '/website-fuer-handwerker': '/services',
   '/website-fuer-autowerkstatt': '/services',
+  '/website-fuer-malerbetrieb': '/services',
 };
 
 // Locale-free comparison, so "/ru/blog/slug" highlights "Blog" just like
