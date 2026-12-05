@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 import DataRain from '@/components/ui/DataRain';
 import HelixRibbonHero from '@/components/ui/HelixRibbonHero/HelixRibbonHero';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
+import { useLanguage } from '@/utils/LanguageContext';
 
 type HeroData = {
   kicker: string;
@@ -15,6 +16,14 @@ type HeroData = {
 };
 
 type Project = { title: string; image: string };
+
+// Label of the arrow that unfolds the description on phones.
+const BIO_TOGGLE_LABEL: Record<string, string> = {
+  de: 'Beschreibung anzeigen',
+  en: 'Show description',
+  ru: 'Показать описание',
+  ua: 'Показати опис',
+};
 
 // Closing mosaic: six photos that scatter, then merge into one picture.
 const GALLERY = [1, 2, 3, 4, 5, 6].map(n => ({
@@ -35,6 +44,7 @@ export default function HomeHelixHero({
   projects: Project[];
   scrollLabel: string;
 }) {
+  const { lang } = useLanguage();
   // The ribbon paints its project shots as CSS backgrounds, which the browser
   // only fetches and decodes once they scroll into view. Warm them up now.
   const warmKey = [
@@ -94,6 +104,7 @@ export default function HomeHelixHero({
       count={`( ${hero.kicker} )`}
       bio={hero.description}
       scrollHint={scrollLabel}
+      bioToggleLabel={BIO_TOGGLE_LABEL[lang] ?? BIO_TOGGLE_LABEL.en}
       background="#111111"
       foreground="#F7F7F5"
       fontHref={null}

@@ -60,6 +60,8 @@ export interface HelixRibbonHeroProps {
   count?: string;
   bio?: string;
   scrollHint?: string;
+  /** Accessible label of the arrow that unfolds the description on phones. */
+  bioToggleLabel?: string;
   /** Field colour. */
   background?: string;
   /** Type colour. */
@@ -238,7 +240,8 @@ const CSS = [
   // and the description sits higher, leaving a row for the cookie button.
   '.hrh-root .hrh-bio,.hrh-root .hrh-count{font-family:var(--hrh-head);font-weight:600;letter-spacing:-0.02em;text-transform:none;background:linear-gradient(180deg,#f6f8ff 0%,#aab6d3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}',
   '.hrh-root[data-liqtext=on] .hrh-bio,.hrh-root[data-liqtext=on] .hrh-count{background:none;-webkit-text-fill-color:transparent;color:transparent}',
-  '@media (max-width:767px){.hrh-bio{margin-bottom:52px}.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
+  '.hrh-bio-toggle{display:none}',
+  '@media (max-width:767px){.hrh-bio{display:none;margin-bottom:52px}.hrh-bio[data-open=true]{display:block}.hrh-bio-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#f7f8ff;border:1px solid rgba(247,247,245,.55);background:rgba(17,17,17,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);cursor:pointer;margin-bottom:52px}.hrh-bio-toggle[aria-expanded=true]{margin-bottom:0}.hrh-bio-toggle svg{transition:transform .25s cubic-bezier(.23,1,.32,1)}.hrh-bio-toggle[aria-expanded=true] svg{transform:rotate(180deg)}.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
   '.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:18px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-grid{position:absolute;inset:0;z-index:5;pointer-events:none}',
@@ -284,6 +287,7 @@ export default function HelixRibbonHero({
   count = '( 12 projects )',
   bio = 'Kedhareswer is a designer and front-end developer making interfaces, identities and motion for Client 1, Client 2 and Client 3.',
   scrollHint = 'Scroll down',
+  bioToggleLabel = 'Show description',
   background = '#f2140c',
   foreground = '#f7f3ee',
   autoPlay = false,
@@ -308,6 +312,9 @@ export default function HelixRibbonHero({
   const portRef = React.useRef(null as HTMLDivElement | null);
   const countRef = React.useRef(null as HTMLDivElement | null);
   const footRef = React.useRef(null as HTMLDivElement | null);
+  // On phones the description is folded behind an arrow.
+  const [bioOpen, setBioOpen] = React.useState(false);
+  const relayoutRef = React.useRef(null as (() => void) | null);
   const gridRef = React.useRef(null as HTMLDivElement | null);
   const bgRef = React.useRef(null as HTMLDivElement | null);
   const liqRef = React.useRef(null as HTMLCanvasElement | null);
@@ -984,6 +991,7 @@ export default function HelixRibbonHero({
     window.addEventListener('scroll', onScroll, { passive: true });
     const ro = new ResizeObserver(() => layout());
     ro.observe(stage);
+    relayoutRef.current = layout;
     layout();
     cur = auto ? 0 : target();
     draw(true);
@@ -997,6 +1005,7 @@ export default function HelixRibbonHero({
       window.removeEventListener('touchstart', onUser);
       window.removeEventListener('keydown', onUser);
       window.removeEventListener('scroll', onScroll);
+      relayoutRef.current = null;
       liq?.destroy();
       root.removeAttribute('data-liquid');
     };
@@ -1012,6 +1021,12 @@ export default function HelixRibbonHero({
     headlineFont,
     headlineWeight,
   ]);
+
+  // Folding or unfolding the description changes what the glass has to draw.
+  React.useEffect(() => {
+    const id = requestAnimationFrame(() => relayoutRef.current?.());
+    return () => cancelAnimationFrame(id);
+  }, [bioOpen]);
 
   const letters = (text: string, delay0: number) =>
     Array.from(text).map((c, i) => (
@@ -1236,7 +1251,27 @@ export default function HelixRibbonHero({
         </div>
 
         <div ref={footRef} className="hrh-foot">
-          <p className="hrh-bio hrh-fade">{bio}</p>
+          <button
+            type="button"
+            className="hrh-bio-toggle hrh-fade"
+            aria-expanded={bioOpen}
+            aria-controls="hrh-bio"
+            aria-label={bioToggleLabel}
+            onClick={() => setBioOpen(open => !open)}
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path
+                d="M5 9l7 7 7-7"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="square"
+              />
+            </svg>
+          </button>
+          <p id="hrh-bio" className="hrh-bio hrh-fade" data-open={bioOpen}>
+            {bio}
+          </p>
           {actions ? (
             <div
               className="hrh-fade"
