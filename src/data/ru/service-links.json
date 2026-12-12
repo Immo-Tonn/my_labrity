@@ -91,6 +91,24 @@
       "description": "Образ для маляров и укладчиков пола: услуги, подбор цвета и прямая заявка.",
       "href": "/website-fuer-malerbetrieb",
       "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для риелтора",
+      "description": "Образ для риелторов: услуги, презентация объектов и прямой контакт.",
+      "href": "/website-fuer-immobilienmakler",
+      "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для бизнес-консультанта",
+      "description": "Образ консультанта: ясная позиция, услуги и путь к первой встрече.",
+      "href": "/website-fuer-unternehmensberater",
+      "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для детейлинга авто",
+      "description": "Образ детейлинга: видимое качество, услуги и запись.",
+      "href": "/website-fuer-fahrzeugaufbereitung",
+      "linkLabel": "Подробнее"
     }
   ],
   "description": "Мы работаем с компаниями по всей земле Северный Рейн-Вестфалия и за её пределами.",

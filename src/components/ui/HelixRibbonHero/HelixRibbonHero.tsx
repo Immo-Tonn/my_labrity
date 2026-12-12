@@ -1161,13 +1161,19 @@ export default function HelixRibbonHero({
         {headlineGlass && (
           <canvas ref={liqRef} className="hrh-liq" aria-hidden="true" />
         )}
+        {/* The real heading: one plain-text H1 with the complete headline
+            ("greeting name"), so search engines and screen readers get
+            "Websites, die überzeugen." The animated per-letter lines below are
+            decorative (aria-hidden) and would otherwise split the headline
+            into "Websites,die" inside the H1 and "überzeugen." outside of it. */}
+        <h1 className="sr-only">{greeting + ' ' + name}</h1>
         <div ref={viewRef} className="hrh-view">
           <div className="hrh-scene">
-            <h1
+            <div
               ref={l1Ref}
               className="hrh-line"
               style={{ margin: 0 }}
-              aria-label={greeting + ' ' + name}
+              aria-hidden="true"
             >
               <span data-lead="" style={{ display: 'inline-block' }}>
                 {letters(firstWord + ' ', 0.08)}
@@ -1176,7 +1182,7 @@ export default function HelixRibbonHero({
                 restWords.trimStart(),
                 0.08 + (firstWord.length + 1) * 0.045,
               )}
-            </h1>
+            </div>
             <div ref={portRef} className="hrh-port">
               <img
                 src={portrait}

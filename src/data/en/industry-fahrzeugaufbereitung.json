@@ -1,0 +1,169 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Website for Car Detailing in Münster | Labrity",
+    "description": "Website for car detailing and valeting in Münster: services, prices and booking request made clear. Example: FN Detailing."
+  },
+  "hero": {
+    "kicker": "Website for car detailing in Münster",
+    "title": "Make quality visible before anyone picks up the phone.",
+    "description": "A detailing studio lives on visible quality. Your website shows what you can do in the first seconds, organises services and prices clearly and leads straight to a booking request on mobile."
+  },
+  "imageAlt": "FN Detailing concept project from the Labrity portfolio: an editorially designed landing page for a detailing studio",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What a detailing website has to do.",
+    "description": "Customers entrust their car only to a studio whose quality they can see beforehand.",
+    "items": [
+      {
+        "title": "Quality in the first seconds",
+        "description": "Strong images and large typography show your standard before anyone reads a service."
+      },
+      {
+        "title": "Services and prices clear",
+        "description": "Preparation, paint enhancement, ceramic coating: clearly organised, prices as you prefer."
+      },
+      {
+        "title": "Booking request in seconds",
+        "description": "Form or phone, reachable on mobile with one tap."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "FN Detailing: a fictional studio as an example.",
+    "description": "FN Detailing is an example project that we built as a concept to show what a detailing presence can look like. It is not a client project.",
+    "facts": [
+      {
+        "title": "Large-format typography",
+        "description": "Animated sections and a laser preloader set the tone as soon as the page loads."
+      },
+      {
+        "title": "Services, process, gallery",
+        "description": "Services and prices, process, “why us”, gallery and FAQ clearly structured."
+      },
+      {
+        "title": "Multilingual",
+        "description": "The concept site is available in four languages, with language and theme switch in the header."
+      }
+    ],
+    "button": "View FN Detailing",
+    "note": "Example project. All content serves only to present the concept."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for a detailing website.",
+    "description": "Which building blocks you need depends on your studio. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Home page with a strong opening",
+        "description": "A hero that shows standard and quality at once."
+      },
+      {
+        "title": "Services and prices",
+        "description": "Packages clearly laid out, with a clear distinction between services."
+      },
+      {
+        "title": "Gallery and before-and-after",
+        "description": "Your work in the centre, with your own genuine photos."
+      },
+      {
+        "title": "Process",
+        "description": "From enquiry to hand-over in clear steps."
+      },
+      {
+        "title": "Booking request",
+        "description": "A short route by form, phone or WhatsApp."
+      },
+      {
+        "title": "Technology and visibility",
+        "description": "Fast pages, local foundations for search and room for genuine reviews."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Show what you can do.",
+    "description": "A detailing website convinces through real results, clear services and honest prices. Invented reviews or references do not belong on it. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Do you run a car garage?",
+        "linkLabel": "Website for a car garage",
+        "href": "/website-fuer-autowerkstatt"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "Does a detailing studio need its own website?",
+        "answer": "Yes. Customers search Google for detailing in their town and compare studios. Your website shows quality, services and appointments in one place and makes you independent of portals."
+      },
+      {
+        "question": "How much does a website for a detailing studio cost?",
+        "answer": "It depends on the scope: number of pages, gallery, languages and features. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+      },
+      {
+        "question": "Is FN Detailing a real client?",
+        "answer": "No. FN Detailing is an example project that we built as a concept to show our work on a detailing topic. Concept projects are labelled as such in the portfolio."
+      },
+      {
+        "question": "Does the website need sound and animation?",
+        "answer": "No. In the concept an optional engine sound can be switched on by click. Whether animation and sound suit your studio, we discuss in a conversation."
+      },
+      {
+        "question": "How do I show before-and-after results?",
+        "answer": "With a gallery or a before-and-after comparison made from your own genuine photos. It is the strongest proof of clean work."
+      },
+      {
+        "question": "Do you build websites for detailing studios in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for car detailers in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  }
+}

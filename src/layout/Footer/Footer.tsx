@@ -6,7 +6,16 @@ import CookieSettingsButton from '@/components/common/CookieSettingsButton';
 import { BackToTop } from '@/components/ui/BackToTop';
 import BackgroundVideoToggle from '@/components/common/BackgroundVideoToggle';
 
+interface FooterLink {
+  label: string;
+  href: string;
+}
+
 interface FooterProps {
+  // Service and industry pages, shown as a link row on every page so that
+  // they are linked from the whole site (internal linking / crawlability).
+  serviceLinks?: FooterLink[];
+  serviceLinksLabel?: string;
   toTopLabel: string;
   webLabel: string;
   policyLabel: string;
@@ -20,6 +29,8 @@ interface FooterProps {
 // addition is the back-to-top arrow, which is absolutely positioned on the top
 // border so it never moves or overlaps any original element.
 export const Footer: React.FC<FooterProps> = ({
+  serviceLinks = [],
+  serviceLinksLabel,
   toTopLabel,
   webLabel,
   policyLabel,
@@ -39,6 +50,25 @@ export const Footer: React.FC<FooterProps> = ({
       </div>
 
       <div className="container">
+        {serviceLinks.length > 0 && (
+          <nav
+            aria-label={serviceLinksLabel}
+            className="mb-6 border-b border-[#F7F7F5]/15 pb-6"
+          >
+            <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2 md:justify-start">
+              {serviceLinks.map(link => (
+                <li key={link.href}>
+                  <LocalizedLink
+                    href={link.href}
+                    className="font-montserrat text-[11px] uppercase tracking-[0.12em] text-[#F7F7F5]/55 transition duration-300 hover:text-[#F7F7F5] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F7F7F5]"
+                  >
+                    {link.label}
+                  </LocalizedLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
         <div className="flex flex-col gap-6 xl:flex-row xl:items-baseline xl:justify-between">
           <div className="flex flex-col gap-4 md:flex-row md:items-baseline md:justify-between xl:flex-1">
             <LocalizedLink

@@ -1,0 +1,169 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Webdesign Immobilienmakler Münster: Website erstellen lassen",
+    "description": "Webdesign für Immobilienmakler in Münster: Website erstellen lassen mit Objektpräsentation, Leistungen und Kontakt. Beispiel: Immo Tonn."
+  },
+  "hero": {
+    "kicker": "Website für Immobilienmakler in Münster",
+    "title": "Seriös und klar: Objekte, Leistungen und Kontakt auf einen Blick.",
+    "description": "Wer eine Immobilie kaufen, verkaufen oder bewerten lassen will, sucht einen Makler, dem er vertraut. Ihre Website zeigt Leistungen, Objekte und Ansprechpartner klar und führt auf dem Handy direkt zur Anfrage."
+  },
+  "imageAlt": "Immo Tonn aus dem Labrity Portfolio: Immobilien-Website mit klarem Aufbau und professioneller Objektpräsentation",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Was eine Makler-Website leisten muss.",
+    "description": "Kunden vergleichen Makler vor dem ersten Anruf. Die Seite entscheidet, ob sie Ihnen ihre Immobilie anvertrauen.",
+    "items": [
+      {
+        "title": "Vertrauen vor dem ersten Gespräch",
+        "description": "Leistungen, Ansprechpartner und Arbeitsweise sind klar dargestellt, ohne große Versprechen."
+      },
+      {
+        "title": "Objekte ansprechend gezeigt",
+        "description": "Gute Bilder, klare Eckdaten und eine einfache Anfrage pro Objekt."
+      },
+      {
+        "title": "Auffindbar in Münster",
+        "description": "Region, Leistungen und Kontakt sind sauber aufgebaut, damit Suchmaschinen Ihr Büro richtig zuordnen."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Projekt aus dem Portfolio",
+    "title": "Immo Tonn: eine Immobilien-Website aus unserem Portfolio.",
+    "description": "Immo Tonn ist ein Projekt aus unserem Portfolio: eine mehrseitige Website mit klarem Aufbau, hochwertigem Erscheinungsbild und verständlicher Objektpräsentation.",
+    "facts": [
+      {
+        "title": "Klarer Aufbau",
+        "description": "Objekte, Leistungen und Kontakt sind in einer übersichtlichen Struktur zu finden."
+      },
+      {
+        "title": "Hochwertiger Auftritt",
+        "description": "Ein ruhiges, professionelles Erscheinungsbild, das Vertrauen schafft."
+      },
+      {
+        "title": "Mehrseitig und mobil",
+        "description": "Mehrere Seiten mit eigener Struktur, auf Handy und Desktop gut lesbar."
+      }
+    ],
+    "button": "Immo Tonn ansehen",
+    "note": "Projekt aus dem Labrity Portfolio."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Bausteine für eine Makler-Website.",
+    "description": "Welche Bausteine Sie brauchen, hängt von Ihrem Büro ab. Das ist eine Auswahl, kein festes Paket.",
+    "items": [
+      {
+        "title": "Startseite mit Leistungen",
+        "description": "Ein Einstieg, der Verkauf, Vermietung und Bewertung verständlich macht."
+      },
+      {
+        "title": "Objektseiten",
+        "description": "Bilder, Eckdaten und eine einfache Anfrage je Objekt."
+      },
+      {
+        "title": "Wertermittlung und Kontakt",
+        "description": "Ein klarer Weg für Eigentümer, die ihre Immobilie bewerten lassen möchten."
+      },
+      {
+        "title": "Über das Büro",
+        "description": "Team, Arbeitsweise und Einsatzgebiet, ohne erfundene Zahlen oder Bewertungen."
+      },
+      {
+        "title": "Mehrsprachigkeit",
+        "description": "Auf Wunsch in mehreren Sprachen, sauber für Suchmaschinen strukturiert."
+      },
+      {
+        "title": "Technik und Sichtbarkeit",
+        "description": "Schnelle Seiten, lokale Grundlagen für die Suche und Platz für echte Bewertungen."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Eigene Website neben den Portalen.",
+    "description": "Immobilienportale bringen Reichweite, die eigene Website bringt Vertrauen und direkte Anfragen. Pflichtangaben und Exposé-Inhalte sollten Sie rechtlich prüfen lassen. Und: Platzierungen bei Google kann niemand seriös zusichern."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Vielleicht passt eine dieser Seiten besser.",
+    "items": [
+      {
+        "label": "Sind Sie Berater oder Finanzdienstleister?",
+        "linkLabel": "Website für Unternehmensberater",
+        "href": "/website-fuer-unternehmensberater"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Was Sie vorher wissen möchten.",
+    "items": [
+      {
+        "question": "Brauche ich als Makler eine eigene Website neben den Portalen?",
+        "answer": "Ja, wenn Sie direkte Anfragen und Vertrauen aufbauen möchten. Portale zeigen viele Anbieter nebeneinander, Ihre Website zeigt nur Sie, Ihre Leistungen und Ihre Arbeitsweise."
+      },
+      {
+        "question": "Was kostet eine Website für einen Immobilienmakler?",
+        "answer": "Das hängt vom Umfang ab: Anzahl der Seiten, Objektdarstellung, Sprachen und Funktionen. Eine Orientierung geben unsere Pakete und Preise. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch, ohne Verpflichtung."
+      },
+      {
+        "question": "Kann die Website Objekte aus meiner Maklersoftware anzeigen?",
+        "answer": "Das hängt von Ihrer Software und deren Schnittstellen ab. Wir besprechen im Gespräch, ob Objekte automatisch übernommen oder gepflegt werden und was für Ihr Büro sinnvoll ist."
+      },
+      {
+        "question": "Wird die Website bei Google in Münster gefunden?",
+        "answer": "Das Ziel ist, dass Kunden Sie bei Suchen wie „Makler Münster“ finden. Dafür sorgen klare Leistungsseiten, genannte Einsatzorte, saubere Technik, ein Google-Unternehmensprofil und echte Bewertungen. Eine Platzierung kann niemand garantieren."
+      },
+      {
+        "question": "Was muss ich als Makler rechtlich auf der Website beachten?",
+        "answer": "Impressum, Datenschutzerklärung und je nach Angebot weitere Pflichtangaben gehören dazu. Wir bauen die Struktur dafür, die rechtliche Prüfung der Texte sollten Sie aber fachkundig vornehmen lassen."
+      },
+      {
+        "question": "Erstellen Sie Websites für Makler in Münster und Umgebung?",
+        "answer": "Ja. Wir erstellen Websites für Immobilienmakler in Münster, im Münsterland und in ganz Deutschland. Abstimmung und Umsetzung laufen bequem online."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Mehr dazu im Blog.",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Betrieb verdient einen starken Auftritt.",
+    "description": "Erzählen Sie uns kurz von Ihrem Betrieb und Ihrem Vorhaben. Wir melden uns mit einer ehrlichen Einschätzung.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  }
+}

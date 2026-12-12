@@ -2,7 +2,8 @@
   "hero": {
     "kicker": "Blog",
     "title": "Wissen für Ihre Website-Entscheidung.",
-    "description": "Keine Trends, keine Listicles — klare Antworten auf reale Fragen, die vor, während und nach einem Website-Projekt entstehen."
+    "description": "Keine Trends, keine Listicles — klare Antworten auf reale Fragen, die vor, während und nach einem Website-Projekt entstehen.",
+    "h1": "Blog: Ratgeber zu Website, Webdesign und SEO"
   },
   "articles": [
     "terminbuchung-verwaltung-software-kleine-betriebe",

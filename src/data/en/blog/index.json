@@ -2,7 +2,8 @@
   "hero": {
     "kicker": "Blog",
     "title": "Knowledge for your website decision.",
-    "description": "No trends, no listicles — clear answers to real questions that come up before, during, and after a website project."
+    "description": "No trends, no listicles — clear answers to real questions that come up before, during, and after a website project.",
+    "h1": "Blog: Guides on Websites, Web Design and SEO"
   },
   "articles": [
     "terminbuchung-verwaltung-software-kleine-betriebe",

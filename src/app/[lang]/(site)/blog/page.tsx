@@ -15,22 +15,22 @@ const PATH = '/blog';
 
 const META: Record<Language, { title: string; description: string }> = {
   de: {
-    title: 'Blog | Labrity',
+    title: 'Blog: Ratgeber zu Website, Webdesign & SEO | Labrity',
     description:
       'Klare Antworten auf echte Fragen rund um Website-Projekte, Webdesign, Webentwicklung und Relaunch — ohne Trends, ohne Listicles.',
   },
   en: {
-    title: 'Blog | Labrity',
+    title: 'Blog: Guides on Websites, Web Design & SEO | Labrity',
     description:
       'Clear answers to practical questions about website projects, web design, web development and relaunches — no trend pieces, no listicles.',
   },
   ru: {
-    title: 'Блог | Labrity',
+    title: 'Блог: советы о сайтах, веб-дизайне и SEO | Labrity',
     description:
       'Понятные ответы на практические вопросы о разработке сайтов, дизайне, технической части и обновлении сайта — без трендов и списков ради списков.',
   },
   ua: {
-    title: 'Блог | Labrity',
+    title: 'Блог: поради про сайти, вебдизайн і SEO | Labrity',
     description:
       'Зрозумілі відповіді на практичні питання про розробку сайтів, дизайн, технічну частину та оновлення сайту — без трендів і списків заради списків.',
   },
