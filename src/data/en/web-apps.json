@@ -290,5 +290,6 @@
     "title": "Let's discuss your solution.",
     "description": "Briefly describe your workflow. We will tell you honestly what can be built and prepare a personal quote.",
     "button": "Request a custom solution"
-  }
+  },
+  "answer": "A web app is custom software that runs in the browser, for example for appointment booking, customer management, time tracking or reporting. Labrity develops web apps for businesses in Münster to fit their processes instead of bending the processes to standard software. A personal quote follows after a conversation."
 }

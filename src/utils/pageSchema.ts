@@ -1,3 +1,4 @@
+import { buildBreadcrumbSchema } from '@/utils/breadcrumbSchema';
 import { SITE_URL } from '@/utils/siteUrl';
 import { withLocale, type Language } from '@/utils/localizedPath';
 
@@ -50,4 +51,38 @@ export function buildItemList(
       url: item.url,
     })),
   };
+}
+
+const HOME_LABEL: Record<Language, string> = {
+  de: 'Startseite',
+  en: 'Home',
+  ru: 'Главная',
+  ua: 'Головна',
+};
+
+const TOP_LEVEL_NAME: Record<
+  'portfolio' | 'prices' | 'contact' | 'ueber-uns' | 'blog',
+  Record<Language, string>
+> = {
+  portfolio: {
+    de: 'Portfolio',
+    en: 'Portfolio',
+    ru: 'Портфолио',
+    ua: 'Портфоліо',
+  },
+  prices: { de: 'Preise', en: 'Prices', ru: 'Цены', ua: 'Ціни' },
+  contact: { de: 'Kontakt', en: 'Contact', ru: 'Контакты', ua: 'Контакти' },
+  'ueber-uns': { de: 'Über uns', en: 'About us', ru: 'О нас', ua: 'Про нас' },
+  blog: { de: 'Blog', en: 'Blog', ru: 'Блог', ua: 'Блог' },
+};
+
+/** Breadcrumb trail "Home > page" for top-level pages. */
+export function buildTopLevelBreadcrumb(
+  page: keyof typeof TOP_LEVEL_NAME,
+  lang: Language,
+) {
+  return buildBreadcrumbSchema([
+    { name: HOME_LABEL[lang], url: withLocale('/', lang) },
+    { name: TOP_LEVEL_NAME[page][lang], url: withLocale(`/${page}`, lang) },
+  ]);
 }

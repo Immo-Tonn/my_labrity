@@ -8,6 +8,7 @@ import { InnerPhoto } from '@/components/common/InnerPhoto';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 
 import styles from './Process.module.css';
+import { AnswerBlock } from '@/components/common/AnswerBlock/AnswerBlock';
 
 type ProcessStep = {
   number: string;
@@ -23,6 +24,7 @@ type ProcessCard = {
 type RelatedArticleItem = { label: string; linkLabel: string; href: string };
 
 export type ProcessData = {
+  answer?: string;
   hero: {
     h1?: string;
     kicker: string;
@@ -200,6 +202,7 @@ export default function ProcessPageClient({
               >
                 {content.hero.description}
               </motion.p>
+              <AnswerBlock text={content.answer} />
             </motion.div>
 
             <InnerPhoto

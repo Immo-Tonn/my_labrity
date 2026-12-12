@@ -6,12 +6,14 @@ import { ArrowUpRight, HelpCircle } from 'lucide-react';
 
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
+import { AnswerBlock } from '@/components/common/AnswerBlock/AnswerBlock';
 
 type Item = { title: string; description: string };
 type FaqItem = { question: string; answer: string };
 type LinkItem = { label: string; linkLabel: string; href: string };
 
 export type FashionBrandsData = {
+  answer?: string;
   breadcrumbParentLabel: string;
   hero: { h1?: string; kicker: string; title: string; description: string };
   images: { heroAlt: string; lookbookAlt: string; visorAlt: string };
@@ -121,6 +123,7 @@ export default function FashionBrandsPageClient({
           <p className="mt-6 max-w-[760px] font-montserrat text-[15px] leading-8 text-neutral-500 md:text-[18px]">
             {content.hero.description}
           </p>
+          <AnswerBlock text={content.answer} />
 
           <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
             <a

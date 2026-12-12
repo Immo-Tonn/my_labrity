@@ -10,6 +10,7 @@ import BlogIndexPageClient, {
   type BlogIndexData,
   type BlogArticleSummary,
 } from './BlogIndexPageClient';
+import { buildTopLevelBreadcrumb } from '@/utils/pageSchema';
 
 const PATH = '/blog';
 
@@ -131,5 +132,15 @@ export default async function BlogPage({ params }: { params: PageParams }) {
     cta: index.cta,
   };
 
-  return <BlogIndexPageClient initialData={initialData} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(buildTopLevelBreadcrumb('blog', params.lang)),
+        }}
+      />
+      <BlogIndexPageClient initialData={initialData} />
+    </>
+  );
 }
