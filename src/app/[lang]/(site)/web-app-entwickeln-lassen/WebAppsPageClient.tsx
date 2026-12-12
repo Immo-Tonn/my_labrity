@@ -11,6 +11,7 @@ import { LocalizedLink } from '@/components/ui/LocalizedLink';
 
 import { ProblemsGrid } from './ProblemsGrid';
 import styles from './SoftwareTail.module.css';
+import { AnswerBlock } from '@/components/common/AnswerBlock/AnswerBlock';
 
 type Item = { title: string; description: string };
 type FaqItem = { question: string; answer: string };
@@ -19,6 +20,7 @@ type UseCase = { audience: string; title: string; description: string };
 type Pair = { problem: string; solution: string };
 
 export type WebAppsData = {
+  answer?: string;
   breadcrumbParentLabel: string;
   hero: {
     h1?: string;
@@ -254,6 +256,7 @@ export default function WebAppsPageClient({
             <p className="mt-6 max-w-[760px] font-montserrat text-[15px] leading-8 text-neutral-500 md:mt-8 md:text-[18px]">
               {content.hero.description}
             </p>
+            <AnswerBlock text={content.answer} />
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 md:mt-10 md:gap-4">
               <LocalizedLink
                 href="/contact"

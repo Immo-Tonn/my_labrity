@@ -6,7 +6,11 @@ import { buildHreflangAlternates } from '@/utils/hreflangAlternates';
 import { buildOpenGraph } from '@/utils/openGraph';
 import { buildTwitter } from '@/utils/twitter';
 import { isLanguage, withLocale, type Language } from '@/utils/localizedPath';
-import { buildItemList, buildWebPageSchema } from '@/utils/pageSchema';
+import {
+  buildItemList,
+  buildTopLevelBreadcrumb,
+  buildWebPageSchema,
+} from '@/utils/pageSchema';
 import PortfolioPageClient, { type PortfolioData } from './PortfolioPageClient';
 
 const PATH = '/portfolio';
@@ -90,6 +94,14 @@ export default async function PortfolioPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildTopLevelBreadcrumb('portfolio', params.lang),
+          ),
+        }}
       />
       <PortfolioPageClient
         initialData={initialData}

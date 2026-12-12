@@ -7,7 +7,10 @@ import { getData } from '@/utils/getData';
 import { buildHreflangAlternates } from '@/utils/hreflangAlternates';
 import { buildOpenGraph } from '@/utils/openGraph';
 import { isLanguage, withLocale, type Language } from '@/utils/localizedPath';
-import { buildWebPageSchema } from '@/utils/pageSchema';
+import {
+  buildTopLevelBreadcrumb,
+  buildWebPageSchema,
+} from '@/utils/pageSchema';
 
 // Prepared page: only confirmed facts (see about.json). It stays out of the
 // navigation and footer (no internal link yet), until the owner has
@@ -95,6 +98,12 @@ export default async function AboutPage({ params }: { params: PageParams }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(buildTopLevelBreadcrumb('ueber-uns', lang)),
+        }}
       />
       <section className="container pb-[90px] md:pb-[110px] xl:pb-[140px]">
         <div className="grid gap-8 border-b border-[#111] pb-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-16 lg:pb-16">

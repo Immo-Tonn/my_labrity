@@ -6,33 +6,52 @@ Kontakt: labrity@web.de · Tel. +49 174 3454419 · Sessendrupweg 54, 48161 Müns
 
 ## Leistungen
 - [Leistungen im Überblick](https://www.labrity.com/services): Websites, Webdesign, Entwicklung, Relaunch
-- [Website erstellen lassen](https://www.labrity.com/website-erstellen-lassen)
-- [Webdesign](https://www.labrity.com/webdesign)
-- [Webentwicklung](https://www.labrity.com/webentwicklung)
-- [Web-App entwickeln lassen](https://www.labrity.com/web-app-entwickeln-lassen)
-- [Website-Relaunch ohne SEO-Verluste](https://www.labrity.com/website-relaunch)
-- [Landingpage erstellen lassen](https://www.labrity.com/landingpage-erstellen-lassen)
-- [Website für Modemarken](https://www.labrity.com/website-fuer-modemarken)
-- [Website für Arztpraxis in Münster](https://www.labrity.com/website-fuer-arztpraxis)
-- [Website für Beauty- und Lash-Studio in Münster](https://www.labrity.com/website-fuer-beauty-studio)
-- [Website für Pizzeria und Lieferservice in Münster](https://www.labrity.com/website-fuer-pizzeria)
-- [Website für Billardclub und Freizeit-Lounge in Münster](https://www.labrity.com/website-fuer-billardclub)
-- [Website für Apartments und Monteurunterkunft in Münster](https://www.labrity.com/website-fuer-apartments)
-- [Website für Handwerker in Münster](https://www.labrity.com/website-fuer-handwerker)
-- [Website für Autowerkstatt in Münster](https://www.labrity.com/website-fuer-autowerkstatt)
-- [Website für Malerbetrieb in Münster](https://www.labrity.com/website-fuer-malerbetrieb)
-- [Website für Immobilienmakler in Münster](https://www.labrity.com/website-fuer-immobilienmakler)
-- [Website für Unternehmensberater in Münster](https://www.labrity.com/website-fuer-unternehmensberater)
-- [Website für Fahrzeugaufbereitung in Münster](https://www.labrity.com/website-fuer-fahrzeugaufbereitung)
+- [Website erstellen lassen in Münster](https://www.labrity.com/website-erstellen-lassen): Eine Website erstellen zu lassen heißt: Konzept, Struktur, Design und Entwicklung kommen aus einer Hand.
+- [Webdesign in Münster](https://www.labrity.com/webdesign): Webdesign legt fest, wie eine Website aussieht und sich bedienen lässt: Layout, Typografie, Farben und Nutzerführung.
+- [Webentwicklung in Münster](https://www.labrity.com/webentwicklung): Webentwicklung ist die technische Umsetzung einer Website: Code, Seitenaufbau, Geschwindigkeit, Sicherheit und Erweiterbarkeit.
+- [Web-App entwickeln lassen in Münster](https://www.labrity.com/web-app-entwickeln-lassen): Eine Web-App ist eine individuelle Software, die im Browser läuft, etwa für Terminbuchung, Kundenverwaltung, Zeiterfassung oder Auswertungen.
+- [Website Relaunch in Münster](https://www.labrity.com/website-relaunch): Ein Website-Relaunch erneuert Design, Struktur und Technik einer bestehenden Website.
+- [Landingpage erstellen lassen in Münster](https://www.labrity.com/landingpage-erstellen-lassen): Eine Landingpage ist eine einzelne Seite mit genau einem Ziel, etwa einer Kampagne, einem Angebot oder einem schnellen Start.
+
+## Branchen (Websites für ... in Münster)
+- [Website für Modemarken in Münster](https://www.labrity.com/website-fuer-modemarken): Eine Website für eine Modemarke erzählt Haltung, Kampagne und Kollektion mit starken Bildern, statt nur Produkte aufzulisten.
+- [Website für Arztpraxis in Münster](https://www.labrity.com/website-fuer-arztpraxis): Eine Website für eine Arztpraxis zeigt Sprechzeiten, Leistungen und den Weg zum Termin sofort, ruhig gestaltet und gut lesbar.
+- [Website für Beauty- und Lash-Studio in Münster](https://www.labrity.com/website-fuer-beauty-studio): Eine Website für ein Beauty- oder Lash-Studio zeigt die Arbeit in großen Bildern, ordnet Leistungen klar und macht die Terminanfrage in wenigen Schritten möglich.
+- [Website für Pizzeria und Lieferservice in Münster](https://www.labrity.com/website-fuer-pizzeria): Eine Website für eine Pizzeria oder einen Lieferservice macht Appetit, zeigt die Speisekarte klar und führt auf dem Handy schnell zu Anruf, Lieferung oder Abholung.
+- [Website für Billardclub und Freizeit-Lounge in Münster](https://www.labrity.com/website-fuer-billardclub): Eine Website für einen Billardclub oder eine Freizeit-Lounge macht den Abend schon vorab spürbar und zeigt trotzdem klar Angebot, Öffnungszeiten und Reservierung.
+- [Website für Apartments und Monteurunterkunft in Münster](https://www.labrity.com/website-fuer-apartments): Eine Website für Apartments oder Monteurunterkünfte zeigt Lage, Ausstattung, Grundrisse und Preis klar und führt zu einer einfachen Anfrage, auch ohne Profifotos.
+- [Website für Handwerker in Münster](https://www.labrity.com/website-fuer-handwerker): Eine Website für Handwerker zeigt Gewerk, Region und Leistungen sofort und führt auf dem Handy mit einem Tipp zur Anfrage.
+- [Website für Autowerkstatt in Münster](https://www.labrity.com/website-fuer-autowerkstatt): Eine Website für eine Autowerkstatt erklärt Leistungen verständlich, nennt den Ablauf mit Kostenvoranschlag und macht die Terminanfrage in Sekunden möglich.
+- [Website für Malerbetrieb & Bodenleger in Münster](https://www.labrity.com/website-fuer-malerbetrieb): Eine Website für einen Malerbetrieb zeigt Leistungen wie Streichen, Tapezieren und Bodenverlegen einzeln, erklärt den Ablauf bis zum Festpreis und führt direkt zur Anfrage.
+- [Website für Immobilienmakler in Münster](https://www.labrity.com/website-fuer-immobilienmakler): Eine Website für Immobilienmakler zeigt Leistungen, Objekte und Ansprechpartner klar und schafft Vertrauen, bevor das erste Gespräch stattfindet.
+- [Website für Unternehmensberater in Münster](https://www.labrity.com/website-fuer-unternehmensberater): Eine Website für Unternehmensberater zeigt Haltung, Beratungsansatz und Leistungen klar und führt Interessenten ohne Umwege zum Erstgespräch.
+- [Website für Fahrzeugaufbereitung & Detailing in Münster](https://www.labrity.com/website-fuer-fahrzeugaufbereitung): Eine Website für ein Detailing-Studio zeigt Qualität in den ersten Sekunden, ordnet Leistungen und Preise klar und führt auf dem Handy direkt zur Terminanfrage.
 
 ## Informationen
-- [Preise und FAQ](https://www.labrity.com/prices)
-- [Ablauf eines Projekts](https://www.labrity.com/process)
-- [Projekte und Referenzen](https://www.labrity.com/portfolio)
-- [Blog](https://www.labrity.com/blog)
+- [Preise und Pakete](https://www.labrity.com/prices): Die Kosten einer Website hängen vom Umfang ab: Anzahl der Seiten, Designanspruch, Funktionen und Sprachen.
+- [Ablauf eines Projekts](https://www.labrity.com/process): Ein Website-Projekt bei Labrity läuft in fünf Schritten: Projektanalyse, Struktur und Strategie, Designrichtung, Entwicklung sowie Launch und Feinschliff.
+- [Projekte und Referenzen](https://www.labrity.com/portfolio): Beispielprojekte und Konzeptprojekte
 - [Über uns](https://www.labrity.com/ueber-uns)
 - [Kontakt](https://www.labrity.com/contact)
 
+## Blog
+- [Blog](https://www.labrity.com/blog): Ratgeber zu Website, Webdesign und SEO
+- [Freelancer vs. Agentur](https://www.labrity.com/blog/freelancer-oder-webagentur): Ein objektiver Vergleich echter Vor- und Nachteile beider Optionen — ohne pauschales Urteil, dafür mit konkreten Kriterien für Ihre Entscheidung.
+- [Dauer bis zum Launch](https://www.labrity.com/blog/landingpage-dauer-launch): Keine pauschale Zahl, sondern die tatsächlichen Faktoren, die bestimmen, wie schnell eine Landingpage live gehen kann — von Content bis Freigabeprozess.
+- [Landingpage vs. Website](https://www.labrity.com/blog/landingpage-oder-website): Der Unterschied zwischen einer Landingpage und einer vollständigen Website — objektiv erklärt, mit konkreten Anwendungsfällen für beide.
+- [301-Weiterleitungen](https://www.labrity.com/blog/redirects-website-relaunch): 301-Weiterleitungen einfach erklärt: was sie tun, warum sie beim Relaunch wichtig sind und was Google Search Central dazu sagt.
+- [Software für kleine Betriebe](https://www.labrity.com/blog/terminbuchung-verwaltung-software-kleine-betriebe): Buchungs- und Verwaltungssoftware für kleine Betriebe: was sie leistet, Standardsoftware oder Web-App und woran Sie die passende Lösung erkennen.
+- [Webdesign für Beauty & Wellness](https://www.labrity.com/blog/webdesign-beauty-wellness): Was eine Website für Beauty-, Massage- oder Wellness-Anbieter leisten muss – jenseits schöner Bilder: Vertrauen, Buchungsklarheit, Atmosphäre.
+- [Briefing-Checkliste](https://www.labrity.com/blog/website-briefing-checkliste): Praktische Checkliste für das erste Gespräch mit einer Agentur oder einem Freelancer – ohne dass vorher schon alles perfekt sein muss.
+- [Website-Kosten](https://www.labrity.com/blog/website-erstellen-lassen-kosten): Grobe Preisspannen für Websites in Deutschland, was den Preis bestimmt und wie Sie Angebote vergleichen – mit Quellen, ohne Preisversprechen.
+- [Kunden gewinnen & Leadgenerierung](https://www.labrity.com/blog/website-kunden-gewinnen-leadgenerierung): Wie eine Website zur Kundengewinnung beiträgt: Struktur, Vertrauenssignale, Call-to-Action und Konversionspfad – ohne falsche Versprechen.
+- [Ladezeit & Performance](https://www.labrity.com/blog/website-ladezeit-performance): Was Core Web Vitals messen, warum Google sie nutzt und was das praktisch für Ihre Website heißt – auf Basis von web.dev und Google Search Central.
+- [Relaunch & SEO](https://www.labrity.com/blog/website-relaunch-seo-verluste-vermeiden): Ein Relaunch birgt SEO-Risiken.
+- [Veraltete Website erkennen](https://www.labrity.com/blog/website-veraltet-anzeichen): Sieben klare, überprüfbare Signale, die zeigen, ob Ihre Website technisch oder gestalterisch nicht mehr zeitgemäß ist — zum Selbst-Check.
+
 ## Optional
+- [Vollständiger Inhalt als Markdown](https://www.labrity.com/llms-full.txt)
 - [Sitemap](https://www.labrity.com/sitemap.xml)
 - [English version](https://www.labrity.com/en)
+- [Русская версия](https://www.labrity.com/ru)
+- [Українська версія](https://www.labrity.com/ua)

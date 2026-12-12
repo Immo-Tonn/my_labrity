@@ -22,6 +22,7 @@ import { useQuiz } from '@/components/quiz';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 
 import styles from './Prices.module.css';
+import { AnswerBlock } from '@/components/common/AnswerBlock/AnswerBlock';
 
 type PriceFactorItem = {
   title: string;
@@ -77,6 +78,7 @@ type FaqItem = {
 };
 
 export type PricesData = {
+  answer?: string;
   meta: {
     title: string;
     description: string;
@@ -499,6 +501,7 @@ export default function PricesPageClient({
           >
             {nb(content.hero.description)}
           </motion.p>
+          <AnswerBlock text={content.answer} dark />
 
           <motion.div
             {...reveal(0, 28, 0.45)}

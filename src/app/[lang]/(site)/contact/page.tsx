@@ -6,7 +6,10 @@ import { buildHreflangAlternates } from '@/utils/hreflangAlternates';
 import { buildOpenGraph } from '@/utils/openGraph';
 import { buildTwitter } from '@/utils/twitter';
 import { isLanguage, withLocale, type Language } from '@/utils/localizedPath';
-import { buildWebPageSchema } from '@/utils/pageSchema';
+import {
+  buildTopLevelBreadcrumb,
+  buildWebPageSchema,
+} from '@/utils/pageSchema';
 import ContactPageClient, { type ContactData } from './ContactPageClient';
 
 const PATH = '/contact';
@@ -77,6 +80,14 @@ export default async function ContactPage({ params }: { params: PageParams }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildTopLevelBreadcrumb('contact', params.lang),
+          ),
+        }}
       />
       <ContactPageClient initialData={initialData} />
     </>
