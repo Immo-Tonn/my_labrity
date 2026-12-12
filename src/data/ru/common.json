@@ -17,7 +17,8 @@
       "services": "Наши услуги"
     },
     "footer": {
-      "web": "Сайт создан Labrity"
+      "web": "Сайт создан Labrity",
+      "about": "О нас"
     }
   },
   "buttonsText": {

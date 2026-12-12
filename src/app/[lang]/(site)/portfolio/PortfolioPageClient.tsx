@@ -38,6 +38,7 @@ type BlackSection = {
 
 export type PortfolioData = {
   kicker: string;
+  h1?: string;
   title: string;
   description: string;
   button: string;
@@ -117,12 +118,19 @@ export default function PortfolioPageClient({
                     {content.kicker}
                   </motion.p>
 
+                  {/* H1 = the search phrase; the former headline is the sub-headline. */}
                   <motion.h1
                     {...reveal(-48, 0, 0.12)}
-                    className="max-w-[1050px] font-tenor text-[54px] leading-[0.95] tracking-[-0.045em] text-[#F7F7F5] md:text-[90px] xl:text-[126px]"
+                    className="max-w-[1100px] font-tenor text-[38px] leading-[1] tracking-[-0.04em] text-[#F7F7F5] md:text-[64px] xl:text-[84px]"
+                  >
+                    {content.h1 ?? content.title}
+                  </motion.h1>
+                  <motion.p
+                    {...reveal(32, 0, 0.2)}
+                    className="mt-6 max-w-[900px] font-tenor text-[22px] leading-[1.15] tracking-[-0.02em] text-[#F7F7F5]/80 md:text-[32px]"
                   >
                     {content.title}
-                  </motion.h1>
+                  </motion.p>
                 </div>
 
                 <motion.div

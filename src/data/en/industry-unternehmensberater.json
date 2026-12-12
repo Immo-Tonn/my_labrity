@@ -1,0 +1,169 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Website for Business Consultants in Münster | Labrity",
+    "description": "Website for business and financial consultants in Münster: trust, consulting offer and first call made clear. Example: Premium Consulting."
+  },
+  "hero": {
+    "kicker": "Website for business consultants in Münster",
+    "title": "Trust before the first conversation.",
+    "description": "In consulting, trust comes before the first number. Your website shows attitude, approach and services clearly and leads prospects without detours to the first call."
+  },
+  "imageAlt": "Premium Consulting concept project from the Labrity portfolio: an editorially designed website for independent financial consulting",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What a consultant's website has to do.",
+    "description": "Consulting is a trust product. Prospects check whether your attitude and offer fit before they get in touch.",
+    "items": [
+      {
+        "title": "Making your attitude visible",
+        "description": "Positioning and consulting approach in clear words, instead of interchangeable phrases."
+      },
+      {
+        "title": "Services made clear",
+        "description": "Each consulting field in its own section instead of one general list."
+      },
+      {
+        "title": "A route to the first call",
+        "description": "A clear next step, reachable on mobile with one tap."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Premium Consulting: a fictional consultancy as an example.",
+    "description": "Premium Consulting is an example project that we built as a concept to show what a consultant's website can look like. It is not a client project.",
+    "facts": [
+      {
+        "title": "A calm, reduced visual language",
+        "description": "Large typography and a clear page structure instead of visual noise."
+      },
+      {
+        "title": "Consulting approach in steps",
+        "description": "How the collaboration works is explained clearly, step by step."
+      },
+      {
+        "title": "Multilingual",
+        "description": "The concept site is available in five languages, with separate pages for services and approach."
+      }
+    ],
+    "button": "View Premium Consulting",
+    "note": "Example project. All content serves only to present the concept."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for a consultant's website.",
+    "description": "Which building blocks you need depends on your offer. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Home page with positioning",
+        "description": "An opening that makes clear in seconds what you stand for and who you work for."
+      },
+      {
+        "title": "Service pages",
+        "description": "Each consulting field with its own page, clear and good for search."
+      },
+      {
+        "title": "Consulting approach",
+        "description": "How you work, in clear steps and without jargon."
+      },
+      {
+        "title": "About you",
+        "description": "Person, qualifications and attitude, without invented figures or testimonials."
+      },
+      {
+        "title": "Book a first call",
+        "description": "A simple route to an enquiry by form or phone."
+      },
+      {
+        "title": "Technology and visibility",
+        "description": "Fast pages, local foundations for search and room for genuine recommendations."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Trust needs honesty.",
+    "description": "A consultant's website convinces through a clear attitude and understandable services. References and recommendations belong on the page only if they are real, and mandatory details should be checked legally. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Are you an estate agent?",
+        "linkLabel": "Website for estate agents",
+        "href": "/website-fuer-immobilienmakler"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "Do I need a website as a consultant if I work through referrals?",
+        "answer": "Yes. Even referred prospects look at your website first. It confirms the good impression or raises doubts, and it makes you independent of individual referrers."
+      },
+      {
+        "question": "How much does a website for a consultant cost?",
+        "answer": "It depends on the scope: number of pages, languages and features. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+      },
+      {
+        "question": "Is Premium Consulting a real client?",
+        "answer": "No. Premium Consulting is an example project that we built as a concept to show our work on a consulting topic. Concept projects are labelled as such in the portfolio."
+      },
+      {
+        "question": "Does the structure suit other consulting fields?",
+        "answer": "Yes. Whether management consulting, financial advice, coaching or tax advice: the building blocks can be adapted to your offer, and the content is always yours."
+      },
+      {
+        "question": "Who checks the mandatory legal details?",
+        "answer": "Legal notice, privacy policy and professional-law notices should be checked by a qualified professional. We build the structure and implement your checked texts."
+      },
+      {
+        "question": "Do you build websites for consultants in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for business consultants in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  }
+}

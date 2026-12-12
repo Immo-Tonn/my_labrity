@@ -6,6 +6,7 @@ import { buildHreflangAlternates } from '@/utils/hreflangAlternates';
 import { buildOpenGraph } from '@/utils/openGraph';
 import { buildTwitter } from '@/utils/twitter';
 import { isLanguage, withLocale, type Language } from '@/utils/localizedPath';
+import { buildItemList, buildWebPageSchema } from '@/utils/pageSchema';
 import PortfolioPageClient, { type PortfolioData } from './PortfolioPageClient';
 
 const PATH = '/portfolio';
@@ -67,14 +68,36 @@ export default async function PortfolioPage({
   const home = await getData('home', params.lang);
   const webApps = await getData('web-apps', params.lang);
   const initialData: PortfolioData = home.portfolio;
+  const { title, description } = META[params.lang];
+
+  // CollectionPage with the list of projects shown on the page.
+  const schema = buildWebPageSchema({
+    type: 'CollectionPage',
+    path: PATH,
+    lang: params.lang,
+    name: title.replace(/ \| Labrity$/, ''),
+    description,
+    mainEntity: buildItemList(
+      (home.portfolio.items as { title: string; href: string }[]).map(item => ({
+        name: item.title,
+        url: item.href,
+      })),
+    ),
+  });
 
   return (
-    <PortfolioPageClient
-      initialData={initialData}
-      video={{
-        pauseLabel: webApps.visual.pauseLabel,
-        playLabel: webApps.visual.playLabel,
-      }}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <PortfolioPageClient
+        initialData={initialData}
+        video={{
+          pauseLabel: webApps.visual.pauseLabel,
+          playLabel: webApps.visual.playLabel,
+        }}
+      />
+    </>
   );
 }

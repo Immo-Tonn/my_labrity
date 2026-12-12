@@ -18,7 +18,7 @@ export type BlogArticleSummary = {
 };
 
 export type BlogIndexData = {
-  hero: { kicker: string; title: string; description: string };
+  hero: { h1?: string; kicker: string; title: string; description: string };
   heroAlt: string;
   editorialAlt: string;
   articles: BlogArticleSummary[];
@@ -248,9 +248,13 @@ export default function BlogIndexPageClient({
             <p className={`${styles.kicker} font-montserrat`}>
               {content.hero.kicker}
             </p>
-            <h1 className="font-tenor text-[46px] leading-[0.98] tracking-[-0.045em] md:text-[80px] xl:text-[104px]">
-              {content.hero.title}
+            {/* H1 = the search phrase; the former headline is the sub-headline. */}
+            <h1 className="font-tenor text-[38px] leading-[1] tracking-[-0.04em] md:text-[64px] xl:text-[84px]">
+              {content.hero.h1 ?? content.hero.title}
             </h1>
+            <p className="mt-6 max-w-[900px] font-tenor text-[22px] leading-[1.15] tracking-[-0.02em] opacity-80 md:text-[32px]">
+              {content.hero.title}
+            </p>
             <p
               className={`${styles.sub} mt-8 max-w-[640px] font-montserrat text-[15px] leading-8 md:text-[18px]`}
             >

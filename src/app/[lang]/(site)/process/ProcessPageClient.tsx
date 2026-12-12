@@ -24,6 +24,7 @@ type RelatedArticleItem = { label: string; linkLabel: string; href: string };
 
 export type ProcessData = {
   hero: {
+    h1?: string;
     kicker: string;
     title: string;
     description: string;
@@ -178,12 +179,20 @@ export default function ProcessPageClient({
                 {content.hero.kicker}
               </motion.p>
 
+              {/* H1 = the search phrase; the former headline is the sub-headline. */}
               <motion.h1
                 {...reveal(-40, 0, 0.2)}
-                className="max-w-[1180px] font-tenor text-[44px] leading-[0.98] tracking-[-0.045em] md:text-[72px] xl:text-[88px]"
+                className="max-w-[1180px] font-tenor text-[38px] leading-[1] tracking-[-0.04em] md:text-[64px] xl:text-[80px]"
+              >
+                {content.hero.h1 ?? content.hero.title}
+              </motion.h1>
+
+              <motion.p
+                {...reveal(40, 0, 0.3)}
+                className="mt-6 max-w-[900px] font-tenor text-[22px] leading-[1.15] tracking-[-0.02em] opacity-80 md:text-[32px]"
               >
                 {content.hero.title}
-              </motion.h1>
+              </motion.p>
 
               <motion.p
                 {...reveal(40, 0, 0.35)}

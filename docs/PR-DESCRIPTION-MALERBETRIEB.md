@@ -11,19 +11,19 @@ API, middleware, трекер визитов и дизайн главной не
 
 ## Что добавлено
 
-- **Проект «Malerarbeiten und Böden»** из Volodina Web Studio (карточка 24,
-  метка «Konzept», 4 языка), картинка для карточки и для кольца проектов в hero
-  главной (`images/home/helix/maler-boden.webp`).
+- **Проект «Malerarbeiten und Böden»** (карточка 24, метка «Konzept», 4 языка),
+  картинка для карточки и для кольца проектов в hero главной
+  (`images/home/helix/maler-boden.webp`).
 - **Страница `/website-fuer-malerbetrieb`** (4 новых URL, sitemap теперь 148
   адресов): H1 «Website für Malerbetrieb & Bodenleger in Münster», title
   «Webdesign für Malerbetriebe Münster: Website erstellen lassen», 10 вопросов
-  FAQ с теми же поисковыми формулировками, что на Volodina («Homepage vs
-  Website», «Braucht ein Malerbetrieb eine eigene Website?» и др.), FAQ- и
-  Service-разметка (`areaServed`: Münster, Germany).
+  FAQ с проверенными поисковыми формулировками («Homepage vs Website», «Braucht
+  ein Malerbetrieb eine eigene Website?» и др.), FAQ- и Service-разметка
+  (`areaServed`: Münster, Germany).
 - Подключение: sitemap, блок услуг, подсветка меню, `llms.txt`, конфиг
   `src/data/industries.ts`.
 
-## Разведение запросов (как в Volodina)
+## Разведение запросов
 
 Чтобы страницы Handwerker и Malerbetrieb не конкурировали, «Maler» убран из
 страницы Handwerker: проект переименован в «Entrümpelung, Renovierung & Umzug»,
@@ -41,7 +41,7 @@ API, middleware, трекер визитов и дизайн главной не
 
 ## Не проверено / нужно людям
 
-- Тексты ru и ua носителем (взяты из переводов Volodina), de и en через DeepL.
+- Тексты ru и ua носителем (базовые переводы), de и en через DeepL.
 - Содержимое демо-сайта `remont-blau-demo.vercel.app` не проверялось, только
   языки ссылок.
 - Страниц-кейсов (`/portfolio/<проект>`) в Labrity нет ни у одного проекта, как

@@ -1,0 +1,169 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Fahrzeugaufbereitung in Münster | Labrity",
+    "description": "Website für Fahrzeugaufbereitung und Detailing in Münster: Leistungen, Preise und Terminanfrage klar. Beispiel: FN Detailing."
+  },
+  "hero": {
+    "kicker": "Website für Fahrzeugaufbereitung & Detailing in Münster",
+    "title": "Qualität sichtbar machen, bevor jemand anruft.",
+    "description": "Ein Detailing-Studio lebt von sichtbarer Qualität. Ihre Website zeigt in den ersten Sekunden, was Sie können, ordnet Leistungen und Preise klar und führt auf dem Handy direkt zur Terminanfrage."
+  },
+  "imageAlt": "Konzeptprojekt FN Detailing aus dem Labrity Portfolio: editorial gestaltete Landingpage für ein Detailing-Studio",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Was eine Detailing-Website leisten muss.",
+    "description": "Kunden vertrauen ihr Auto nur einem Studio an, dessen Qualität sie vorher sehen können.",
+    "items": [
+      {
+        "title": "Qualität in den ersten Sekunden",
+        "description": "Starke Bilder und große Typografie zeigen den Anspruch, noch bevor jemand eine Leistung liest."
+      },
+      {
+        "title": "Leistungen und Preise klar",
+        "description": "Aufbereitung, Lackveredelung, Keramikversiegelung: übersichtlich gegliedert, Preise nach Wunsch."
+      },
+      {
+        "title": "Terminanfrage in Sekunden",
+        "description": "Formular oder Telefon, auf dem Handy mit einem Tipp erreichbar."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "FN Detailing: ein fiktives Studio als Beispiel.",
+    "description": "FN Detailing ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um zu zeigen, wie ein Detailing-Auftritt aussehen kann. Es ist kein Kundenprojekt.",
+    "facts": [
+      {
+        "title": "Großformatige Typografie",
+        "description": "Animierte Abschnitte und ein Laser-Preloader setzen den Ton schon beim Laden."
+      },
+      {
+        "title": "Leistungen, Ablauf, Galerie",
+        "description": "Leistungen und Preise, Ablauf, „Warum wir“, Galerie und FAQ klar strukturiert."
+      },
+      {
+        "title": "Mehrsprachig",
+        "description": "Die Konzeptseite gibt es in vier Sprachen, mit Sprach- und Theme-Wechsel im Header."
+      }
+    ],
+    "button": "FN Detailing ansehen",
+    "note": "Beispielprojekt. Alle Inhalte dienen ausschließlich der Konzeptdarstellung."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Bausteine für eine Detailing-Website.",
+    "description": "Welche Bausteine Sie brauchen, hängt von Ihrem Studio ab. Das ist eine Auswahl, kein festes Paket.",
+    "items": [
+      {
+        "title": "Startseite mit starkem Einstieg",
+        "description": "Ein Hero, der Anspruch und Qualität sofort zeigt."
+      },
+      {
+        "title": "Leistungen und Preise",
+        "description": "Pakete übersichtlich, mit klarer Abgrenzung der Leistungen."
+      },
+      {
+        "title": "Galerie und Vorher-Nachher",
+        "description": "Ihre Arbeit im Mittelpunkt, mit Ihren echten Fotos."
+      },
+      {
+        "title": "Ablauf",
+        "description": "Von der Anfrage bis zur Übergabe in klaren Schritten."
+      },
+      {
+        "title": "Terminanfrage",
+        "description": "Ein kurzer Weg per Formular, Telefon oder WhatsApp."
+      },
+      {
+        "title": "Technik und Sichtbarkeit",
+        "description": "Schnelle Seiten, lokale Grundlagen für die Suche und Platz für echte Bewertungen."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Zeigen, was Sie können.",
+    "description": "Eine Detailing-Website überzeugt durch echte Arbeitsergebnisse, klare Leistungen und ehrliche Preise. Erfundene Bewertungen oder Referenzen gehören nicht dazu. Und: Platzierungen bei Google kann niemand seriös zusichern."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Vielleicht passt eine dieser Seiten besser.",
+    "items": [
+      {
+        "label": "Betreiben Sie eine Kfz-Werkstatt?",
+        "linkLabel": "Website für Autowerkstatt",
+        "href": "/website-fuer-autowerkstatt"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Was Sie vorher wissen möchten.",
+    "items": [
+      {
+        "question": "Brauche ich als Detailing-Studio eine eigene Website?",
+        "answer": "Ja. Kunden suchen bei Google nach Aufbereitung in ihrer Stadt und vergleichen Studios. Ihre Website zeigt Qualität, Leistungen und Termine an einem Ort und macht Sie unabhängig von Portalen."
+      },
+      {
+        "question": "Was kostet eine Website für ein Detailing-Studio?",
+        "answer": "Das hängt vom Umfang ab: Anzahl der Seiten, Galerie, Sprachen und Funktionen. Eine Orientierung geben unsere Pakete und Preise. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch, ohne Verpflichtung."
+      },
+      {
+        "question": "Ist FN Detailing ein echter Kunde?",
+        "answer": "Nein. FN Detailing ist ein Beispielprojekt, das wir als Konzept umgesetzt haben, um unsere Arbeit an einem Detailing-Thema zu zeigen. Konzeptprojekte sind im Portfolio entsprechend gekennzeichnet."
+      },
+      {
+        "question": "Muss die Website Ton und Animationen haben?",
+        "answer": "Nein. Im Konzept ist ein optionaler Motorsound per Klick aktivierbar. Ob Animationen und Sound zu Ihrem Studio passen, besprechen wir im Gespräch."
+      },
+      {
+        "question": "Wie zeige ich Vorher-Nachher-Ergebnisse?",
+        "answer": "Mit einer Galerie oder einem Vorher-Nachher-Vergleich aus Ihren echten Fotos. Das ist der stärkste Beleg für saubere Arbeit."
+      },
+      {
+        "question": "Erstellen Sie Websites für Detailing-Studios in Münster und Umgebung?",
+        "answer": "Ja. Wir erstellen Websites für Fahrzeugaufbereiter in Münster, im Münsterland und in ganz Deutschland. Abstimmung und Umsetzung laufen bequem online."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Mehr dazu im Blog.",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Betrieb verdient einen starken Auftritt.",
+    "description": "Erzählen Sie uns kurz von Ihrem Betrieb und Ihrem Vorhaben. Wir melden uns mit einer ehrlichen Einschätzung.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  }
+}
