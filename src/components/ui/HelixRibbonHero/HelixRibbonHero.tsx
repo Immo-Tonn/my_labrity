@@ -53,6 +53,10 @@ export interface HelixRibbonHeroProps {
   tileRatio?: number;
   /** Decorative layer behind everything; fades out as the closing row arrives. */
   backdrop?: React.ReactNode;
+  /** Drawn above the headline (e.g. a cursor-lit glass layer); fades with the backdrop. */
+  overlay?: React.ReactNode;
+  /** The glass headline fades out and back in while the hero rests. */
+  headlinePulse?: boolean;
   brand?: string;
   links?: { label: string; href: string }[];
   cta?: { label: string; href: string };
@@ -211,6 +215,7 @@ const CSS = [
   '.hrh-root img{max-width:none;display:block}',
   '.hrh-stage{position:sticky;top:0;overflow:hidden;color:var(--hrh-fg);background:var(--hrh-bg);--hrh-g:clamp(16px,2.2vw,32px);font-family:inherit}',
   '.hrh-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}',
+  '.hrh-overlay{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}',
   '.hrh-view{position:absolute;inset:0;perspective-origin:50% 50%}',
   '.hrh-scene{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}',
   '.hrh-screw,.hrh-group{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}',
@@ -233,15 +238,18 @@ const CSS = [
   '.hrh-nav a:hover{opacity:.7}',
   '.hrh-links{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:.7em;white-space:nowrap}',
   '.hrh-links span{opacity:.75}',
+  '.hrh-foot>div{margin-left:auto}',
   '.hrh-foot{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:var(--hrh-g)}',
-  '@media (max-width:767px){.hrh-foot{flex-direction:column;align-items:flex-start;gap:14px}.hrh-bio{margin-left:0!important;max-width:none!important;padding-right:64px}.hrh-foot>div{margin-right:0!important}}',
+  '@media (max-width:767px){.hrh-foot{flex-direction:column;align-items:flex-start;gap:14px}.hrh-foot>div{margin-right:0!important;margin-left:0!important}}',
   '.hrh-bio{margin:0 0 0 clamp(0px,9vw,150px);max-width:24em;font-size:clamp(14px,1.3vw,19px);font-weight:600;line-height:1.22;letter-spacing:-0.01em}',
   // Phones: the hero's small texts take the headline's face and silver tint,
   // and the description sits higher, leaving a row for the cookie button.
   '.hrh-root .hrh-bio,.hrh-root .hrh-count{font-family:var(--hrh-head);font-weight:600;letter-spacing:-0.02em;text-transform:none;background:linear-gradient(180deg,#f6f8ff 0%,#aab6d3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}',
   '.hrh-root[data-liqtext=on] .hrh-bio,.hrh-root[data-liqtext=on] .hrh-count{background:none;-webkit-text-fill-color:transparent;color:transparent}',
-  '.hrh-bio-toggle{display:none}',
-  '@media (max-width:767px){.hrh-bio{display:none;margin-bottom:52px}.hrh-bio[data-open=true]{display:block}.hrh-bio-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#f7f8ff;border:1px solid rgba(247,247,245,.55);background:rgba(17,17,17,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);cursor:pointer;margin-bottom:52px}.hrh-bio-toggle[aria-expanded=true]{margin-bottom:0}.hrh-bio-toggle svg{transition:transform .25s cubic-bezier(.23,1,.32,1)}.hrh-bio-toggle[aria-expanded=true] svg{transform:rotate(180deg)}.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
+  '.hrh-bio{display:none}.hrh-bio[data-open=true]{display:block}',
+  '.hrh-bio-toggle{position:absolute;left:100%;top:50%;margin:-20px 0 0 2px;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;background:none;border:0;cursor:pointer;font:inherit;font-size:15px;font-weight:600;line-height:1;color:inherit;-webkit-text-fill-color:inherit}',
+  '.hrh-count .hrh-bio{position:absolute;left:0;top:calc(100% + 12px);margin:0;width:max-content;max-width:min(24em,86vw);white-space:normal}',
+  '@media (max-width:767px){.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
   '.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-count{position:absolute;left:0;top:0;z-index:3;font-size:18px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
   '.hrh-grid{position:absolute;inset:0;z-index:5;pointer-events:none}',
@@ -281,6 +289,8 @@ export default function HelixRibbonHero({
   mosaic = false,
   tileRatio = 1.5,
   backdrop,
+  overlay,
+  headlinePulse = false,
   brand = 'Kedhareswer',
   links = DEFAULT_LINKS,
   cta = { label: 'Book a call', href: 'mailto:kedhareswer.12110626@gmail.com' },
@@ -317,6 +327,7 @@ export default function HelixRibbonHero({
   const relayoutRef = React.useRef(null as (() => void) | null);
   const gridRef = React.useRef(null as HTMLDivElement | null);
   const bgRef = React.useRef(null as HTMLDivElement | null);
+  const overlayRef = React.useRef(null as HTMLDivElement | null);
   const liqRef = React.useRef(null as HTMLCanvasElement | null);
   // The ribbon's lower end leaves the screen last, while the grid lands, so
   // the grid's six sit at its upper end and are gone before their tiles arrive.
@@ -611,14 +622,14 @@ export default function HelixRibbonHero({
       port.dataset.x = String((left + (w1 / 100 + gap) * f) / s);
       port.dataset.y = String(topY / s);
       // the count sits on the second line's baseline, left of it (under it on phones)
-      const ch = countEl.offsetHeight;
+      const ch = (countEl.firstElementChild as HTMLElement).offsetHeight;
       const baseline2 = topY + capH * 2 + lg * f;
       if (mobile) {
         countEl.style.left = px(W / 2 + left);
-        countEl.style.top = px(H / 2 + baseline2 + 22);
+        countEl.style.top = px(H / 2 + baseline2 + 84);
       } else {
         countEl.style.left = px(W / 2 + left);
-        countEl.style.top = px(H / 2 + baseline2 - ch);
+        countEl.style.top = px(H / 2 + baseline2 - ch + 80);
       }
 
       // grid
@@ -676,13 +687,17 @@ export default function HelixRibbonHero({
       const ox = sr.left + stage.clientLeft;
       const oy = sr.top + stage.clientTop;
       const countText = countEl.firstElementChild as HTMLElement | null;
-      const bioEl = foot.querySelector('.hrh-bio') as HTMLElement | null;
+      const bioEl = countEl.querySelector('.hrh-bio') as HTMLElement | null;
+      const toggleEl = countEl.querySelector(
+        '.hrh-bio-toggle',
+      ) as HTMLElement | null;
       const parts: [HTMLElement | null, number][] = [
         [countText, 2],
+        [toggleEl, 2],
         [bioEl, 3],
       ];
       // measure without the scroll transforms and fade animations
-      const held = [countEl, countText, foot, bioEl].map(el => {
+      const held = [countEl, countText, foot, bioEl, toggleEl].map(el => {
         if (!el) return null;
         const keep = [el.style.transform, el.style.animation];
         el.style.transform = 'none';
@@ -730,7 +745,7 @@ export default function HelixRibbonHero({
           }
         }
       }
-      [countEl, countText, foot, bioEl].forEach((el, i) => {
+      [countEl, countText, foot, bioEl, toggleEl].forEach((el, i) => {
         const keep = held[i];
         if (!el || !keep) return;
         el.style.transform = keep[0];
@@ -827,6 +842,7 @@ export default function HelixRibbonHero({
 
       const bgOp = calm ? 1 - seg(p, 0.1, 0.4) : 1 - seg(hx.t, 0, 0.35);
       if (bgRef.current) bgRef.current.style.opacity = String(bgOp);
+      if (overlayRef.current) overlayRef.current.style.opacity = String(bgOp);
       if (liq) {
         const dx = liqWordLine.map((li, wi) => {
           if (li === 2) return calm ? 0 : -cT * 30;
@@ -834,6 +850,30 @@ export default function HelixRibbonHero({
           const base = calm ? 0 : (li === 0 ? hd.l1 : hd.l2) * shift;
           return base + introOffset(wi);
         });
+        // the headline words breathe one after another, left to right: they hold
+        // for a long time, go out quickly and come back quickly, so while the
+        // first words are already returning the last ones are still on screen
+        const pulseOf = (rank: number) => {
+          if (!headlinePulse || calm || !liqT0) return 1;
+          const tt = (performance.now() - liqT0 - 4500 - rank * 380) / 9000;
+          if (tt < 0) return 1;
+          const u = tt - Math.floor(tt);
+          const sm = (x: number) => x * x * (3 - 2 * x);
+          const env =
+            u < 0.78
+              ? 1
+              : u < 0.86
+                ? 1 - sm((u - 0.78) / 0.08)
+                : u < 0.93
+                  ? 0
+                  : sm((u - 0.93) / 0.07);
+          const e = 0.03 + 0.97 * env;
+          return 1 - (1 - e) * (1 - clamp01(p / 0.06));
+        };
+        let headRank = 0;
+        const pulses = liqWordLine.map(li =>
+          li === 0 || li === 1 ? pulseOf(headRank++) : 1,
+        );
         // the small texts fade in like the DOM ones (0.7 s after 0.3 s)
         const fadeIn = calm
           ? 1
@@ -841,8 +881,12 @@ export default function HelixRibbonHero({
         liq.render({
           dx,
           dy: liqWordLine.map(li => (li === 3 ? bioT * 40 : 0)),
-          a: liqWordLine.map(li =>
-            li === 2 ? fadeIn * (1 - cT) : li === 3 ? fadeIn * (1 - bioT) : 1,
+          a: liqWordLine.map((li, wi) =>
+            li === 2
+              ? fadeIn * (1 - cT)
+              : li === 3
+                ? fadeIn * (1 - bioT)
+                : pulses[wi],
           ),
           alpha: calm ? out : hd.gone ? 0 : 1,
           bgOpacity: bgOp,
@@ -1167,6 +1211,11 @@ export default function HelixRibbonHero({
             decorative (aria-hidden) and would otherwise split the headline
             into "Websites,die" inside the H1 and "überzeugen." outside of it. */}
         <h1 className="sr-only">{greeting + ' ' + name}</h1>
+        {overlay && (
+          <div ref={overlayRef} className="hrh-overlay" aria-hidden="true">
+            {overlay}
+          </div>
+        )}
         <div ref={viewRef} className="hrh-view">
           <div className="hrh-scene">
             <div
@@ -1223,6 +1272,19 @@ export default function HelixRibbonHero({
           <span className="hrh-fade" style={{ display: 'block' }}>
             {count}
           </span>
+          <button
+            type="button"
+            className="hrh-bio-toggle"
+            aria-expanded={bioOpen}
+            aria-controls="hrh-bio"
+            aria-label={bioToggleLabel}
+            onClick={() => setBioOpen(open => !open)}
+          >
+            {bioOpen ? '∧' : '∨'}
+          </button>
+          <p id="hrh-bio" className="hrh-bio hrh-fade" data-open={bioOpen}>
+            {bio}
+          </p>
         </div>
 
         <div ref={gridRef} className="hrh-grid">
@@ -1257,27 +1319,6 @@ export default function HelixRibbonHero({
         </div>
 
         <div ref={footRef} className="hrh-foot">
-          <button
-            type="button"
-            className="hrh-bio-toggle hrh-fade"
-            aria-expanded={bioOpen}
-            aria-controls="hrh-bio"
-            aria-label={bioToggleLabel}
-            onClick={() => setBioOpen(open => !open)}
-          >
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-              <path
-                d="M5 9l7 7 7-7"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="square"
-              />
-            </svg>
-          </button>
-          <p id="hrh-bio" className="hrh-bio hrh-fade" data-open={bioOpen}>
-            {bio}
-          </p>
           {actions ? (
             <div
               className="hrh-fade"

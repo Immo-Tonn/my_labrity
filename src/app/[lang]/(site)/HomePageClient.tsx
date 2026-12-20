@@ -5,14 +5,15 @@ import Image from 'next/image';
 import { CurvedLensCarousel } from '@/components/ui/CurvedLensCarousel';
 import { ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 
-import SeasonalSnow from '@/components/SeasonalSnow';
+// import SeasonalSnow from '@/components/SeasonalSnow';
 import SeasonalHearts from '@/components/SeasonalHearts';
 import { useQuiz } from '@/components/quiz';
 import { Preloader } from '@/components/ui';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 import { Accordion } from '@/components/ui/Accordion';
+import DarkGlow from '@/components/ui/dark-glow';
 import HomeHelixHero from './HomeHelixHero';
-import LiquidTitle from '@/components/ui/LiquidTitle/LiquidTitle';
+import { HomeButton, SectionLabel, SectionTitle } from './homeUi';
 import s from './home.module.css';
 
 type StatItem = {
@@ -329,7 +330,7 @@ function StatsCounters({ items }: { items: StatItem[] }) {
             {item.label}
           </p>
 
-          <p className="mt-3 max-w-[320px] font-montserrat text-[14px] leading-7 text-white/70">
+          <p className="mt-3 max-w-[320px] font-montserrat text-[15px] leading-[1.6] text-white/75">
             {item.description}
           </p>
         </div>
@@ -366,43 +367,8 @@ const MOBILE_SHOTS = new Set([
   'werk.webp',
 ]);
 
-function Tag({
-  index,
-  children,
-  dark = false,
-}: {
-  index: string;
-  children: ReactNode;
-  dark?: boolean;
-}) {
-  return (
-    <p
-      className={`flex items-center gap-3 font-montserrat text-[11px] uppercase tracking-[0.22em] ${
-        dark ? 'text-white/70' : 'text-neutral-600'
-      }`}
-    >
-      <span aria-hidden="true" className="h-[7px] w-[7px] bg-[#FF3830]" />
-      <span className={dark ? 'text-white' : 'text-[#111]'}>{index}</span>
-      <span aria-hidden="true" className="h-px w-8 bg-current opacity-40" />
-      {children}
-    </p>
-  );
-}
-
-const btnBase =
-  'group inline-flex min-h-[52px] items-center justify-center gap-4 border px-7 font-montserrat text-[14px] font-medium transition-colors duration-300';
-
-const btnDark = `${btnBase} border-[#111] bg-[#111] text-white hover:border-[#FF3830] hover:bg-[#FF3830] hover:text-[#111]`;
-const btnLine = `${btnBase} border-[#111] text-[#111] hover:bg-[#111] hover:text-white`;
-const btnRed = `${btnBase} border-[#FF3830] bg-[#FF3830] text-[#111] hover:border-white hover:bg-white`;
-const btnLineLight = `${btnBase} border-white/50 text-white hover:border-white hover:bg-white hover:text-[#111]`;
-
 const arrowCls =
   'transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5';
-
-// Underlined text link with a growing hairline.
-const linkCls =
-  'group inline-flex items-center gap-3 font-montserrat text-[13px] font-medium text-[#111]';
 
 // Web-app capabilities: the three main ones, the rest behind "Mehr".
 const CAPABILITIES_VISIBLE = 3;
@@ -425,11 +391,12 @@ function CapabilitiesList({
       <Accordion items={visible} defaultOpen={0} />
 
       {hasMore && (
-        <button
-          type="button"
-          aria-expanded={expanded}
+        <HomeButton
+          variant="secondary"
+          dark
+          ariaExpanded={expanded}
           onClick={() => setExpanded(value => !value)}
-          className={`${btnLineLight} group mt-8 min-w-[180px] justify-between`}
+          className="mt-8 min-w-[180px] !justify-between"
         >
           {expanded ? lessLabel : moreLabel}
           <Plus
@@ -440,7 +407,7 @@ function CapabilitiesList({
               expanded ? 'rotate-45' : ''
             }`}
           />
-        </button>
+        </HomeButton>
       )}
     </>
   );
@@ -543,7 +510,9 @@ export default function HomePageClient({
     <>
       <Preloader />
 
+      {/* Snow disabled for now.
       <SeasonalSnow />
+      */}
 
       <SeasonalHearts />
 
@@ -569,13 +538,15 @@ export default function HomePageClient({
           {/* 01 — FEATURED PROJECTS */}
           <section className="relative z-10 -mt-px border border-[#111] bg-[#F7F7F5]">
             <div className="grid border-b border-[#111] lg:grid-cols-12">
-              <div className="flex flex-col justify-between gap-8 border-b border-[#111] p-6 md:p-8 lg:col-span-3 lg:border-b-0 lg:border-r">
+              <div className="flex flex-col justify-between gap-8 border-b border-[#111] p-6 md:p-10 lg:col-span-3 lg:border-b-0 lg:border-r xl:p-14">
                 <div {...rv()} className={s.rv}>
-                  <Tag index="01">{content.featuredProjects.kicker}</Tag>
+                  <SectionLabel n="01">
+                    {content.featuredProjects.kicker}
+                  </SectionLabel>
                 </div>
 
                 <div {...rv(0.1)} className={`${s.rv} flex flex-col gap-4`}>
-                  <span className="inline-flex items-center gap-3 font-montserrat text-[11px] uppercase tracking-[0.22em] text-neutral-600">
+                  <span className="inline-flex items-center gap-3 font-montserrat text-[12px] uppercase tracking-[0.22em] text-[#111]/75">
                     {content.featuredProjects.scrollLabel}
                     <ArrowRight
                       aria-hidden="true"
@@ -584,26 +555,19 @@ export default function HomePageClient({
                     />
                   </span>
 
-                  <LocalizedLink href="/portfolio" className={linkCls}>
+                  <HomeButton href="/portfolio" variant="link">
                     {content.featuredProjects.button}
-                    <span className="h-px w-8 bg-current transition-all duration-300 group-hover:w-14" />
-                  </LocalizedLink>
+                  </HomeButton>
                 </div>
               </div>
 
-              <div className="p-6 md:p-8 lg:col-span-9 xl:p-10">
-                <h2
-                  {...rv(0.05)}
-                  className={`${s.rv} max-w-[920px] font-montserrat text-[28px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[40px] xl:text-[52px]`}
-                >
+              <div className="p-6 md:p-10 lg:col-span-9 xl:p-14">
+                <SectionTitle {...rv(0.05)} className={`${s.rv} max-w-[920px]`}>
                   {content.featuredProjects.title}
-                </h2>
-                <LocalizedLink
-                  href="/webdesign"
-                  className={`${linkCls} mt-3 min-h-[44px] underline underline-offset-4`}
-                >
+                </SectionTitle>
+                <HomeButton variant="link" href="/webdesign" className="mt-3">
                   {content.featuredProjects.webdesignLabel}
-                </LocalizedLink>
+                </HomeButton>
               </div>
             </div>
 
@@ -632,7 +596,7 @@ export default function HomePageClient({
                 <button
                   type="button"
                   onClick={openQuiz}
-                  className="group flex w-full flex-col gap-4 border-t border-white/15 bg-[#1c1c1c] p-6 text-left text-white transition-colors duration-500 hover:bg-[#FF3830] hover:text-[#111] md:flex-row md:items-center md:justify-between md:px-10"
+                  className="group flex w-full flex-col gap-4 border-t border-white/15 bg-[#111] p-6 text-left text-white transition-colors duration-500 hover:bg-[#FF3830] hover:text-[#111] md:flex-row md:items-center md:justify-between md:px-10"
                 >
                   <span className="flex items-center gap-4">
                     <span
@@ -640,7 +604,7 @@ export default function HomePageClient({
                       className="block h-4 w-4 shrink-0 bg-[#FF3830] transition-colors duration-500 group-hover:bg-[#111]"
                     />
                     <span>
-                      <span className="block font-montserrat text-[11px] uppercase tracking-[0.22em] opacity-70">
+                      <span className="block font-montserrat text-[12px] uppercase tracking-[0.22em] opacity-70">
                         {content.featuredProjects.ctaKicker}
                       </span>
                       <span className="mt-1 block font-montserrat text-[20px] font-semibold leading-[1.1] tracking-[-0.03em] md:text-[24px]">
@@ -666,13 +630,13 @@ export default function HomePageClient({
           <section className="mt-6 grid border border-[#111] md:mt-8 lg:grid-cols-12 xl:mt-10">
             <div className="border-b border-[#111] p-6 md:p-10 lg:col-span-5 lg:border-b-0 lg:border-r xl:p-14">
               <div {...rv()} className={`${s.rv} lg:sticky lg:top-28`}>
-                <Tag index="02">{content.audience.kicker}</Tag>
+                <SectionLabel n="02">{content.audience.kicker}</SectionLabel>
 
-                <h2 className="mt-8 font-montserrat text-[32px] font-semibold leading-[1.04] tracking-[-0.035em] md:text-[48px] xl:text-[60px]">
+                <SectionTitle className="mt-8">
                   {content.audience.title}
-                </h2>
+                </SectionTitle>
 
-                <p className="mt-7 max-w-[460px] font-montserrat text-[15px] leading-8 text-neutral-600">
+                <p className="mt-7 max-w-[460px] font-montserrat text-[15px] leading-[1.6] text-[#111]/75">
                   {content.audience.description}
                 </p>
               </div>
@@ -685,7 +649,7 @@ export default function HomePageClient({
                   {...rv(index * 0.08)}
                   className={`${s.rv} group grid grid-cols-[44px_1fr_auto] items-start gap-x-4 border-b border-[#111] p-6 transition-colors duration-500 last:border-b-0 hover:bg-[#111] hover:text-white md:grid-cols-[64px_1fr_auto] md:p-8 xl:p-10`}
                 >
-                  <span className="pt-2 font-montserrat text-[11px] tracking-[0.2em] text-neutral-600 transition-colors duration-500 group-hover:text-white/70">
+                  <span className="pt-2 font-montserrat text-[12px] tracking-[0.2em] text-[#111]/75 transition-colors duration-500 group-hover:text-white/75">
                     {String(index + 1).padStart(2, '0')}
                   </span>
 
@@ -694,7 +658,7 @@ export default function HomePageClient({
                       {item.title}
                     </h3>
 
-                    <p className="mt-4 max-w-[440px] font-montserrat text-[14px] leading-7 text-neutral-600 transition-colors duration-500 group-hover:text-white/70 md:text-[15px]">
+                    <p className="mt-4 max-w-[440px] font-montserrat text-[15px] leading-[1.6] text-[#111]/75 transition-colors duration-500 group-hover:text-white/75 ">
                       {item.description}
                     </p>
                   </div>
@@ -711,6 +675,7 @@ export default function HomePageClient({
           {/* 03 — PROJECT CALCULATOR */}
           <section className="mt-6 grid border border-[#111] md:mt-8 lg:grid-cols-12 xl:mt-10">
             <div className="relative flex flex-col justify-between bg-[#111] p-6 text-white md:p-10 lg:col-span-7 xl:p-14">
+              <DarkGlow />
               <div {...rv()} className={s.rv}>
                 <p className="flex items-center justify-between font-montserrat text-[22px] font-semibold uppercase tracking-[-0.01em]">
                   LABRITY
@@ -718,22 +683,22 @@ export default function HomePageClient({
                 </p>
 
                 <div className="mt-16 md:mt-28">
-                  <Tag index="03" dark>
+                  <SectionLabel n="03" dark>
                     {content.quizPreview.kicker}
-                  </Tag>
+                  </SectionLabel>
 
-                  <h2 className="mt-8 max-w-[680px] font-montserrat text-[38px] font-semibold leading-[1] tracking-[-0.04em] md:text-[60px] xl:text-[76px]">
+                  <SectionTitle className="mt-8 max-w-[680px]">
                     {content.quizPreview.leftTitle ?? content.quizPreview.title}
-                  </h2>
+                  </SectionTitle>
 
-                  <p className="mt-8 max-w-[500px] font-montserrat text-[15px] leading-8 text-white/70">
+                  <p className="mt-8 max-w-[500px] font-montserrat text-[15px] leading-[1.6] text-white/75">
                     {content.quizPreview.leftDescription ??
                       content.quizPreview.description}
                   </p>
                 </div>
               </div>
 
-              <p className="mt-14 border-t border-white/25 pt-6 font-montserrat text-[11px] uppercase tracking-[0.2em] text-white/70">
+              <p className="mt-14 border-t border-white/25 pt-6 font-montserrat text-[12px] uppercase tracking-[0.2em] text-white/75">
                 {content.quizPreview.note}
               </p>
             </div>
@@ -744,7 +709,7 @@ export default function HomePageClient({
                   {content.quizPreview.title}
                 </h3>
 
-                <p className="mt-5 font-montserrat text-[14px] leading-7 text-neutral-600 md:text-[15px]">
+                <p className="mt-5 font-montserrat text-[15px] leading-[1.6] text-[#111]/75 ">
                   {content.quizPreview.description}
                 </p>
 
@@ -767,36 +732,35 @@ export default function HomePageClient({
                 </ol>
               </div>
 
-              <button
-                type="button"
-                onClick={openQuiz}
-                className={`${btnDark} mt-10 w-full justify-between`}
-              >
-                {content.quizPreview.button}
-                <ArrowUpRight
-                  aria-hidden="true"
-                  size={16}
-                  strokeWidth={1.6}
-                  className={arrowCls}
-                />
-              </button>
+              <div className="mt-10">
+                <HomeButton onClick={openQuiz}>
+                  {content.quizPreview.button}
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    size={16}
+                    strokeWidth={1.6}
+                    className={arrowCls}
+                  />
+                </HomeButton>
+              </div>
             </div>
           </section>
 
           {/* 04 — DIFFERENCES */}
           <section className="mt-6 border border-[#111] md:mt-8 xl:mt-10">
             <div className="grid border-b border-[#111] lg:grid-cols-12">
-              <div className="border-b border-[#111] p-6 md:p-8 lg:col-span-3 lg:border-b-0 lg:border-r">
+              <div className="border-b border-[#111] p-6 md:p-10 lg:col-span-3 lg:border-b-0 lg:border-r xl:p-14">
                 <div {...rv()} className={s.rv}>
-                  <Tag index="04">{content.differences.kicker}</Tag>
+                  <SectionLabel n="04">
+                    {content.differences.kicker}
+                  </SectionLabel>
                 </div>
               </div>
 
               <div className="p-6 md:p-10 lg:col-span-9 xl:p-14">
-                <LiquidTitle
-                  text={content.differences.title}
-                  className="max-w-[900px] font-montserrat text-[34px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[56px] xl:text-[72px]"
-                />
+                <SectionTitle {...rv()} className={`${s.rv} max-w-[900px]`}>
+                  {content.differences.title}
+                </SectionTitle>
               </div>
             </div>
 
@@ -845,7 +809,7 @@ export default function HomePageClient({
                       {item.title}
                     </h3>
 
-                    <p className="mt-4 max-w-[280px] font-montserrat text-[14px] leading-7 text-neutral-600 transition-colors duration-500 group-hover:text-white/70">
+                    <p className="mt-4 max-w-[280px] font-montserrat text-[15px] leading-[1.6] text-[#111]/75 transition-colors duration-500 group-hover:text-white/75">
                       {item.description}
                     </p>
                   </div>
@@ -855,24 +819,25 @@ export default function HomePageClient({
           </section>
 
           {/* 05 — STATS */}
-          <section className="mt-6 border border-[#111] bg-[#111] text-white md:mt-8 xl:mt-10">
+          <section className="relative mt-6 border border-[#111] bg-[#111] text-white md:mt-8 xl:mt-10">
+            <DarkGlow />
             <div className="grid border-b border-white/25 lg:grid-cols-12">
               <div className="p-6 md:p-10 lg:col-span-8 xl:p-14">
                 <div {...rv()} className={s.rv}>
-                  <Tag index="05" dark>
+                  <SectionLabel n="05" dark>
                     {content.stats.kicker}
-                  </Tag>
+                  </SectionLabel>
 
-                  <h2 className="mt-8 font-montserrat text-[32px] font-semibold leading-[1.04] tracking-[-0.035em] md:text-[52px] xl:text-[64px]">
+                  <SectionTitle className="mt-8">
                     {content.stats.title}
-                  </h2>
+                  </SectionTitle>
                 </div>
               </div>
 
               <div className="border-t border-white/25 p-6 md:p-10 lg:col-span-4 lg:border-l lg:border-t-0 xl:p-14">
                 <p
                   {...rv(0.1)}
-                  className={`${s.rv} max-w-[420px] font-montserrat text-[15px] leading-8 text-white/70`}
+                  className={`${s.rv} max-w-[420px] font-montserrat text-[15px] leading-[1.6] text-white/75`}
                 >
                   {content.stats.description}
                 </p>
@@ -889,21 +854,23 @@ export default function HomePageClient({
             <div className="grid border-b border-[#111] lg:grid-cols-12">
               <div className="p-6 md:p-10 lg:col-span-8 xl:p-14">
                 <div {...rv()} className={s.rv}>
-                  <Tag index="06">{content.processPreview.kicker}</Tag>
+                  <SectionLabel n="06">
+                    {content.processPreview.kicker}
+                  </SectionLabel>
 
-                  <h2 className="mt-8 font-montserrat text-[34px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[56px] xl:text-[68px]">
+                  <SectionTitle className="mt-8">
                     {content.processPreview.title}
-                  </h2>
+                  </SectionTitle>
                 </div>
               </div>
 
               <div className="flex flex-col justify-end border-t border-[#111] p-6 md:p-10 lg:col-span-4 lg:border-l lg:border-t-0 xl:p-14">
                 <div {...rv(0.1)} className={s.rv}>
-                  <p className="max-w-[420px] font-montserrat text-[15px] leading-8 text-neutral-600">
+                  <p className="max-w-[420px] font-montserrat text-[15px] leading-[1.6] text-[#111]/75">
                     {content.processPreview.description}
                   </p>
 
-                  <LocalizedLink href="/process" className={`${btnDark} mt-8`}>
+                  <HomeButton href="/process" className="mt-8">
                     {content.processPreview.button}
                     <ArrowUpRight
                       aria-hidden="true"
@@ -911,7 +878,7 @@ export default function HomePageClient({
                       strokeWidth={1.6}
                       className={arrowCls}
                     />
-                  </LocalizedLink>
+                  </HomeButton>
                 </div>
               </div>
             </div>
@@ -937,7 +904,7 @@ export default function HomePageClient({
                     {...rv(index * 0.16 + 0.15)}
                     className={`${s.rv} flex items-baseline gap-5 md:block`}
                   >
-                    <span className="block font-montserrat text-[44px] font-semibold leading-none tracking-[-0.05em] text-[#111]/20 transition-colors duration-500 group-hover:text-[#111] md:text-[64px]">
+                    <span className="block font-montserrat text-[44px] font-semibold leading-none tracking-[-0.05em] text-[#111]/35 transition-colors duration-500 group-hover:text-[#111] md:text-[64px]">
                       {String(index + 1).padStart(2, '0')}
                     </span>
 
@@ -951,24 +918,25 @@ export default function HomePageClient({
           </section>
 
           {/* 07 — WEB APPS / CUSTOM SOFTWARE SHOWCASE */}
-          <section className="mt-6 border border-[#111] bg-[#111] text-white md:mt-8 xl:mt-10">
+          <section className="relative mt-6 border border-[#111] bg-[#111] text-white md:mt-8 xl:mt-10">
+            <DarkGlow />
             <div className="grid lg:grid-cols-12">
               <div className="p-6 md:p-10 lg:col-span-7 xl:p-14">
                 <div {...rv()} className={s.rv}>
-                  <Tag index="07" dark>
+                  <SectionLabel n="07" dark>
                     {content.webAppsShowcase.kicker}
-                  </Tag>
+                  </SectionLabel>
 
-                  <h2 className="mt-8 font-montserrat text-[34px] font-semibold leading-[1.02] tracking-[-0.04em] md:text-[56px] xl:text-[68px]">
+                  <SectionTitle className="mt-8">
                     {content.webAppsShowcase.title}
-                  </h2>
+                  </SectionTitle>
 
-                  <p className="mt-8 max-w-[560px] font-montserrat text-[15px] leading-8 text-white/70 md:text-[16px]">
+                  <p className="mt-8 max-w-[560px] font-montserrat text-[15px] leading-[1.6] text-white/75">
                     {content.webAppsShowcase.subtitle}
                   </p>
 
                   <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
-                    <LocalizedLink href="/contact" className={btnRed}>
+                    <HomeButton href="/contact" dark>
                       {content.webAppsShowcase.primary}
                       <ArrowUpRight
                         aria-hidden="true"
@@ -976,14 +944,15 @@ export default function HomePageClient({
                         strokeWidth={1.6}
                         className={arrowCls}
                       />
-                    </LocalizedLink>
+                    </HomeButton>
 
-                    <LocalizedLink
+                    <HomeButton
                       href="/web-app-entwickeln-lassen"
-                      className="group inline-flex min-h-[44px] items-center gap-3 font-montserrat text-[13px] font-medium text-white/80 underline decoration-white/30 underline-offset-8 transition duration-300 hover:text-white hover:decoration-[#FF3830]"
+                      variant="link"
+                      dark
                     >
                       {content.webAppsShowcase.secondary}
-                    </LocalizedLink>
+                    </HomeButton>
                   </div>
                 </div>
               </div>
@@ -998,7 +967,7 @@ export default function HomePageClient({
                     alt={content.webAppsShowcase.alt2}
                     fill
                     sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="object-cover"
+                    className="object-cover [filter:grayscale(.6)_contrast(1.05)]"
                   />
                 </div>
               </div>
@@ -1020,17 +989,17 @@ export default function HomePageClient({
                   {...rv(index * 0.08)}
                   className={`${s.rv} group flex flex-col border-b border-white/25 p-6 transition-colors duration-500 hover:bg-[#1c1c1c] md:p-7 md:odd:border-r xl:border-b-0 xl:border-r xl:last:border-r-0`}
                 >
-                  <p className="font-montserrat text-[11px] uppercase tracking-[0.2em] text-white/60">
+                  <p className="font-montserrat text-[12px] uppercase tracking-[0.2em] text-white/75">
                     {content.webAppsShowcase.problemLabel}
                   </p>
 
-                  <p className="mt-3 flex-1 font-montserrat text-[14px] leading-7 text-white/70">
+                  <p className="mt-3 flex-1 font-montserrat text-[15px] leading-[1.6] text-white/75">
                     {pair.problem}
                   </p>
 
                   <div className="my-5 h-[2px] w-8 bg-[#FF3830] transition-all duration-500 group-hover:w-16" />
 
-                  <p className="font-montserrat text-[11px] uppercase tracking-[0.2em] text-[#FF3830]">
+                  <p className="font-montserrat text-[12px] uppercase tracking-[0.2em] text-[#FF3830]">
                     {content.webAppsShowcase.solutionLabel}
                   </p>
 
@@ -1067,12 +1036,12 @@ export default function HomePageClient({
                     width={882}
                     height={887}
                     sizes="(min-width: 768px) 680px, 88vw"
-                    className="h-auto w-full"
+                    className="h-auto w-full [filter:grayscale(.6)_contrast(1.05)]"
                   />
                 </div>
               </div>
 
-              <p className="mx-auto mt-6 max-w-[680px] font-montserrat text-xs leading-6 text-white/60">
+              <p className="mx-auto mt-6 max-w-[680px] font-montserrat text-[15px] leading-[1.6] text-white/75">
                 {content.webAppsShowcase.caption}
               </p>
             </div>
@@ -1083,12 +1052,12 @@ export default function HomePageClient({
                   {content.webAppsShowcase.finalCta.title}
                 </h3>
 
-                <p className="mt-6 max-w-[560px] font-montserrat text-[15px] leading-8 text-white/70">
+                <p className="mt-6 max-w-[560px] font-montserrat text-[15px] leading-[1.6] text-white/75">
                   {content.webAppsShowcase.finalCta.description}
                 </p>
 
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <LocalizedLink href="/contact" className={btnRed}>
+                  <HomeButton href="/contact" dark>
                     {content.webAppsShowcase.finalCta.primary}
                     <ArrowUpRight
                       aria-hidden="true"
@@ -1096,14 +1065,15 @@ export default function HomePageClient({
                       strokeWidth={1.6}
                       className={arrowCls}
                     />
-                  </LocalizedLink>
+                  </HomeButton>
 
-                  <LocalizedLink
+                  <HomeButton
                     href="/web-app-entwickeln-lassen"
-                    className={btnLineLight}
+                    variant="secondary"
+                    dark
                   >
                     {content.webAppsShowcase.finalCta.secondary}
-                  </LocalizedLink>
+                  </HomeButton>
                 </div>
               </div>
             </div>
@@ -1113,20 +1083,20 @@ export default function HomePageClient({
           <section className="mt-6 grid border border-[#111] md:mt-8 lg:grid-cols-12 xl:mt-10">
             <div className="flex flex-col justify-between p-6 md:p-10 lg:col-span-7 xl:p-14">
               <div {...rv()} className={s.rv}>
-                <Tag index="08">{content.cta.kicker}</Tag>
+                <SectionLabel n="08">{content.cta.kicker}</SectionLabel>
 
-                <h2 className="mt-8 font-montserrat text-[36px] font-semibold leading-[1] tracking-[-0.04em] md:text-[64px] xl:text-[84px]">
+                <SectionTitle className="mt-8">
                   {content.cta.title}
-                </h2>
+                </SectionTitle>
               </div>
 
               <div {...rv(0.1)} className={`${s.rv} mt-12`}>
-                <p className="max-w-[460px] font-montserrat text-[15px] leading-8 text-neutral-600">
+                <p className="max-w-[460px] font-montserrat text-[15px] leading-[1.6] text-[#111]/75">
                   {content.cta.description}
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <LocalizedLink href="/contact" className={btnDark}>
+                  <HomeButton href="/contact" accent>
                     {content.cta.primaryButton}
                     <ArrowUpRight
                       aria-hidden="true"
@@ -1134,9 +1104,9 @@ export default function HomePageClient({
                       strokeWidth={1.6}
                       className={arrowCls}
                     />
-                  </LocalizedLink>
+                  </HomeButton>
 
-                  <button type="button" onClick={openQuiz} className={btnLine}>
+                  <HomeButton variant="secondary" onClick={openQuiz}>
                     {content.cta.secondaryButton}
                     <ArrowUpRight
                       aria-hidden="true"
@@ -1144,7 +1114,7 @@ export default function HomePageClient({
                       strokeWidth={1.6}
                       className={arrowCls}
                     />
-                  </button>
+                  </HomeButton>
                 </div>
               </div>
             </div>

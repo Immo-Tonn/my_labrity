@@ -2,7 +2,8 @@
 
 import { useEffect } from 'react';
 
-import DataRain from '@/components/ui/DataRain';
+// import DataRain from '@/components/ui/DataRain'; // mouse-following particles, replaced by FluidType
+import FluidType from '@/components/ui/fluid-type';
 import HelixRibbonHero from '@/components/ui/HelixRibbonHero/HelixRibbonHero';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 import { useLanguage } from '@/utils/LanguageContext';
@@ -75,6 +76,23 @@ export default function HomeHelixHero({
       greeting={greeting}
       name={name}
       gallery={GALLERY}
+      overlay={
+        // The cursor lights up the glass headline itself (same words, size
+        // and place as the liquid-glass text, also while it slides apart).
+        <FluidType
+          lines={[greeting, name]}
+          anchorTo=".hrh-line"
+          globalPointer
+          heading={false}
+          autoSweep={false}
+          brush={170}
+          spill={0.9}
+          spillColor={1}
+          tint={0}
+          outline="rgba(0,0,0,0)"
+        />
+      }
+      /* Old backdrop (mouse-following particles), kept for rollback:
       backdrop={
         <div
           style={{
@@ -92,6 +110,7 @@ export default function HomeHelixHero({
           />
         </div>
       }
+      */
       gridCols={3}
       mosaic
       tileRatio={0.8}
@@ -111,6 +130,7 @@ export default function HomeHelixHero({
       headlineFont="var(--font-intertight)"
       headlineWeight={700}
       headlineGlass
+      headlinePulse
       headlineTransform="none"
       headlineTracking="-0.04em"
       showNav={false}
