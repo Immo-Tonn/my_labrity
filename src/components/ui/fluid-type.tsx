@@ -48,6 +48,8 @@ type Props = {
   spillColor?: number;
   /** Share of the host that must be on screen before it runs (0 for tall blocks). */
   visibleThreshold?: number;
+  /** Anchored letters appear and go out one after another, slowly and in a loop. */
+  letterWave?: boolean;
 };
 
 const VERT = `#version 300 es
@@ -226,10 +228,10 @@ void main() {
     // A little darkening under the glass, so it has a body even where it catches no light.
     a = clamp(max(max(rgb.r, rgb.g), rgb.b) + cover * 0.3 * show, 0.0, 1.0);
   }
-  // At rest a band of light travels right to left across the words, measured from the original: half the width
+  // At rest a band of light travels left to right across the words, measured from the original: half the width
   // wide, a quarter of the width a second, a new band every six seconds. Inside it the outline is lit, with a warm
   // tint on its soft edges; outside it the outline all but disappears.
-  float w = fract((vUv.x + uTime * 0.25) / 1.5);
+  float w = fract((vUv.x - uTime * 0.25) / 1.5);
   float sweep = smoothstep(0.0, 0.14, w) * (1.0 - smoothstep(0.44, 0.6, w));
   vec3 tint = mix(vec3(1.0, 0.8, 0.74), vec3(1.0), sweep);
   float lineK = mix(0.1, 1.0, sweep);
@@ -279,6 +281,7 @@ export function FluidType({
   autoSweep = true,
   spillColor = 0.45,
   visibleThreshold = 0.25,
+  letterWave = false,
 }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -468,6 +471,35 @@ export function FluidType({
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     };
 
+    // Letter by letter: each letter fades in slowly, holds a long time, fades out slowly and is gone only briefly,
+    // and the letters are offset in time, so the end of the line is still there while its start comes back.
+    const waveBorn = performance.now();
+    const waveDelays: number[] = [];
+    const waveAlpha = (delay: number) => {
+      if (!letterWave || still) return 1;
+      const root = box.closest('.hrh-root') as HTMLElement | null;
+      const p = parseFloat(root?.style.getPropertyValue('--hrh-p') ?? '0') || 0;
+      const tt = (performance.now() - waveBorn - 500 - delay) / 10000;
+      let a = 0;
+      if (tt >= 0) {
+        const u = tt - Math.floor(tt);
+        const sm = (x: number) => x * x * (3 - 2 * x);
+        a =
+          u < 0.07
+            ? sm(u / 0.07)
+            : u < 0.9
+              ? 1
+              : u < 0.97
+                ? 1 - sm((u - 0.9) / 0.07)
+                : 0;
+      }
+      // The first bit of scroll (either way) draws the whole line in at once; it slides apart only later (from 0.08).
+      const hx = Math.min(1, Math.max(0, p / 0.02));
+      const hold = hx * hx * (3 - 2 * hx);
+      // The outline only shows once a letter is mostly there, so lift the low end: a fading letter reads sooner.
+      return Math.round(Math.sqrt(a + (1 - a) * hold) * 32) / 32;
+    };
+
     // The words as a texture, filled, at the screen's own size. The shader traces the outline from its edge.
     const paintMask = () => {
       const c = document.createElement('canvas');
@@ -486,6 +518,8 @@ export function FluidType({
         g.fillStyle = 'rgb(255,0,0)';
         g.textAlign = 'left';
         g.textBaseline = 'alphabetic';
+        let wave = 0;
+        let lineNo = -1;
         els.forEach(e => {
           const r = e.getBoundingClientRect();
           const label = (e.textContent ?? '').trim();
@@ -504,7 +538,24 @@ export function FluidType({
           const desc = m.fontBoundingBoxDescent;
           const base =
             (r.top - bb.top) * ky + (r.height * ky - (asc + desc)) / 2 + asc;
-          g.fillText(label, (r.left - bb.left) * kx, base);
+          const left = (r.left - bb.left) * kx;
+          lineNo++;
+          if (!letterWave) {
+            g.fillText(label, left, base);
+            return;
+          }
+          for (let i = 0; i < label.length; i++) {
+            const ch = label[i];
+            const x = left + g.measureText(label.slice(0, i)).width;
+            // The delay follows the letter's place across the screen, so every line is wiped from left to right.
+            const idx = wave++;
+            waveDelays[idx] = (x / c.width) * 3200 + lineNo * 250;
+            const a = waveAlpha(waveDelays[idx]);
+            if (ch === ' ' || a <= 0) continue;
+            g.globalAlpha = a;
+            g.fillText(ch, x, base);
+          }
+          g.globalAlpha = 1;
         });
         uploadMask(c);
         return;
@@ -629,6 +680,8 @@ export function FluidType({
       idle = moved > 0.5 ? 0 : idle + dt;
       // The original's brush: 0 to 70 CSS pixels, full size at 90 pixels a frame.
       let radius = brush * Math.min(moved / (brush > 70 ? 45 : 90), 1);
+      // a very fast flick gets a slightly smaller brush, so it doesn't swallow the screen
+      radius *= 1 - 0.3 * Math.min(Math.max((moved - 60) / 100, 0), 1);
       if (!seen) radius = 0;
       radius = (radius / Math.max(1, H)) * curr.h;
       const fade = Math.min(Math.max((idle - 0.25) * 2, 0), 1);
@@ -763,8 +816,12 @@ export function FluidType({
             return `${Math.round(r.left)},${Math.round(r.top)},${Math.round(r.width)}`;
           })
           .join('|');
-        if (sig !== anchorSig) {
-          anchorSig = sig;
+        let waveSig = '';
+        if (letterWave && !still) {
+          for (const d of waveDelays) waveSig += waveAlpha(d) + ',';
+        }
+        if (sig + waveSig !== anchorSig) {
+          anchorSig = sig + waveSig;
           paintMask();
         }
       }
@@ -891,6 +948,7 @@ export function FluidType({
     anchorTo,
     autoSweep,
     visibleThreshold,
+    letterWave,
   ]);
 
   return (

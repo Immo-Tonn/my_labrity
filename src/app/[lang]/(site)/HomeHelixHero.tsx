@@ -82,14 +82,15 @@ export default function HomeHelixHero({
         <FluidType
           lines={[greeting, name]}
           anchorTo=".hrh-line"
+          letterWave
           globalPointer
           heading={false}
           autoSweep={false}
           brush={170}
           spill={0.9}
           spillColor={1}
-          tint={0}
-          outline="rgba(0,0,0,0)"
+          tint={0.004}
+          outline="rgba(255,255,255,0.4)"
         />
       }
       /* Old backdrop (mouse-following particles), kept for rollback:
@@ -130,7 +131,7 @@ export default function HomeHelixHero({
       headlineFont="var(--font-intertight)"
       headlineWeight={700}
       headlineGlass
-      headlinePulse
+      headlineHidden
       headlineTransform="none"
       headlineTracking="-0.04em"
       showNav={false}

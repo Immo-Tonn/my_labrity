@@ -55,8 +55,8 @@ export interface HelixRibbonHeroProps {
   backdrop?: React.ReactNode;
   /** Drawn above the headline (e.g. a cursor-lit glass layer); fades with the backdrop. */
   overlay?: React.ReactNode;
-  /** The glass headline fades out and back in while the hero rests. */
-  headlinePulse?: boolean;
+  /** The glass headline is not drawn (an overlay draws the headline instead). */
+  headlineHidden?: boolean;
   brand?: string;
   links?: { label: string; href: string }[];
   cta?: { label: string; href: string };
@@ -247,7 +247,7 @@ const CSS = [
   '.hrh-root .hrh-bio,.hrh-root .hrh-count{font-family:var(--hrh-head);font-weight:600;letter-spacing:-0.02em;text-transform:none;background:linear-gradient(180deg,#f6f8ff 0%,#aab6d3 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}',
   '.hrh-root[data-liqtext=on] .hrh-bio,.hrh-root[data-liqtext=on] .hrh-count{background:none;-webkit-text-fill-color:transparent;color:transparent}',
   '.hrh-bio{display:none}.hrh-bio[data-open=true]{display:block}',
-  '.hrh-bio-toggle{position:absolute;left:100%;top:50%;margin:-20px 0 0 2px;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;background:none;border:0;cursor:pointer;font:inherit;font-size:15px;font-weight:600;line-height:1;color:inherit;-webkit-text-fill-color:inherit}',
+  '.hrh-bio-toggle{position:absolute;left:100%;top:50%;margin:-20px 0 0 2px;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;background:none;border:0;cursor:pointer;font:inherit;font-size:26px;font-weight:400;line-height:1;color:inherit;-webkit-text-fill-color:inherit}',
   '.hrh-count .hrh-bio{position:absolute;left:0;top:calc(100% + 12px);margin:0;width:max-content;max-width:min(24em,86vw);white-space:normal}',
   '@media (max-width:767px){.hrh-root .hrh-count{font-size:16px}.hrh-btn{font-family:var(--hrh-head)!important;font-weight:600!important;letter-spacing:-0.01em}}',
   '.hrh-hint{font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;white-space:nowrap}',
@@ -290,7 +290,7 @@ export default function HelixRibbonHero({
   tileRatio = 1.5,
   backdrop,
   overlay,
-  headlinePulse = false,
+  headlineHidden = false,
   brand = 'Kedhareswer',
   links = DEFAULT_LINKS,
   cta = { label: 'Book a call', href: 'mailto:kedhareswer.12110626@gmail.com' },
@@ -769,6 +769,7 @@ export default function HelixRibbonHero({
     };
     const draw = (force?: boolean) => {
       const p = cur;
+      rootRef.current?.style.setProperty('--hrh-p', p.toFixed(4));
       const { W, H } = L;
       if (!W) return;
       const calm = reduced;
@@ -850,30 +851,6 @@ export default function HelixRibbonHero({
           const base = calm ? 0 : (li === 0 ? hd.l1 : hd.l2) * shift;
           return base + introOffset(wi);
         });
-        // the headline words breathe one after another, left to right: they hold
-        // for a long time, go out quickly and come back quickly, so while the
-        // first words are already returning the last ones are still on screen
-        const pulseOf = (rank: number) => {
-          if (!headlinePulse || calm || !liqT0) return 1;
-          const tt = (performance.now() - liqT0 - 4500 - rank * 380) / 9000;
-          if (tt < 0) return 1;
-          const u = tt - Math.floor(tt);
-          const sm = (x: number) => x * x * (3 - 2 * x);
-          const env =
-            u < 0.78
-              ? 1
-              : u < 0.86
-                ? 1 - sm((u - 0.78) / 0.08)
-                : u < 0.93
-                  ? 0
-                  : sm((u - 0.93) / 0.07);
-          const e = 0.03 + 0.97 * env;
-          return 1 - (1 - e) * (1 - clamp01(p / 0.06));
-        };
-        let headRank = 0;
-        const pulses = liqWordLine.map(li =>
-          li === 0 || li === 1 ? pulseOf(headRank++) : 1,
-        );
         // the small texts fade in like the DOM ones (0.7 s after 0.3 s)
         const fadeIn = calm
           ? 1
@@ -881,12 +858,14 @@ export default function HelixRibbonHero({
         liq.render({
           dx,
           dy: liqWordLine.map(li => (li === 3 ? bioT * 40 : 0)),
-          a: liqWordLine.map((li, wi) =>
+          a: liqWordLine.map(li =>
             li === 2
               ? fadeIn * (1 - cT)
               : li === 3
                 ? fadeIn * (1 - bioT)
-                : pulses[wi],
+                : headlineHidden
+                  ? 0
+                  : 1,
           ),
           alpha: calm ? out : hd.gone ? 0 : 1,
           bgOpacity: bgOp,
