@@ -91,9 +91,9 @@
     "title": "Vielleicht passt eine dieser Seiten besser.",
     "items": [
       {
-        "label": "Es geht nur um eine einzelne Aktion oder ein Angebot?",
-        "linkLabel": "Mehr zu Landingpage erstellen lassen",
-        "href": "/landingpage-erstellen-lassen"
+        "label": "Betreiben Sie ein Detailing-Studio?",
+        "linkLabel": "Website für Fahrzeugaufbereitung",
+        "href": "/website-fuer-fahrzeugaufbereitung"
       },
       {
         "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
@@ -161,5 +161,6 @@
     "primaryButton": "Projekt anfragen",
     "secondaryButton": "Portfolio ansehen",
     "backToServicesLabel": "Alle Leistungen ansehen"
-  }
+  },
+  "answer": "Eine Website für eine Autowerkstatt erklärt Leistungen verständlich, nennt den Ablauf mit Kostenvoranschlag und macht die Terminanfrage in Sekunden möglich. Labrity erstellt solche Websites für Kfz-Betriebe in Münster. Das Konzeptprojekt Kfz-Werkstatt zeigt, wie das aussehen kann."
 }

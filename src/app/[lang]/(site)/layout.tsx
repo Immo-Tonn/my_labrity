@@ -176,11 +176,22 @@ export default async function RootLayout({
 
   // Navigation + footer copy are loaded on the server so the first HTML
   // response already contains <nav>, the page links and <footer>.
-  const [navLinks, common, webApps] = await Promise.all([
+  const [navLinks, common, webApps, serviceLinks] = await Promise.all([
     getData('header', lang),
     getData('common', lang),
     getData('web-apps', lang),
+    getData('service-links', lang),
   ]);
+
+  // Every service / industry page plus "About us", linked from the footer of
+  // every page (internal linking).
+  const footerServiceLinks = [
+    ...serviceLinks.items.map((item: { title: string; href: string }) => ({
+      label: item.title,
+      href: item.href,
+    })),
+    { label: common.layout.footer.about, href: '/ueber-uns' },
+  ];
 
   return (
     <html lang={HREFLANG_CODES[lang]} className="!scroll-smooth">
@@ -228,6 +239,8 @@ export default async function RootLayout({
             </div>
 
             <Footer
+              serviceLinks={footerServiceLinks}
+              serviceLinksLabel={serviceLinks.title}
               toTopLabel={common.footerLabelToTop}
               webLabel={common.layout.footer.web}
               policyLabel={common.footerLabelPolicy}

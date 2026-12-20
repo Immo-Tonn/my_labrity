@@ -6,8 +6,11 @@ export type IndustryConfig = {
   image: { src: string; width: number; height: number };
   // Host of the live concept site and the language versions it really has.
   // Visitors in a language the concept lacks get the German version.
-  demoHost: string;
-  demoLangs: ReadonlyArray<'de' | 'en' | 'ru' | 'uk'>;
+  demoHost?: string;
+  demoLangs?: ReadonlyArray<'de' | 'en' | 'ru' | 'uk'>;
+  // Alternatively a fixed address without language versions (real site or a
+  // demo that has no /de, /en ... paths).
+  demoBase?: string;
 };
 
 // Niche landing pages for industries. Each page targets "website for <industry>
@@ -101,6 +104,57 @@ export const INDUSTRIES = {
     demoHost: 'remont-blau-demo',
     demoLangs: ['de', 'en', 'ru'],
   },
+  immobilienmakler: {
+    path: '/website-fuer-immobilienmakler',
+    dataFile: 'industry-immobilienmakler',
+    image: {
+      src: '/images/projects/immo-tonn-hero.webp',
+      width: 2200,
+      height: 1077,
+    },
+    demoBase: 'https://immo-tonn.com',
+  },
+  unternehmensberater: {
+    path: '/website-fuer-unternehmensberater',
+    dataFile: 'industry-unternehmensberater',
+    image: {
+      src: '/images/projects/premium-consulting.webp',
+      width: 1600,
+      height: 888,
+    },
+    demoHost: 'premium-consulting-template',
+    demoLangs: ['de', 'en', 'ru', 'uk'],
+  },
+  fahrzeugaufbereitung: {
+    path: '/website-fuer-fahrzeugaufbereitung',
+    dataFile: 'industry-fahrzeugaufbereitung',
+    image: {
+      src: '/images/projects/auto-detailing.webp',
+      width: 1600,
+      height: 895,
+    },
+    demoBase: 'https://auto-detailing-demo-psi.vercel.app',
+  },
+  parfuemmarken: {
+    path: '/website-fuer-parfuemmarken',
+    dataFile: 'industry-parfuemmarken',
+    image: { src: '/images/projects/nebule.webp', width: 1600, height: 900 },
+    demoBase: 'https://nebule-vert.vercel.app',
+  },
+  solarteure: {
+    path: '/website-fuer-solarteure',
+    dataFile: 'industry-solarteure',
+    image: { src: '/images/projects/sone.webp', width: 1600, height: 1000 },
+    demoHost: 'sone-lemon',
+    demoLangs: ['de', 'en', 'ru'],
+  },
+  klimaanlagenbauer: {
+    path: '/website-fuer-klimaanlagenbauer',
+    dataFile: 'industry-klimaanlagenbauer',
+    image: { src: '/images/projects/frostwerk.webp', width: 1600, height: 900 },
+    demoHost: 'clima-pi-ten',
+    demoLangs: ['de', 'en', 'ru'],
+  },
 } as const satisfies Record<string, IndustryConfig>;
 
 export type IndustrySlug = keyof typeof INDUSTRIES;
@@ -113,8 +167,10 @@ const DEMO_LANG: Record<Language, 'de' | 'en' | 'ru' | 'uk'> = {
 };
 
 export function industryDemoUrl(slug: IndustrySlug, lang: Language) {
-  const { demoHost, demoLangs } = INDUSTRIES[slug];
+  const config: IndustryConfig = INDUSTRIES[slug];
+  if (config.demoBase) return config.demoBase;
+
   const want = DEMO_LANG[lang];
-  const path = (demoLangs as readonly string[]).includes(want) ? want : 'de';
-  return `https://${demoHost}.vercel.app/${path}`;
+  const path = (config.demoLangs ?? []).includes(want) ? want : 'de';
+  return `https://${config.demoHost}.vercel.app/${path}`;
 }

@@ -1,13 +1,13 @@
 {
   "hero": {
     "kicker": "Web Design",
-    "title": "Web design that makes your brand seen.",
-    "description": "Before anyone reads your copy, they see your website. Good web design decides in seconds whether trust is built — or not.",
+    "title": "What do visitors need to know first?",
+    "description": "Someone looking for a GP in Münster has different questions from someone planning a house move. We design your homepage around what your customers need to do first.",
     "h1": "Web Design in Münster"
   },
   "principlesSection": {
     "kicker": "What good web design does",
-    "title": "Design that does more than just look good.",
+    "title": "Design that does more than just look good",
     "description": "For us, web design isn't decoration. It's meant to achieve something specific.",
     "items": [
       {
@@ -25,35 +25,35 @@
     ]
   },
   "industriesSection": {
-    "kicker": "Especially effective for",
-    "title": "Industries where design makes the difference.",
-    "description": "Wherever perception drives trust, strong design pays off the most — beauty and wellness, lifestyle brands, and premium services among them.",
+    "kicker": "Two examples from our portfolio",
+    "title": "What visitors see first",
+    "description": "These two fictional concepts show how the layout changes with the needs of each business.",
     "items": [
       {
-        "title": "Beauty & wellness",
-        "description": "A premium look instantly raises perceived value and trust with your audience."
+        "title": "GP surgery",
+        "description": "Is the surgery open? On a phone, visitors need to find opening hours, directions and the number to call for an appointment."
       },
       {
-        "title": "Personal brands & studios",
-        "description": "A distinctive visual style makes you recognisable — instead of interchangeable."
+        "title": "Local trades",
+        "description": "When planning a move, people want to know which jobs the team handles and which areas it covers. A short overview leads to an enquiry."
       }
     ]
   },
   "approachStatement": {
     "kicker": "Our approach",
-    "title": "Design with intent, not by accident.",
+    "title": "Design with intent, not by accident",
     "description": "Every decision — spacing, type size, colour — has a reason behind it. Nothing feels arbitrary."
   },
   "proofSection": {
     "kicker": "Project example",
-    "title": "What that looks like in practice.",
+    "title": "What that looks like in practice",
     "description": "An example from our work: a stylish, editorially designed website for a music label with a strong visual identity.",
     "projectLabel": "TLSG Studio",
     "linkLabel": "View portfolio"
   },
   "disambiguation": {
     "kicker": "Looking for something more specific?",
-    "title": "One of these pages might fit better.",
+    "title": "One of these pages might fit better",
     "items": [
       {
         "label": "Don't have a website yet?",
@@ -74,12 +74,22 @@
         "label": "Is your brand a fashion label or a streetwear brand?",
         "linkLabel": "More on Websites for fashion brands",
         "href": "/website-fuer-modemarken"
+      },
+      {
+        "label": "GP surgery",
+        "linkLabel": "GP surgery concept",
+        "href": "/website-fuer-arztpraxis"
+      },
+      {
+        "label": "Local trades",
+        "linkLabel": "Local trades concept",
+        "href": "/website-fuer-handwerker"
       }
     ]
   },
   "faq": {
     "kicker": "Common questions",
-    "title": "What you'd want to know beforehand.",
+    "title": "What you'd want to know beforehand",
     "items": [
       {
         "question": "What's the difference between web design and web development?",
@@ -88,6 +98,10 @@
       {
         "question": "Do I get several design directions to choose from?",
         "answer": "We develop one considered design direction that fits your brand, then refine the details together with you."
+      },
+      {
+        "question": "What local information should I provide for my website?",
+        "answer": "Tell us what you do and which areas you cover. For a surgery in Münster, directions to the entrance and the nearest bus stop are useful. A mobile team might list the towns it serves in the Münsterland region."
       }
     ]
   },
@@ -105,7 +119,7 @@
   "breadcrumbParentLabel": "Services",
   "relatedArticles": {
     "kicker": "Further reading",
-    "title": "More on this in our blog.",
+    "title": "More on this in our blog",
     "items": [
       {
         "label": "Web design for beauty and wellness brands: what really matters",
@@ -113,5 +127,6 @@
         "href": "/blog/webdesign-beauty-wellness"
       }
     ]
-  }
+  },
+  "answer": "Web design determines how a website looks and how it is used: layout, typography, colour and user guidance. Labrity designs websites for freelancers and small businesses in Münster so that they build trust, work well on mobile and lead visitors to an enquiry."
 }

@@ -181,5 +181,6 @@
     "primaryButton": "Request a project",
     "secondaryButton": "View portfolio",
     "backToServicesLabel": "View all services"
-  }
+  },
+  "answer": "A website for a painting firm shows services such as painting, wallpapering and floor fitting one by one, explains the process up to the fixed price and leads straight to an enquiry. Labrity builds such websites in Münster. The Painting and Floors example project shows what this can look like."
 }

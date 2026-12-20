@@ -91,6 +91,42 @@
       "description": "A presence for painters, decorators and floor fitters with services, colour picker and direct enquiry.",
       "href": "/website-fuer-malerbetrieb",
       "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for estate agents",
+      "description": "A presence for agents with services, property presentation and direct contact.",
+      "href": "/website-fuer-immobilienmakler",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for business consultants",
+      "description": "A consultant presence with a clear attitude, services and a route to the first call.",
+      "href": "/website-fuer-unternehmensberater",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Website for car detailing",
+      "description": "A detailing presence with visible quality, services and booking request.",
+      "href": "/website-fuer-fahrzeugaufbereitung",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for perfume brands",
+      "description": "How do you describe a fragrance on screen?",
+      "href": "/website-fuer-parfuemmarken",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for solar installers",
+      "description": "From a roof photo to a solar enquiry",
+      "href": "/website-fuer-solarteure",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for air conditioning installers",
+      "description": "A cooler bedroom or a cold room for a restaurant?",
+      "href": "/website-fuer-klimaanlagenbauer",
+      "linkLabel": "Learn more"
     }
   ],
   "description": "We work with businesses across North Rhine-Westphalia and beyond.",

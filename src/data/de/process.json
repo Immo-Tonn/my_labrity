@@ -2,7 +2,8 @@
   "hero": {
     "kicker": "Ablauf",
     "title": "Von der ersten Idee bis zum fertigen digitalen Auftritt.",
-    "description": "Wir begleiten Ihr Projekt Schritt für Schritt — mit klarer Struktur, modernem Design und einem Prozess, der verständlich bleibt."
+    "description": "Wir begleiten Ihr Projekt Schritt für Schritt — mit klarer Struktur, modernem Design und einem Prozess, der verständlich bleibt.",
+    "h1": "Ablauf der Website-Erstellung: von der Idee zum Launch"
   },
   "stepsSection": {
     "kicker": "Unser Prozess",
@@ -100,5 +101,6 @@
         "href": "/blog/website-briefing-checkliste"
       }
     ]
-  }
+  },
+  "answer": "Ein Website-Projekt bei Labrity läuft in fünf Schritten: Projektanalyse, Struktur und Strategie, Designrichtung, Entwicklung sowie Launch und Feinschliff. So wissen Sie in jeder Phase, was als Nächstes passiert und was von Ihnen gebraucht wird."
 }

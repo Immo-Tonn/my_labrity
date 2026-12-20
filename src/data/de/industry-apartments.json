@@ -1,7 +1,7 @@
 {
   "breadcrumbParentLabel": "Leistungen",
   "meta": {
-    "title": "Website für Apartments und Monteurunterkunft in Münster | Labrity",
+    "title": "Website für Apartments & Unterkunft in Münster | Labrity",
     "description": "Websites für möblierte Apartments und Monteurunterkünfte in Münster: Grundrisse, Lage, Ausstattung, einfache Anfrage. Mit Konzeptbeispiel Apartament Demo."
   },
   "hero": {
@@ -161,5 +161,6 @@
     "primaryButton": "Projekt anfragen",
     "secondaryButton": "Portfolio ansehen",
     "backToServicesLabel": "Alle Leistungen ansehen"
-  }
+  },
+  "answer": "Eine Website für Apartments oder Monteurunterkünfte zeigt Lage, Ausstattung, Grundrisse und Preis klar und führt zu einer einfachen Anfrage, auch ohne Profifotos. Labrity erstellt solche Websites in Münster. Das Konzeptprojekt Apartament Demo zeigt, wie das aussehen kann."
 }

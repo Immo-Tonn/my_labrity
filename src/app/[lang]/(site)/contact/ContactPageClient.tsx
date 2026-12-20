@@ -27,6 +27,7 @@ export type ContactData = {
   };
   sidebar: {
     kicker: string;
+    h1?: string;
     title: string;
     description: string;
     locationNote?: string;
@@ -268,9 +269,13 @@ ${formData.phone.trim() ? `📱 Phone: ${formData.phone.trim()}\n` : ''}💬 Mes
                   {content.sidebar.kicker}
                 </p>
 
-                <h1 className="max-w-[420px] font-tenor text-[36px] leading-[1.04] text-white md:text-[52px] xl:text-[68px]">
-                  {content.sidebar.title}
+                {/* H1 = the search phrase; the former headline is the sub-headline. */}
+                <h1 className="max-w-[460px] font-tenor text-[32px] leading-[1.05] text-white md:text-[44px] xl:text-[56px]">
+                  {content.sidebar.h1 ?? content.sidebar.title}
                 </h1>
+                <p className="mt-5 max-w-[420px] font-tenor text-[20px] leading-[1.2] text-white/85 md:text-[26px]">
+                  {content.sidebar.title}
+                </p>
 
                 <p className="mt-6 max-w-[420px] font-montserrat text-sm leading-7 text-white/75 md:text-base">
                   {content.sidebar.description}

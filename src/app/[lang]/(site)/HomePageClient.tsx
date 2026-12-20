@@ -39,6 +39,7 @@ type FeaturedProjectItem = {
 };
 
 type FeaturedProjectsData = {
+  webdesignLabel: string;
   kicker: string;
   title: string;
   scrollLabel: string;
@@ -597,6 +598,12 @@ export default function HomePageClient({
                 >
                   {content.featuredProjects.title}
                 </h2>
+                <LocalizedLink
+                  href="/webdesign"
+                  className={`${linkCls} mt-3 min-h-[44px] underline underline-offset-4`}
+                >
+                  {content.featuredProjects.webdesignLabel}
+                </LocalizedLink>
               </div>
             </div>
 

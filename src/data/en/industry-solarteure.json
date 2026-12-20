@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Websites for solar installers in Münster | Labrity",
+    "description": "Web design for solar installers in Münster. See how Sone combines a solar calculator, installation guides and a three-step enquiry form."
+  },
+  "hero": {
+    "kicker": "Websites for solar installers in Münster",
+    "title": "From a roof photo to a solar enquiry",
+    "description": "A family in Gievenbeck wants solar panels. A business in Münster needs its existing panels cleaned. Where should each enquiry start?"
+  },
+  "imageAlt": "Sone homepage showing rooftop solar panels against a mountain backdrop",
+  "needs": {
+    "kicker": "What matters",
+    "title": "Which details belong in a solar enquiry?",
+    "description": "A homeowner adding a battery and a business planning solar panels for a warehouse need different examples. The questions they see on your site should reflect that.",
+    "items": [
+      {
+        "title": "Services",
+        "description": "Give installation, upgrades and maintenance separate entry points"
+      },
+      {
+        "title": "Projects",
+        "description": "Show projects by roof type, location and system size"
+      },
+      {
+        "title": "Enquiry",
+        "description": "Ask for the service and postcode first"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Sone",
+    "description": "A multilingual solar installation and cleaning website with an interactive calculator, guides and a three-step quote form.",
+    "facts": [
+      {
+        "title": "Task",
+        "description": "How can we illustrate the value of solar power before we know the exact roof area or have a quote?"
+      },
+      {
+        "title": "Solar calculator",
+        "description": "Visitors can adjust consumption, tariff and solar share separately"
+      },
+      {
+        "title": "Enquiry",
+        "description": "The first form step distinguishes new installations, batteries, servicing and other needs"
+      }
+    ],
+    "button": "Open demo",
+    "note": "A demonstration concept, not a client commission."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "What do visitors need before getting in touch?",
+    "description": "Request photos and usage data only when relevant",
+    "items": [
+      {
+        "title": "Roof and location",
+        "description": "Roof type and postcode help visitors find a similar installation."
+      },
+      {
+        "title": "Power consumption",
+        "description": "An optional calculator shows how different assumptions affect grid usage."
+      },
+      {
+        "title": "Existing systems",
+        "description": "For a battery upgrade or servicing, the form can ask which inverter is already in place."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Plan your website",
+    "title": "What do we need to get started?",
+    "description": "An approved roof photo, the system capacity and a summary of the work give us a first example for comparison."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Other options",
+    "items": [
+      {
+        "label": "Web design in Münster",
+        "linkLabel": "Explore web design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "Practical questions",
+    "items": [
+      {
+        "question": "How can local customers find my solar business?",
+        "answer": "We describe your actual service area and showcase nearby installations. Roof type, capacity in kWp and photos help prospects identify projects like theirs."
+      },
+      {
+        "question": "Can I receive enquiries for existing systems?",
+        "answer": "Yes. For maintenance or battery upgrades we can ask about the model and age of the system. Visitors planning a new installation skip these questions."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "Further reading",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your project in Münster",
+    "description": "Tell us which parts of Münster you cover and which jobs you want people to enquire about.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "A solar website in Münster should let visitors pick a service first. Adding a battery calls for different details from installing a new system."
+}

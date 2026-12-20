@@ -7,6 +7,7 @@ import { buildOpenGraph } from '@/utils/openGraph';
 import { buildTwitter } from '@/utils/twitter';
 import { isLanguage, withLocale } from '@/utils/localizedPath';
 import PricesPageClient, { type PricesData } from './PricesPageClient';
+import { buildTopLevelBreadcrumb } from '@/utils/pageSchema';
 
 const PATH = '/prices';
 
@@ -67,6 +68,14 @@ export default async function PricesPage({ params }: { params: PageParams }) {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildTopLevelBreadcrumb('prices', params.lang),
+          ),
+        }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}

@@ -22,7 +22,13 @@ const PARENT_SECTION: Record<string, string> = {
   '/website-fuer-apartments': '/services',
   '/website-fuer-handwerker': '/services',
   '/website-fuer-autowerkstatt': '/services',
+  '/website-fuer-parfuemmarken': '/services',
+  '/website-fuer-solarteure': '/services',
+  '/website-fuer-klimaanlagenbauer': '/services',
   '/website-fuer-malerbetrieb': '/services',
+  '/website-fuer-immobilienmakler': '/services',
+  '/website-fuer-unternehmensberater': '/services',
+  '/website-fuer-fahrzeugaufbereitung': '/services',
 };
 
 // Locale-free comparison, so "/ru/blog/slug" highlights "Blog" just like

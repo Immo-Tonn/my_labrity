@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Websites for perfume brands in Münster | Labrity",
+    "description": "Web design for perfume brands in Münster. Explore NÉBULE to see how scent notes, imagery and a guided selection lead to a sample."
+  },
+  "hero": {
+    "kicker": "Websites for perfume brands in Münster",
+    "title": "How do you describe a fragrance on screen?",
+    "description": "Citrus, wood or spice? A familiar association can say more than a long list of ingredients."
+  },
+  "imageAlt": "Concept of a perfume website: NÉBULE home page with the words \"Rouge Velours\", a bottle with a black cap and a garden by the sea",
+  "needs": {
+    "kicker": "What matters",
+    "title": "How will visitors choose a scent?",
+    "description": "Some visitors start with a mood. Those who know their favourite note can go straight to the collection.",
+    "items": [
+      {
+        "title": "Scent profile",
+        "description": "What does it smell like: top, heart and base notes, mood, who is it for and for which occasion?"
+      },
+      {
+        "title": "Guidance",
+        "description": "How do I find the right scent if I can't decide?"
+      },
+      {
+        "title": "Samples",
+        "description": "Can I get a sample or a sample set before buying?"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "NÉBULE",
+    "description": "Website for a perfume house as a showroom in three rooms, with fragrance notes, scent advice, a sample set, a 3D bottle in the browser and three languages.",
+    "facts": [
+      {
+        "title": "Task",
+        "description": "A garden by the sea sets the scene for Rouge Velours. Which notes match that first impression?"
+      },
+      {
+        "title": "Fragrance finder",
+        "description": "One question about mood leads to a fragrance suggestion."
+      },
+      {
+        "title": "Enquiry",
+        "description": "Visitors can put together a sample set without placing an order."
+      }
+    ],
+    "button": "Open demo",
+    "note": "This is a fictional example. No orders can be placed through the demo."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "What do visitors need before getting in touch?",
+    "description": "Who is behind the brand, and where does the scent come from?",
+    "items": [
+      {
+        "title": "Visual identity",
+        "description": "Your own imagery instead of a standard template: the bottle, material, light and colours of the brand shape the look."
+      },
+      {
+        "title": "Collection",
+        "description": "A collection with fragrance notes, mood and a story for each scent, explained one by one."
+      },
+      {
+        "title": "Recommendation",
+        "description": "Scent advice: a few questions lead to a fitting fragrance."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Plan your website",
+    "title": "What do we need to get started?",
+    "description": "Start with bottle photos, fragrance notes and the places where each scent is available to try."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Other options",
+    "items": [
+      {
+        "label": "Web design in Münster",
+        "linkLabel": "Explore web design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "Practical questions",
+    "items": [
+      {
+        "question": "How do you show a scent that can't be smelled?",
+        "answer": "Through fragrance notes, mood, images, language and advice, with the sample as the next step. The website leads visitors from the image to the scent and from there to a sample request."
+      },
+      {
+        "question": "How can visitors find a sample?",
+        "answer": "Link each fragrance to its sample in your existing store or a local stockist so visitors can try the scent they chose."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "Further reading",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your project in Münster",
+    "description": "Tell us about your collection and where people can try it in Münster.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "Someone looking to try a fragrance in Münster needs a local stockist or a direct route to a sample set."
+}

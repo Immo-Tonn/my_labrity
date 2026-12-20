@@ -1,0 +1,170 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Web Design for Estate Agents in Münster | Labrity",
+    "description": "Web design for estate agents in Münster: a website with property presentation, services and contact. Example: Immo Tonn."
+  },
+  "hero": {
+    "kicker": "Website for estate agents in Münster",
+    "title": "Credible and clear: properties, services and contact at a glance.",
+    "description": "Anyone who wants to buy, sell or value a property looks for an agent they trust. Your website shows services, properties and contacts clearly and leads straight to an enquiry on mobile."
+  },
+  "imageAlt": "Immo Tonn from the Labrity portfolio: a property website with a clear structure and professional property presentation",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What an estate agent's website has to do.",
+    "description": "Clients compare agents before the first call. The page decides whether they entrust their property to you.",
+    "items": [
+      {
+        "title": "Trust before the first conversation",
+        "description": "Services, contacts and way of working are presented clearly, without big promises."
+      },
+      {
+        "title": "Properties shown attractively",
+        "description": "Good images, clear key facts and a simple enquiry for each property."
+      },
+      {
+        "title": "Findable in Münster",
+        "description": "Region, services and contact are structured cleanly, so search engines match your office correctly."
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Portfolio project",
+    "title": "Immo Tonn: a property website from our portfolio.",
+    "description": "Immo Tonn is a project from our portfolio: a multi-page website with a clear structure, a high-quality look and a clear property presentation.",
+    "facts": [
+      {
+        "title": "Clear structure",
+        "description": "Properties, services and contact are easy to find in a tidy structure."
+      },
+      {
+        "title": "High-quality presence",
+        "description": "A calm, professional look that builds trust."
+      },
+      {
+        "title": "Multi-page and mobile",
+        "description": "Several pages with their own structure, easy to read on mobile and desktop."
+      }
+    ],
+    "button": "View Immo Tonn",
+    "note": "Project from the Labrity portfolio."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for an estate agent's website.",
+    "description": "Which building blocks you need depends on your office. This is a selection, not a fixed package.",
+    "items": [
+      {
+        "title": "Home page with services",
+        "description": "An opening that makes sales, lettings and valuations clear."
+      },
+      {
+        "title": "Property pages",
+        "description": "Images, key facts and a simple enquiry for each property."
+      },
+      {
+        "title": "Valuation and contact",
+        "description": "A clear route for owners who want their property valued."
+      },
+      {
+        "title": "About the office",
+        "description": "Team, way of working and service area, without invented figures or reviews."
+      },
+      {
+        "title": "Multiple languages",
+        "description": "In several languages if you wish, cleanly structured for search engines."
+      },
+      {
+        "title": "Technology and visibility",
+        "description": "Fast pages, local foundations for search and room for genuine reviews."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be honest",
+    "title": "Your own website alongside the portals.",
+    "description": "Property portals bring reach, your own website brings trust and direct enquiries. Have mandatory details and listing content checked legally. And: nobody can seriously guarantee Google rankings."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Maybe one of these pages fits better.",
+    "items": [
+      {
+        "label": "Are you a consultant or financial adviser?",
+        "linkLabel": "Website for business consultants",
+        "href": "/website-fuer-unternehmensberater"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "What you'd want to know beforehand.",
+    "items": [
+      {
+        "question": "Do I need my own website as an estate agent alongside the portals?",
+        "answer": "Yes, if you want direct enquiries and trust. Portals show many agents side by side, your website shows only you, your services and your way of working."
+      },
+      {
+        "question": "How much does a website for an estate agent cost?",
+        "answer": "It depends on the scope: number of pages, property presentation, languages and features. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+      },
+      {
+        "question": "Can the website show properties from my agency software?",
+        "answer": "That depends on your software and its interfaces. In a conversation we discuss whether properties are imported automatically or maintained by hand and what suits your office."
+      },
+      {
+        "question": "Will the website be found on Google in Münster?",
+        "answer": "The aim is that clients find you when searching for things like “estate agent Münster”. Clear service pages, named service areas, clean technology, a Google business profile and genuine reviews help. Nobody can guarantee a ranking."
+      },
+      {
+        "question": "What do I have to consider legally on an estate agent's website?",
+        "answer": "A legal notice, privacy policy and, depending on your offer, further mandatory details are needed. We build the structure for them, but you should have the legal texts checked by a qualified professional."
+      },
+      {
+        "question": "Do you build websites for agents in Münster and the surrounding area?",
+        "answer": "Yes. We build websites for estate agents in Münster, the Münsterland region and across Germany. Coordination and delivery work conveniently online."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "More on this in our blog.",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your business deserves a strong presence.",
+    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "A website for estate agents shows services, properties and contacts clearly and builds trust before the first conversation takes place. Labrity builds such websites in Münster and across Germany. The Immo Tonn portfolio project shows what this can look like."
+}

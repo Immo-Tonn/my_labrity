@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Klimaanlagenbauer in Münster | Labrity",
+    "description": "Webdesign für Kälte- und Klimatechnik in Münster. Frostwerk zeigt, wie Betriebe Anfragen für Einbau, Wartung und Gewerbekälte unterscheiden können."
+  },
+  "hero": {
+    "kicker": "Website für Klimaanlagenbauer in Münster",
+    "title": "Ein kühles Schlafzimmer oder eine Kühlanlage fürs Restaurant?",
+    "description": "Wer in Münster eine Dachwohnung kühlen möchte, kennt die Zahl der Zimmer. Die technische Bezeichnung der Anlage muss dafür noch niemand kennen."
+  },
+  "imageAlt": "Startseite von Frostwerk mit schneebedecktem Berg, Nordlicht und Temperaturregler",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Wie finden Besucher den richtigen Service?",
+    "description": "Eine Familie möchte zwei Schlafzimmer kühlen. Ein Restaurant braucht Hilfe mit einer bestehenden Kühlanlage. Auf Ihrer Website bekommt jeder einen passenden Einstieg. Sie sehen schon vor dem Rückruf, worum es geht.",
+    "items": [
+      {
+        "title": "Leistungen",
+        "description": "Montage, Gewerbekälte und Wartung getrennt vorstellen"
+      },
+      {
+        "title": "Montage",
+        "description": "Eigene Einbauprojekte mit Ort, Raumgröße und gewählter Lösung zeigen"
+      },
+      {
+        "title": "Einsatzgebiet",
+        "description": "Das Einsatzgebiet für Montage und Kundendienst nennen"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "Frostwerk",
+    "description": "Dreisprachige Website für Klimamontage, Gewerbekälte und Wartung. Besucher wählen die Raumnutzung und übernehmen die passende Option in ihre Anfrage.",
+    "facts": [
+      {
+        "title": "Aufgabe",
+        "description": "Wie fragt jemand die passende Klimaanlage an, ohne den Unterschied zwischen Single-Split und Multisplit zu kennen?"
+      },
+      {
+        "title": "Systemwahl",
+        "description": "Fünf Einstiege vom einzelnen Raum bis zur bestehenden Anlage"
+      },
+      {
+        "title": "Anfrage",
+        "description": "Anfrage mit übernommener Auswahl"
+      }
+    ],
+    "button": "Demo öffnen",
+    "note": "Konzept zur Veranschaulichung. Es handelt sich um keinen Kundenauftrag."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Welche Informationen helfen vor dem ersten Kontakt?",
+    "description": "Je nach Anliegen nach Räumen oder dem vorhandenen Gerät fragen",
+    "items": [
+      {
+        "title": "Raumnutzung",
+        "description": "Schlafzimmer, Büro oder Verkaufsfläche führen zu unterschiedlichen Fragen."
+      },
+      {
+        "title": "Systemtyp",
+        "description": "Ein Bildvergleich erklärt den Unterschied zwischen einer Anlage für einen Raum und einer Lösung für mehrere Räume."
+      },
+      {
+        "title": "Kundendienst",
+        "description": "Für die Wartung können Kunden Modell und Baujahr angeben und das Problem beschreiben."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Website planen",
+    "title": "Welche Inhalte brauchen wir für den Start?",
+    "description": "Hilfreich sind die betreuten Gerätetypen, das Einsatzgebiet und je ein Beispiel für Montage und Wartung."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Weitere Möglichkeiten",
+    "items": [
+      {
+        "label": "Webdesign in Münster",
+        "linkLabel": "Mehr zum Design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Fragen aus der Praxis",
+    "items": [
+      {
+        "question": "Kann ich eine Homepage wie Frostwerk erstellen lassen?",
+        "answer": "Ja. Wir passen die Auswahl an Ihre Leistungen an. Wenn Sie vor allem private Haushalte betreuen, können wir zuerst nach der Zahl der Räume fragen und die Gewerbekälte weglassen."
+      },
+      {
+        "question": "Wie finden Kunden meinen Betrieb in der Region?",
+        "answer": "Für die lokale Suche beschreiben wir Ihr Einsatzgebiet und zeigen echte Projekte mit Ihrer Freigabe. Wer nach einem Betrieb vor Ort sucht, sieht so, welche Anlagen Sie in der Nähe bereits eingebaut haben."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Passende Ratgeber",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Projekt in Münster",
+    "description": "Welche Anlagen installieren und warten Sie in Münster? Beschreiben Sie uns einen typischen Auftrag.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  },
+  "answer": "Bei einer neuen Klimaanlage beginnt die Anfrage mit dem Raum und seiner Nutzung. Für den Kundendienst in Münster sind Gerätetyp und Fehlerbild wichtiger."
+}

@@ -1,7 +1,7 @@
 {
   "breadcrumbParentLabel": "Leistungen",
   "meta": {
-    "title": "Webdesign für Malerbetriebe Münster: Website erstellen lassen",
+    "title": "Webdesign Malerbetrieb Münster: Website erstellen lassen",
     "description": "Webdesign für Malerbetriebe in Münster: Homepage und Webseite für Maler und Bodenleger mit Farbberater, Vorher-nachher und Anfrage. Bundesweit."
   },
   "hero": {
@@ -181,5 +181,6 @@
     "primaryButton": "Projekt anfragen",
     "secondaryButton": "Portfolio ansehen",
     "backToServicesLabel": "Alle Leistungen ansehen"
-  }
+  },
+  "answer": "Eine Website für einen Malerbetrieb zeigt Leistungen wie Streichen, Tapezieren und Bodenverlegen einzeln, erklärt den Ablauf bis zum Festpreis und führt direkt zur Anfrage. Labrity erstellt solche Websites in Münster. Das Beispielprojekt Malerarbeiten und Böden zeigt, wie das aussehen kann."
 }

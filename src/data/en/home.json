@@ -1,7 +1,7 @@
 {
   "hero": {
-    "kicker": "Web design & online visibility",
-    "titleFirst": "Websites that convince.",
+    "kicker": "Web design in Münster & online visibility",
+    "titleFirst": "Websites that convince",
     "titleSecond": "So your business gets found.",
     "description": "We build and modernise websites and optimise them for Google and AI search such as ChatGPT — so potential customers can find your business, products and services more easily.",
     "tagline": "Minimal. Modern. Effective.",
@@ -22,6 +22,7 @@
     "steps": ["Project type", "Scope", "Recommendation"]
   },
   "featuredProjects": {
+    "webdesignLabel": "Web design in Münster",
     "kicker": "Portfolio & Case Studies",
     "title": "Web design portfolio",
     "scrollLabel": "Scroll",
@@ -191,7 +192,10 @@
       "Hausarztpraxis Weber": "Health & Practice",
       "Car Garage": "Automotive & Garage",
       "Clearance, Renovation & Removals": "Trades & Renovation",
-      "Painting and Floors": "Painting & Flooring"
+      "Painting and Floors": "Painting & Flooring",
+      "NÉBULE": "Perfumery",
+      "Sone": "Solar energy",
+      "Frostwerk": "Air conditioning and refrigeration"
     },
     "blackSection": {
       "kicker": "In Development",
@@ -206,7 +210,9 @@
         "description": "Premium real estate website with clear structure, professional property presentation and strong trust effect for buying and selling.",
         "imageVariant": "first",
         "image": "/images/projects/immo-tonn-hero.webp",
-        "href": "https://immo-tonn.com"
+        "href": "https://immo-tonn.com",
+        "detailHref": "/website-fuer-immobilienmakler",
+        "detailLabel": "Websites for estate agents"
       },
       {
         "title": "TLSG Studio",
@@ -291,14 +297,19 @@
         "imageVariant": "second",
         "image": "/images/projects/premium-consulting.webp",
         "href": "https://premium-consulting-template.vercel.app/de",
-        "kind": "concept"
+        "kind": "concept",
+        "detailHref": "/website-fuer-unternehmensberater",
+        "detailLabel": "Websites for consultants"
       },
       {
         "title": "FN Detailing",
         "description": "Editorial landing page for a premium vehicle detailing studio with bold typography, a clear service structure and a direct path to booking.",
         "imageVariant": "first",
         "image": "/images/projects/auto-detailing.webp",
-        "href": "https://auto-detailing-website-tau.vercel.app"
+        "href": "https://auto-detailing-demo-psi.vercel.app",
+        "detailHref": "/website-fuer-fahrzeugaufbereitung",
+        "detailLabel": "Websites for detailing studios",
+        "kind": "concept"
       },
       {
         "title": "Beauty Salon Landing",
@@ -397,8 +408,39 @@
         "kind": "concept",
         "detailLabel": "Websites for painters",
         "detailHref": "/website-fuer-malerbetrieb"
+      },
+      {
+        "title": "NÉBULE",
+        "description": "Website for a perfume house as a showroom in three rooms, with fragrance notes, scent advice, a sample set, a 3D bottle in the browser and three languages.",
+        "imageVariant": "first",
+        "image": "/images/projects/nebule.webp",
+        "href": "https://nebule-vert.vercel.app",
+        "kind": "concept",
+        "detailLabel": "Websites for perfume brands",
+        "detailHref": "/website-fuer-parfuemmarken"
+      },
+      {
+        "title": "Sone",
+        "description": "A multilingual solar installation and cleaning website with an interactive calculator, guides and a three-step quote form.",
+        "imageVariant": "second",
+        "image": "/images/projects/sone.webp",
+        "href": "https://sone-lemon.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for solar installers",
+        "detailHref": "/website-fuer-solarteure"
+      },
+      {
+        "title": "Frostwerk",
+        "description": "A trilingual website for air conditioning, commercial refrigeration and maintenance. Visitors choose a space and carry their selection into the enquiry form.",
+        "imageVariant": "first",
+        "image": "/images/projects/frostwerk.webp",
+        "href": "https://clima-pi-ten.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for air conditioning installers",
+        "detailHref": "/website-fuer-klimaanlagenbauer"
       }
-    ]
+    ],
+    "h1": "Portfolio: Web Design Examples and Reference Projects"
   },
   "cta": {
     "kicker": "Let's Start",

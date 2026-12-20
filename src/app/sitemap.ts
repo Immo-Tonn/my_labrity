@@ -77,9 +77,39 @@ const PAGES: {
     priority: 0.8,
   },
   {
+    path: '/website-fuer-immobilienmakler',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    path: '/website-fuer-unternehmensberater',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    path: '/website-fuer-fahrzeugaufbereitung',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
     path: '/landingpage-erstellen-lassen',
     changeFrequency: 'weekly',
     priority: 0.9,
+  },
+  {
+    path: '/website-fuer-parfuemmarken',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    path: '/website-fuer-solarteure',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
+  {
+    path: '/website-fuer-klimaanlagenbauer',
+    changeFrequency: 'weekly',
+    priority: 0.8,
   },
   { path: '/portfolio', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/prices', changeFrequency: 'weekly', priority: 0.9 },
@@ -90,6 +120,44 @@ const PAGES: {
   { path: '/ueber-uns', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/blog', changeFrequency: 'weekly', priority: 0.7 },
 ];
+
+// Real last-content-change dates (from the git history of each page's data and
+// component files). Update the date here whenever a page's content really
+// changes; pages without an entry keep no lastModified rather than a fake one.
+// Blog articles use the `updatedDate` of their own JSON instead.
+const contentUpdated: Record<string, string> = {
+  '/': '2026-12-20',
+  '/services': '2026-12-20',
+  '/website-erstellen-lassen': '2026-11-22',
+  '/webdesign': '2026-12-20',
+  '/webentwicklung': '2026-11-22',
+  '/web-app-entwickeln-lassen': '2026-11-22',
+  '/website-relaunch': '2026-11-22',
+  '/website-fuer-modemarken': '2026-11-22',
+  '/website-fuer-arztpraxis': '2026-12-20',
+  '/website-fuer-beauty-studio': '2026-12-12',
+  '/website-fuer-pizzeria': '2026-12-12',
+  '/website-fuer-billardclub': '2026-12-12',
+  '/website-fuer-apartments': '2026-12-12',
+  '/website-fuer-handwerker': '2026-12-20',
+  '/website-fuer-autowerkstatt': '2026-12-12',
+  '/website-fuer-malerbetrieb': '2026-12-12',
+  '/website-fuer-immobilienmakler': '2026-12-12',
+  '/website-fuer-unternehmensberater': '2026-12-12',
+  '/website-fuer-fahrzeugaufbereitung': '2026-12-12',
+  '/landingpage-erstellen-lassen': '2026-11-22',
+  '/website-fuer-parfuemmarken': '2026-12-20',
+  '/website-fuer-solarteure': '2026-12-20',
+  '/website-fuer-klimaanlagenbauer': '2026-12-20',
+  '/portfolio': '2026-12-20',
+  '/prices': '2026-11-22',
+  '/process': '2026-12-12',
+  '/contact': '2026-12-12',
+  '/privacy': '2026-11-04',
+  '/impressum': '2026-11-04',
+  '/ueber-uns': '2026-12-12',
+  '/blog': '2026-12-12',
+};
 
 // Absolute URL for a locale-free path. The German homepage is the bare origin
 // (no trailing slash), matching the <link rel="canonical"> that Next.js emits.
@@ -110,14 +178,13 @@ function buildLanguageAlternates(path: string) {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // No `lastModified` on static pages: we don't track real per-page change
-  // dates, and a timestamp that's just "now" on every build/request is worse
-  // than no signal at all. Blog articles are the exception — they carry a
-  // real `updatedDate` in their own JSON, which is used as `lastModified`.
+  // `lastModified` comes from `contentUpdated` (real dates, never "now" on
+  // every build). Blog articles carry a real `updatedDate` in their own JSON.
   const localizedEntries = PAGES.flatMap(
     ({ path, changeFrequency, priority }) =>
       LOCALES.map((lang: Language) => ({
         url: absoluteUrl(path, lang),
+        ...(contentUpdated[path] && { lastModified: contentUpdated[path] }),
         changeFrequency,
         priority,
         alternates: {

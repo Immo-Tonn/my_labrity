@@ -1,13 +1,13 @@
 {
   "hero": {
     "kicker": "Webdesign",
-    "title": "Webdesign, das Ihre Marke sichtbar macht.",
-    "description": "Bevor jemand Ihren Text liest, sieht er Ihre Website. Gutes Webdesign entscheidet in Sekunden, ob Vertrauen entsteht — oder nicht.",
+    "title": "Was möchten Ihre Besucher zuerst wissen?",
+    "description": "Wer in Münster eine Praxis sucht, braucht andere Informationen als jemand, der einen Umzug plant. Wir richten die Startseite danach aus, was Ihre Kunden als Erstes tun möchten.",
     "h1": "Webdesign in Münster"
   },
   "principlesSection": {
     "kicker": "Was gutes Webdesign ausmacht",
-    "title": "Design, das mehr zeigt als nur Ästhetik.",
+    "title": "Design, das mehr zeigt als nur Ästhetik",
     "description": "Für uns ist Webdesign kein Selbstzweck. Es soll etwas ganz Konkretes bewirken.",
     "items": [
       {
@@ -25,35 +25,35 @@
     ]
   },
   "industriesSection": {
-    "kicker": "Besonders wirksam für",
-    "title": "Branchen, in denen Design den Unterschied macht.",
-    "description": "Überall dort, wo Wahrnehmung über Vertrauen entscheidet, zahlt sich starkes Design am deutlichsten aus — etwa im Beauty- und Wellnessbereich, bei Lifestyle-Marken oder hochwertigen Dienstleistungen.",
+    "kicker": "Zwei Beispiele aus unserem Portfolio",
+    "title": "Was auf den ersten Bildschirm gehört",
+    "description": "An zwei Konzepten zeigen wir, wie sich die Gestaltung je nach Branche unterscheidet. Beide Beispiele sind fiktiv.",
     "items": [
       {
-        "title": "Beauty & Wellness",
-        "description": "Ein hochwertiger Look erzeugt sofort mehr Wertgefühl und Vertrauen bei der Zielgruppe."
+        "title": "Arztpraxis",
+        "description": "Wann ist die Praxis geöffnet? Auf dem Smartphone stehen Sprechzeiten, Anfahrt und die Telefonnummer für einen Termin im Vordergrund."
       },
       {
-        "title": "Personal Brands & Studios",
-        "description": "Ein eigenständiger visueller Stil macht Sie erkennbar — statt austauschbar."
+        "title": "Handwerksbetrieb",
+        "description": "Bei einem Umzug zählt, welche Arbeiten der Betrieb übernimmt und wo er tätig ist. Eine kurze Übersicht führt direkt zur Anfrage."
       }
     ]
   },
   "approachStatement": {
     "kicker": "Unser Ansatz",
-    "title": "Design mit Absicht, nicht mit Zufall.",
+    "title": "Design mit Absicht, nicht mit Zufall",
     "description": "Jede Entscheidung — Abstand, Schriftgröße, Farbe — folgt einem Grund. Nichts wirkt beliebig."
   },
   "proofSection": {
     "kicker": "Projektbeispiel",
-    "title": "So sieht das in der Praxis aus.",
+    "title": "So sieht das in der Praxis aus",
     "description": "Ein Beispiel aus unserer Arbeit: ein stilvoller, editorial gestalteter Auftritt für ein Musiklabel mit starker visueller Identität.",
     "projectLabel": "TLSG Studio",
     "linkLabel": "Portfolio ansehen"
   },
   "disambiguation": {
     "kicker": "Sie suchen etwas Konkreteres?",
-    "title": "Vielleicht passt eine dieser Seiten besser.",
+    "title": "Vielleicht passt eine dieser Seiten besser",
     "items": [
       {
         "label": "Sie haben noch gar keine Website?",
@@ -74,12 +74,22 @@
         "label": "Ihre Marke ist ein Modelabel oder eine Streetwear-Marke?",
         "linkLabel": "Mehr zu Websites für Modemarken",
         "href": "/website-fuer-modemarken"
+      },
+      {
+        "label": "Arztpraxis",
+        "linkLabel": "Konzept für eine Arztpraxis",
+        "href": "/website-fuer-arztpraxis"
+      },
+      {
+        "label": "Handwerksbetrieb",
+        "linkLabel": "Konzept für einen Handwerksbetrieb",
+        "href": "/website-fuer-handwerker"
       }
     ]
   },
   "faq": {
     "kicker": "Häufige Fragen",
-    "title": "Was Sie vorher wissen möchten.",
+    "title": "Was Sie vorher wissen möchten",
     "items": [
       {
         "question": "Was ist der Unterschied zwischen Webdesign und Webentwicklung?",
@@ -88,6 +98,10 @@
       {
         "question": "Bekomme ich mehrere Designrichtungen zur Auswahl?",
         "answer": "Wir entwickeln eine durchdachte Designrichtung, die zu Ihrer Marke passt, und stimmen Details gemeinsam mit Ihnen ab."
+      },
+      {
+        "question": "Welche Angaben brauchen Sie für eine Website mit regionalem Bezug?",
+        "answer": "Nennen Sie uns Ihre Leistungen und die Orte, an denen Sie tatsächlich arbeiten. Für eine Praxis in Münster sind zum Beispiel der Eingang und die nächste Haltestelle wichtig. Bei einem mobilen Betrieb zählt das Einsatzgebiet im Münsterland."
       }
     ]
   },
@@ -105,7 +119,7 @@
   "breadcrumbParentLabel": "Leistungen",
   "relatedArticles": {
     "kicker": "Weiterlesen",
-    "title": "Mehr dazu im Blog.",
+    "title": "Mehr dazu im Blog",
     "items": [
       {
         "label": "Webdesign für Beauty- und Wellness-Marken: Worauf es wirklich ankommt",
@@ -113,5 +127,6 @@
         "href": "/blog/webdesign-beauty-wellness"
       }
     ]
-  }
+  },
+  "answer": "Webdesign legt fest, wie eine Website aussieht und sich bedienen lässt: Layout, Typografie, Farben und Nutzerführung. Labrity gestaltet Websites für Selbstständige und kleine Unternehmen in Münster so, dass sie Vertrauen schaffen, auf dem Handy gut funktionieren und Besucher zu einer Anfrage führen."
 }

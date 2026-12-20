@@ -109,6 +109,11 @@
         "label": "Would you like to see more of our work?",
         "linkLabel": "View portfolio",
         "href": "/portfolio"
+      },
+      {
+        "label": "How should I organise my homepage?",
+        "linkLabel": "Web design in Münster",
+        "href": "/webdesign"
       }
     ]
   },
@@ -161,5 +166,6 @@
     "primaryButton": "Request a project",
     "secondaryButton": "View portfolio",
     "backToServicesLabel": "View all services"
-  }
+  },
+  "answer": "A website for tradespeople shows trade, region and services at once and leads to an enquiry with one tap on mobile. Labrity builds such websites for renovation, clearance and removals in Münster. The Clearance, Renovation & Removals concept project shows what this can look like."
 }
