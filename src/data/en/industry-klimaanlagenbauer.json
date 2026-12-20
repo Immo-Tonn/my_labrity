@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Websites for air conditioning installers in Münster",
+    "description": "Web design for air conditioning installers in Münster. Frostwerk shows how to separate new installations, maintenance and commercial refrigeration."
+  },
+  "hero": {
+    "kicker": "Websites for air conditioning installers in Münster",
+    "title": "A cooler bedroom or a cold room for a restaurant?",
+    "description": "Someone living in a loft in Münster knows how many rooms need cooling. They may have no idea which system to ask for."
+  },
+  "imageAlt": "Frostwerk homepage with a snowy mountain, northern lights and a temperature control",
+  "needs": {
+    "kicker": "What matters",
+    "title": "How do visitors find the right service?",
+    "description": "A family wants to cool two bedrooms. A restaurant needs help with an existing cold room. Each visitor gets a relevant starting point, so you know what the call is about before you pick up the phone.",
+    "items": [
+      {
+        "title": "Services",
+        "description": "Give installation, commercial refrigeration and servicing their own pages"
+      },
+      {
+        "title": "Installations",
+        "description": "Show real installations with the location, room size and chosen system"
+      },
+      {
+        "title": "Service area",
+        "description": "Specify the areas you cover for fitting and servicing"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Frostwerk",
+    "description": "A trilingual website for air conditioning, commercial refrigeration and maintenance. Visitors choose a space and carry their selection into the enquiry form.",
+    "facts": [
+      {
+        "title": "Task",
+        "description": "How can customers enquire about air conditioning without knowing the difference between single-split and multi-split systems?"
+      },
+      {
+        "title": "System selector",
+        "description": "Five options covering everything from one room to an existing system"
+      },
+      {
+        "title": "Enquiry",
+        "description": "Enquiry form that carries the selection across"
+      }
+    ],
+    "button": "Open demo",
+    "note": "A demonstration concept, not a client commission."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "What do visitors need before getting in touch?",
+    "description": "Ask about the rooms or existing equipment depending on the job",
+    "items": [
+      {
+        "title": "Room use",
+        "description": "A bedroom, office and shop each call for different questions."
+      },
+      {
+        "title": "Type of system",
+        "description": "A visual comparison explains how single-room and multi-room systems differ."
+      },
+      {
+        "title": "Servicing",
+        "description": "For servicing, customers can provide the model, year and a description of the fault."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Plan your website",
+    "title": "What do we need to get started?",
+    "description": "A list of units you service, your service area and examples of installation and maintenance are useful starting points."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Other options",
+    "items": [
+      {
+        "label": "Web design in Münster",
+        "linkLabel": "Explore web design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Common questions",
+    "title": "Practical questions",
+    "items": [
+      {
+        "question": "Can you build a website like Frostwerk for my business?",
+        "answer": "Yes. We tailor the options to your services. If you mainly work in homes, we can start with the number of rooms and leave out commercial refrigeration."
+      },
+      {
+        "question": "How can local customers find my business?",
+        "answer": "We describe your service area and feature real installations with your permission. People searching locally can see which systems you have fitted nearby."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "Further reading",
+    "items": [
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Your project in Münster",
+    "description": "Tell us about a typical installation or service call in Münster.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "Start a new installation enquiry with the room and how it is used. For a service call in Münster, the unit model and fault are more useful."
+}

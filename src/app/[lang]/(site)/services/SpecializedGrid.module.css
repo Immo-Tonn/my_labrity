@@ -102,6 +102,8 @@
 
 .title {
   max-width: 22ch;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   font-size: 24px;
   font-weight: 600;
   letter-spacing: -0.03em;

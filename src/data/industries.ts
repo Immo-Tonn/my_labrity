@@ -135,6 +135,26 @@ export const INDUSTRIES = {
     },
     demoBase: 'https://auto-detailing-demo-psi.vercel.app',
   },
+  parfuemmarken: {
+    path: '/website-fuer-parfuemmarken',
+    dataFile: 'industry-parfuemmarken',
+    image: { src: '/images/projects/nebule.webp', width: 1600, height: 900 },
+    demoBase: 'https://nebule-vert.vercel.app',
+  },
+  solarteure: {
+    path: '/website-fuer-solarteure',
+    dataFile: 'industry-solarteure',
+    image: { src: '/images/projects/sone.webp', width: 1600, height: 1000 },
+    demoHost: 'sone-lemon',
+    demoLangs: ['de', 'en', 'ru'],
+  },
+  klimaanlagenbauer: {
+    path: '/website-fuer-klimaanlagenbauer',
+    dataFile: 'industry-klimaanlagenbauer',
+    image: { src: '/images/projects/frostwerk.webp', width: 1600, height: 900 },
+    demoHost: 'clima-pi-ten',
+    demoLangs: ['de', 'en', 'ru'],
+  },
 } as const satisfies Record<string, IndustryConfig>;
 
 export type IndustrySlug = keyof typeof INDUSTRIES;

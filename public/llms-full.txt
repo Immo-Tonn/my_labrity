@@ -27,7 +27,7 @@ URL: https://www.labrity.com/webdesign
 
 Webdesign legt fest, wie eine Website aussieht und sich bedienen lässt: Layout, Typografie, Farben und Nutzerführung. Labrity gestaltet Websites für Selbstständige und kleine Unternehmen in Münster so, dass sie Vertrauen schaffen, auf dem Handy gut funktionieren und Besucher zu einer Anfrage führen.
 
-Bevor jemand Ihren Text liest, sieht er Ihre Website. Gutes Webdesign entscheidet in Sekunden, ob Vertrauen entsteht — oder nicht.
+Wer in Münster eine Praxis sucht, braucht andere Informationen als jemand, der einen Umzug plant. Wir richten die Startseite danach aus, was Ihre Kunden als Erstes tun möchten.
 
 ### Häufige Fragen
 
@@ -36,6 +36,9 @@ Webdesign betrifft die visuelle Gestaltung — Layout, Typografie, Bildsprache. 
 
 **Bekomme ich mehrere Designrichtungen zur Auswahl?**
 Wir entwickeln eine durchdachte Designrichtung, die zu Ihrer Marke passt, und stimmen Details gemeinsam mit Ihnen ab.
+
+**Welche Angaben brauchen Sie für eine Website mit regionalem Bezug?**
+Nennen Sie uns Ihre Leistungen und die Orte, an denen Sie tatsächlich arbeiten. Für eine Praxis in Münster sind zum Beispiel der Eingang und die nächste Haltestelle wichtig. Bei einem mobilen Betrieb zählt das Einsatzgebiet im Münsterland.
 
 ## Webentwicklung in Münster
 URL: https://www.labrity.com/webentwicklung
@@ -416,6 +419,81 @@ Im Konzept geht die Terminanfrage per Formular oder WhatsApp. Ein Buchungssystem
 
 **Welches Material brauche ich für den Start?**
 Idealerweise Fotos der Werkstatt und des Teams, die Leistungsliste, Öffnungszeiten und Kontaktdaten. Ist noch nicht alles vorhanden, klären wir im Gespräch, wie wir vorgehen.
+
+## Website für Parfümmarken in Münster
+URL: https://www.labrity.com/website-fuer-parfuemmarken
+
+Wer in Münster einen Duft ausprobieren möchte, braucht die Adresse der passenden Verkaufsstelle oder einen direkten Weg zum Probenset.
+
+Zitrus, Holz oder Gewürze? Ein vertrauter Eindruck hilft oft mehr als eine lange Liste von Zutaten.
+
+### Wie finden Besucher ihren Duft?
+- Duftprofil: Wie riecht der Duft: Kopf-, Herz- und Basisnoten, Stimmung, für wen und für welchen Anlass?
+- Beratung: Wie finde ich den passenden Duft, wenn ich mich nicht entscheiden kann?
+- Probenset: Kann ich vor dem Kauf eine Probe oder ein Probenset bekommen?
+
+### Welche Informationen helfen vor dem ersten Kontakt?
+- Bildsprache: Eigene Bildwelt statt Standardvorlage: Flakon, Material, Licht und Farben der Marke bestimmen den Auftritt.
+- Kollektion: Kollektion mit Duftnoten, Stimmung und Geschichte zu jedem Duft, einzeln erklärt.
+- Empfehlung: Duftberatung: wenige Fragen führen zu einem passenden Duft.
+
+### Häufige Fragen
+
+**Wie zeigt man einen Duft, den man nicht riechen kann?**
+Über Duftnoten, Stimmung, Bilder, Sprache und Beratung, und über die Probe als nächsten Schritt. Die Website führt Besucher vom Bild zum Duft und von dort zur Probenanfrage.
+
+**Wie finden Besucher eine Duftprobe?**
+Bei jedem Duft kann ein Link zur passenden Probe im bestehenden Shop oder zu einer Verkaufsstelle führen. So bleibt der gewählte Duft im Blick.
+
+## Website für Solarteure in Münster
+URL: https://www.labrity.com/website-fuer-solarteure
+
+Auf einer Website für Photovoltaik in Münster sollten Interessenten zuerst die Leistung wählen. Für einen Speicher sind andere Angaben nötig als für eine neue Anlage.
+
+Eine Familie in Gievenbeck plant eine neue Anlage. Für einen Betrieb in Münster geht es um die Reinigung einer bestehenden Dachanlage. Wo beginnt die Anfrage?
+
+### Welche Angaben gehören in eine PV-Anfrage?
+- Leistungen: Montage, Nachrüstung und Wartung mit eigenen Einstiegen erklären
+- Referenzen: Projekte nach Dachtyp, Ort und Anlagengröße zeigen
+- Anfrage: Im Formular zuerst Leistung und Postleitzahl abfragen
+
+### Welche Informationen helfen vor dem ersten Kontakt?
+- Dach und Standort: Dachform und Postleitzahl helfen bei der Zuordnung zu einem passenden Projekt.
+- Stromverbrauch: Ein optionaler Rechner zeigt, wie sich unterschiedliche Annahmen auf den Netzbezug auswirken.
+- Bestandsanlage: Bei einem Speicher oder einer Wartung kann das Formular nach dem vorhandenen Wechselrichter fragen.
+
+### Häufige Fragen
+
+**Wie werde ich als Solarteur in meiner Region gefunden?**
+Wir zeigen Ihr tatsächliches Einsatzgebiet und beschreiben ausgewählte Anlagen vor Ort. Ein Projekt mit Dachform, Leistung in kWp und Fotos erklärt, welche Aufträge Sie in der Region übernehmen.
+
+**Kann ich auch Anfragen für bestehende Anlagen erhalten?**
+Ja. Für Wartung oder die Nachrüstung eines Speichers können wir nach Modell und Alter der Anlage fragen. Wer eine Neuanlage plant, überspringt diese Fragen.
+
+## Website für Klimaanlagenbauer in Münster
+URL: https://www.labrity.com/website-fuer-klimaanlagenbauer
+
+Bei einer neuen Klimaanlage beginnt die Anfrage mit dem Raum und seiner Nutzung. Für den Kundendienst in Münster sind Gerätetyp und Fehlerbild wichtiger.
+
+Wer in Münster eine Dachwohnung kühlen möchte, kennt die Zahl der Zimmer. Die technische Bezeichnung der Anlage muss dafür noch niemand kennen.
+
+### Wie finden Besucher den richtigen Service?
+- Leistungen: Montage, Gewerbekälte und Wartung getrennt vorstellen
+- Montage: Eigene Einbauprojekte mit Ort, Raumgröße und gewählter Lösung zeigen
+- Einsatzgebiet: Das Einsatzgebiet für Montage und Kundendienst nennen
+
+### Welche Informationen helfen vor dem ersten Kontakt?
+- Raumnutzung: Schlafzimmer, Büro oder Verkaufsfläche führen zu unterschiedlichen Fragen.
+- Systemtyp: Ein Bildvergleich erklärt den Unterschied zwischen einer Anlage für einen Raum und einer Lösung für mehrere Räume.
+- Kundendienst: Für die Wartung können Kunden Modell und Baujahr angeben und das Problem beschreiben.
+
+### Häufige Fragen
+
+**Kann ich eine Homepage wie Frostwerk erstellen lassen?**
+Ja. Wir passen die Auswahl an Ihre Leistungen an. Wenn Sie vor allem private Haushalte betreuen, können wir zuerst nach der Zahl der Räume fragen und die Gewerbekälte weglassen.
+
+**Wie finden Kunden meinen Betrieb in der Region?**
+Für die lokale Suche beschreiben wir Ihr Einsatzgebiet und zeigen echte Projekte mit Ihrer Freigabe. Wer nach einem Betrieb vor Ort sucht, sieht so, welche Anlagen Sie in der Nähe bereits eingebaut haben.
 
 ## Website für Malerbetrieb & Bodenleger in Münster
 URL: https://www.labrity.com/website-fuer-malerbetrieb

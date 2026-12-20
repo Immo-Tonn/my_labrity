@@ -109,6 +109,11 @@
         "label": "Sie möchten weitere Arbeiten sehen?",
         "linkLabel": "Portfolio ansehen",
         "href": "/portfolio"
+      },
+      {
+        "label": "Wie lassen sich die Inhalte auf der Startseite anordnen?",
+        "linkLabel": "Webdesign in Münster",
+        "href": "/webdesign"
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "hero": {
     "kicker": "Вебдизайн у Мюнстері та онлайн-видимість",
-    "titleFirst": "Сайти, що переконують.",
+    "titleFirst": "Сайти, що переконують",
     "titleSecond": "Щоб ваш бізнес знаходили.",
     "description": "Ми створюємо та оновлюємо сайти й оптимізуємо їх для Google та ШІ-пошуку на кшталт ChatGPT — щоб потенційним клієнтам було легше знаходити ваш бізнес, продукти й послуги.",
     "tagline": "Мінімалізм. Сучасність. Ефективність.",
@@ -22,6 +22,7 @@
     "steps": ["Тип проєкту", "Обсяг", "Рекомендація"]
   },
   "featuredProjects": {
+    "webdesignLabel": "Вебдизайн у Мюнстері",
     "kicker": "Портфоліо та приклади робіт",
     "title": "Портфоліо: створення сайтів",
     "scrollLabel": "Скрол",
@@ -191,7 +192,10 @@
       "Hausarztpraxis Weber": "Здоров’я та практика",
       "Автомайстерня": "Авто й майстерня",
       "Вивезення сміття, ремонт та переїзд": "Ремесло та ремонт",
-      "Малярні роботи та підлога": "Малярні роботи та підлога"
+      "Малярні роботи та підлога": "Малярні роботи та підлога",
+      "NÉBULE": "Парфумерія",
+      "Sone": "Сонячна енергетика",
+      "Frostwerk": "Кондиціонування та холодопостачання"
     },
     "blackSection": {
       "kicker": "У розробці",
@@ -404,6 +408,36 @@
         "kind": "concept",
         "detailLabel": "Сайти для малярних фірм",
         "detailHref": "/website-fuer-malerbetrieb"
+      },
+      {
+        "title": "NÉBULE",
+        "description": "Сайт парфумерного дому як шоурум із трьох залів, з нотами, добором аромату, набором пробників, 3D-флаконом у браузері та трьома мовами.",
+        "imageVariant": "first",
+        "image": "/images/projects/nebule.webp",
+        "href": "https://nebule-vert.vercel.app",
+        "kind": "concept",
+        "detailLabel": "Сайт для парфумерного бренду",
+        "detailHref": "/website-fuer-parfuemmarken"
+      },
+      {
+        "title": "Sone",
+        "description": "Тримовний сайт про монтаж і очищення сонячних панелей із калькулятором економії, довідником та покроковою заявкою.",
+        "imageVariant": "second",
+        "image": "/images/projects/sone.webp",
+        "href": "https://sone-lemon.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для монтажників сонячних панелей",
+        "detailHref": "/website-fuer-solarteure"
+      },
+      {
+        "title": "Frostwerk",
+        "description": "Сайт трьома мовами для компанії з монтажу й обслуговування кліматичної техніки. Відвідувач вибирає приміщення та додає запропонований варіант до заявки.",
+        "imageVariant": "first",
+        "image": "/images/projects/frostwerk.webp",
+        "href": "https://clima-pi-ten.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для монтажників кондиціонерів",
+        "detailHref": "/website-fuer-klimaanlagenbauer"
       }
     ],
     "h1": "Портфоліо: приклади вебдизайну та проєкти"

@@ -1,7 +1,7 @@
 {
   "hero": {
     "kicker": "Webdesign in Münster & Online-Sichtbarkeit",
-    "titleFirst": "Websites, die überzeugen.",
+    "titleFirst": "Websites, die überzeugen",
     "titleSecond": "Damit Ihr Unternehmen gefunden wird.",
     "description": "Wir erstellen und modernisieren Websites und optimieren sie für Google und KI-Suchen wie ChatGPT — damit potenzielle Kunden Ihr Unternehmen, Ihre Produkte und Leistungen leichter finden.",
     "tagline": "Minimal. Modern. Effektiv.",
@@ -22,6 +22,7 @@
     "steps": ["Projektart", "Umfang", "Empfehlung"]
   },
   "featuredProjects": {
+    "webdesignLabel": "Webdesign in Münster",
     "kicker": "Referenzen & Portfolio",
     "title": "Webdesign-Portfolio",
     "scrollLabel": "Scroll",
@@ -168,7 +169,10 @@
       "Hausarztpraxis Weber": "Gesundheit & Praxis",
       "Kfz-Werkstatt": "Kfz & Werkstatt",
       "Entrümpelung, Renovierung & Umzug": "Handwerk & Renovierung",
-      "Malerarbeiten und Böden": "Handwerk & Malerei"
+      "Malerarbeiten und Böden": "Handwerk & Malerei",
+      "NÉBULE": "Parfümerie",
+      "Sone": "Photovoltaik",
+      "Frostwerk": "Kälte- und Klimatechnik"
     },
     "blackSection": {
       "kicker": "In Entwicklung",
@@ -381,6 +385,36 @@
         "kind": "concept",
         "detailLabel": "Websites für Malerbetriebe",
         "detailHref": "/website-fuer-malerbetrieb"
+      },
+      {
+        "title": "NÉBULE",
+        "description": "Website für ein Parfümhaus als Showroom in drei Räumen, mit Duftnoten, Duftberatung, Probenset, 3D-Flakon im Browser und drei Sprachen.",
+        "imageVariant": "first",
+        "image": "/images/projects/nebule.webp",
+        "href": "https://nebule-vert.vercel.app",
+        "kind": "concept",
+        "detailLabel": "Website für Parfümmarken",
+        "detailHref": "/website-fuer-parfuemmarken"
+      },
+      {
+        "title": "Sone",
+        "description": "Mehrsprachige Website für Montage und Reinigung von Solaranlagen mit interaktivem Rechner, Ratgeber und dreistufiger Angebotsanfrage.",
+        "imageVariant": "second",
+        "image": "/images/projects/sone.webp",
+        "href": "https://sone-lemon.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Solarteure",
+        "detailHref": "/website-fuer-solarteure"
+      },
+      {
+        "title": "Frostwerk",
+        "description": "Dreisprachige Website für Klimamontage, Gewerbekälte und Wartung. Besucher wählen die Raumnutzung und übernehmen die passende Option in ihre Anfrage.",
+        "imageVariant": "first",
+        "image": "/images/projects/frostwerk.webp",
+        "href": "https://clima-pi-ten.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Klimaanlagenbauer",
+        "detailHref": "/website-fuer-klimaanlagenbauer"
       }
     ],
     "h1": "Portfolio: Webdesign-Beispiele und Referenzprojekte"

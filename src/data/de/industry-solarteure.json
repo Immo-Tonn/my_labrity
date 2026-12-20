@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Solarteure in Münster | Labrity",
+    "description": "Webdesign für Solarteure in Münster. Das Beispiel Sone zeigt, wie ein Solarrechner, vergleichbare Dächer und eine kurze Anfrage zusammenwirken."
+  },
+  "hero": {
+    "kicker": "Website für Solarteure in Münster",
+    "title": "Vom ersten Dachfoto zur PV-Anfrage",
+    "description": "Eine Familie in Gievenbeck plant eine neue Anlage. Für einen Betrieb in Münster geht es um die Reinigung einer bestehenden Dachanlage. Wo beginnt die Anfrage?"
+  },
+  "imageAlt": "Startseite von Sone mit Solarmodulen auf einem Hausdach vor Bergkulisse",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Welche Angaben gehören in eine PV-Anfrage?",
+    "description": "Ein Hausbesitzer sucht einen Speicher für die bestehende Anlage. Ein Betrieb möchte eine Halle mit Photovoltaik ausstatten. Beide brauchen andere Beispiele und andere Fragen im Formular.",
+    "items": [
+      {
+        "title": "Leistungen",
+        "description": "Montage, Nachrüstung und Wartung mit eigenen Einstiegen erklären"
+      },
+      {
+        "title": "Referenzen",
+        "description": "Projekte nach Dachtyp, Ort und Anlagengröße zeigen"
+      },
+      {
+        "title": "Anfrage",
+        "description": "Im Formular zuerst Leistung und Postleitzahl abfragen"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "Sone",
+    "description": "Mehrsprachige Website für Montage und Reinigung von Solaranlagen mit interaktivem Rechner, Ratgeber und dreistufiger Angebotsanfrage.",
+    "facts": [
+      {
+        "title": "Aufgabe",
+        "description": "Wie lässt sich der Nutzen von Solarstrom erklären, bevor die genaue Dachfläche oder ein konkretes Angebot vorliegt?"
+      },
+      {
+        "title": "Solarrechner",
+        "description": "Verbrauch, Strompreis und Solarstromanteil lassen sich unabhängig ändern"
+      },
+      {
+        "title": "Anfrage",
+        "description": "Im Formular wählen Besucher zuerst zwischen Neuanlage, Speicher, Wartung und weiteren Leistungen"
+      }
+    ],
+    "button": "Demo öffnen",
+    "note": "Konzept zur Veranschaulichung. Es handelt sich um keinen Kundenauftrag."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Welche Informationen helfen vor dem ersten Kontakt?",
+    "description": "Fotos und Verbrauchsdaten erst anfordern, wenn sie wirklich helfen",
+    "items": [
+      {
+        "title": "Dach und Standort",
+        "description": "Dachform und Postleitzahl helfen bei der Zuordnung zu einem passenden Projekt."
+      },
+      {
+        "title": "Stromverbrauch",
+        "description": "Ein optionaler Rechner zeigt, wie sich unterschiedliche Annahmen auf den Netzbezug auswirken."
+      },
+      {
+        "title": "Bestandsanlage",
+        "description": "Bei einem Speicher oder einer Wartung kann das Formular nach dem vorhandenen Wechselrichter fragen."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Website planen",
+    "title": "Welche Inhalte brauchen wir für den Start?",
+    "description": "Ein freigegebenes Dachfoto, die Leistung der Anlage und die ausgeführten Arbeiten reichen für einen ersten Projektvergleich."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Weitere Möglichkeiten",
+    "items": [
+      {
+        "label": "Webdesign in Münster",
+        "linkLabel": "Mehr zum Design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Fragen aus der Praxis",
+    "items": [
+      {
+        "question": "Wie werde ich als Solarteur in meiner Region gefunden?",
+        "answer": "Wir zeigen Ihr tatsächliches Einsatzgebiet und beschreiben ausgewählte Anlagen vor Ort. Ein Projekt mit Dachform, Leistung in kWp und Fotos erklärt, welche Aufträge Sie in der Region übernehmen."
+      },
+      {
+        "question": "Kann ich auch Anfragen für bestehende Anlagen erhalten?",
+        "answer": "Ja. Für Wartung oder die Nachrüstung eines Speichers können wir nach Modell und Alter der Anlage fragen. Wer eine Neuanlage plant, überspringt diese Fragen."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Passende Ratgeber",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Projekt in Münster",
+    "description": "Nennen Sie uns Ihr Einsatzgebiet in Münster und die Aufträge, die Sie über Ihre Website erhalten möchten.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  },
+  "answer": "Auf einer Website für Photovoltaik in Münster sollten Interessenten zuerst die Leistung wählen. Für einen Speicher sind andere Angaben nötig als für eine neue Anlage."
+}

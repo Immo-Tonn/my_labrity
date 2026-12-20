@@ -1,0 +1,142 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Parfümmarken in Münster | Labrity",
+    "description": "Für Parfümmarken in Münster verbinden wir Duftnoten und Bilder mit einer konkreten Möglichkeit, eine Probe zu finden. Entdecken Sie den Showroom NÉBULE."
+  },
+  "hero": {
+    "kicker": "Website für Parfümmarken in Münster",
+    "title": "Wie lässt sich ein Duft am Bildschirm vermitteln?",
+    "description": "Zitrus, Holz oder Gewürze? Ein vertrauter Eindruck hilft oft mehr als eine lange Liste von Zutaten."
+  },
+  "imageAlt": "Konzept einer Parfüm-Website: Startseite von NÉBULE mit dem Schriftzug „Rouge Velours“, einem Flakon mit schwarzem Verschluss und einem Garten am Meer",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Wie finden Besucher ihren Duft?",
+    "description": "Eine Auswahl nach Stimmung hilft beim Einstieg. Wer schon eine Lieblingsnote kennt, möchte dagegen direkt die Kollektion vergleichen.",
+    "items": [
+      {
+        "title": "Duftprofil",
+        "description": "Wie riecht der Duft: Kopf-, Herz- und Basisnoten, Stimmung, für wen und für welchen Anlass?"
+      },
+      {
+        "title": "Beratung",
+        "description": "Wie finde ich den passenden Duft, wenn ich mich nicht entscheiden kann?"
+      },
+      {
+        "title": "Probenset",
+        "description": "Kann ich vor dem Kauf eine Probe oder ein Probenset bekommen?"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "NÉBULE",
+    "description": "Website für ein Parfümhaus als Showroom in drei Räumen, mit Duftnoten, Duftberatung, Probenset, 3D-Flakon im Browser und drei Sprachen.",
+    "facts": [
+      {
+        "title": "Aufgabe",
+        "description": "Ein Garten am Meer führt zum Duft Rouge Velours. Welche Noten passen zu diesem ersten Eindruck?"
+      },
+      {
+        "title": "Duftsuche",
+        "description": "Eine Frage zur Stimmung führt zu einer Duftempfehlung."
+      },
+      {
+        "title": "Anfrage",
+        "description": "Das Probenset lässt sich zusammenstellen, ohne eine Bestellung auszulösen."
+      }
+    ],
+    "button": "Demo öffnen",
+    "note": "Das Beispiel ist fiktiv. Über die Demo können Sie nichts bestellen."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Welche Informationen helfen vor dem ersten Kontakt?",
+    "description": "Wer steht hinter der Marke, und woher kommt der Duft?",
+    "items": [
+      {
+        "title": "Bildsprache",
+        "description": "Eigene Bildwelt statt Standardvorlage: Flakon, Material, Licht und Farben der Marke bestimmen den Auftritt."
+      },
+      {
+        "title": "Kollektion",
+        "description": "Kollektion mit Duftnoten, Stimmung und Geschichte zu jedem Duft, einzeln erklärt."
+      },
+      {
+        "title": "Empfehlung",
+        "description": "Duftberatung: wenige Fragen führen zu einem passenden Duft."
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Website planen",
+    "title": "Welche Inhalte brauchen wir für den Start?",
+    "description": "Für den ersten Entwurf genügen Fotos der Flakons, die Duftnoten und die Information, wo sich jeder Duft testen lässt."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Weitere Möglichkeiten",
+    "items": [
+      {
+        "label": "Webdesign in Münster",
+        "linkLabel": "Mehr zum Design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Fragen aus der Praxis",
+    "items": [
+      {
+        "question": "Wie zeigt man einen Duft, den man nicht riechen kann?",
+        "answer": "Über Duftnoten, Stimmung, Bilder, Sprache und Beratung, und über die Probe als nächsten Schritt. Die Website führt Besucher vom Bild zum Duft und von dort zur Probenanfrage."
+      },
+      {
+        "question": "Wie finden Besucher eine Duftprobe?",
+        "answer": "Bei jedem Duft kann ein Link zur passenden Probe im bestehenden Shop oder zu einer Verkaufsstelle führen. So bleibt der gewählte Duft im Blick."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Passende Ratgeber",
+    "items": [
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihr Projekt in Münster",
+    "description": "Zeigen Sie uns Ihre Kollektion und nennen Sie die Geschäfte in Münster, die Ihre Düfte führen.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  },
+  "answer": "Wer in Münster einen Duft ausprobieren möchte, braucht die Adresse der passenden Verkaufsstelle oder einen direkten Weg zum Probenset."
+}

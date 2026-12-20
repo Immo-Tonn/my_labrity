@@ -109,6 +109,24 @@
       "description": "Образ детейлінгу: видима якість, послуги та запис.",
       "href": "/website-fuer-fahrzeugaufbereitung",
       "linkLabel": "Детальніше"
+    },
+    {
+      "title": "Сайт для парфумерного бренду",
+      "description": "Як передати аромат через екран?",
+      "href": "/website-fuer-parfuemmarken",
+      "linkLabel": "Детальніше"
+    },
+    {
+      "title": "Сайт для монтажників сонячних панелей",
+      "description": "Від фотографії даху до заявки на монтаж",
+      "href": "/website-fuer-solarteure",
+      "linkLabel": "Детальніше"
+    },
+    {
+      "title": "Сайт для монтажників кондиціонерів",
+      "description": "Прохолодна спальня чи холодильна камера для ресторану?",
+      "href": "/website-fuer-klimaanlagenbauer",
+      "linkLabel": "Детальніше"
     }
   ],
   "description": "Ми працюємо з компаніями по всій землі Північний Рейн-Вестфалія та за її межами.",

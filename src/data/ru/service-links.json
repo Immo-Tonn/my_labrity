@@ -109,6 +109,24 @@
       "description": "Образ детейлинга: видимое качество, услуги и запись.",
       "href": "/website-fuer-fahrzeugaufbereitung",
       "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для парфюмерного бренда",
+      "description": "Как передать аромат через экран?",
+      "href": "/website-fuer-parfuemmarken",
+      "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для монтажников солнечных панелей",
+      "description": "От фотографии крыши до заявки на монтаж",
+      "href": "/website-fuer-solarteure",
+      "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для установщиков кондиционеров",
+      "description": "Охлаждение спальни или холодильная камера для ресторана?",
+      "href": "/website-fuer-klimaanlagenbauer",
+      "linkLabel": "Подробнее"
     }
   ],
   "description": "Мы работаем с компаниями по всей земле Северный Рейн-Вестфалия и за её пределами.",

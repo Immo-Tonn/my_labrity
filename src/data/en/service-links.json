@@ -109,6 +109,24 @@
       "description": "A detailing presence with visible quality, services and booking request.",
       "href": "/website-fuer-fahrzeugaufbereitung",
       "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for perfume brands",
+      "description": "How do you describe a fragrance on screen?",
+      "href": "/website-fuer-parfuemmarken",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for solar installers",
+      "description": "From a roof photo to a solar enquiry",
+      "href": "/website-fuer-solarteure",
+      "linkLabel": "Learn more"
+    },
+    {
+      "title": "Websites for air conditioning installers",
+      "description": "A cooler bedroom or a cold room for a restaurant?",
+      "href": "/website-fuer-klimaanlagenbauer",
+      "linkLabel": "Learn more"
     }
   ],
   "description": "We work with businesses across North Rhine-Westphalia and beyond.",

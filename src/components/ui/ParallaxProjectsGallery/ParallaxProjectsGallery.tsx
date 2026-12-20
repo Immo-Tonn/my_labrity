@@ -73,7 +73,9 @@ function Card({
       />
       <span className="absolute inset-x-0 bottom-0 translate-y-full bg-white p-3 font-montserrat text-[11px] uppercase tracking-[0.16em] text-[#111] transition-transform duration-300 group-hover:translate-y-0 group-focus-visible:translate-y-0">
         {project.title}
-        <span className="block text-[#111]/60">{project.category}</span>
+        <span className="block text-[#111]/60 [overflow-wrap:anywhere]">
+          {project.category}
+        </span>
       </span>
     </a>
   );
@@ -86,7 +88,11 @@ export default function ParallaxProjectsGallery({
   showTitle = true,
 }: Props) {
   const containerRef = useRef<HTMLElement>(null);
-  const reduce = useReducedMotion();
+  // Hydrate the same gallery as the server before switching to the static grid.
+  const prefersReducedMotion = useReducedMotion();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const reduce = mounted && prefersReducedMotion;
   const [preload, setPreload] = useState(false);
 
   // Native lazy loading fires too late for cards parked outside the 3D frame,
