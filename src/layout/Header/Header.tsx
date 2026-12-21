@@ -106,6 +106,9 @@ export function Header({
   const [scrolled, setScrolled] = useState(false);
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
   const [darkBehind, setDarkBehind] = useState(false);
+  // On the home page the header stays out of the way until the first sign of
+  // life (mouse, touch, scroll or key), so the hero headline opens alone.
+  const [awake, setAwake] = useState(false);
   const headerRef = useRef<HTMLElement | null>(null);
 
   const lastScroll = useRef(0);
@@ -220,13 +223,23 @@ export function Header({
     window.location.href = withLocale(path, newLang);
   };
 
+  useEffect(() => {
+    if (!isHome) return;
+    const wake = () => setAwake(true);
+    const events = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'scroll'];
+    events.forEach(e => window.addEventListener(e, wake, { passive: true }));
+    return () => events.forEach(e => window.removeEventListener(e, wake));
+  }, [isHome]);
+
   return (
     <header
       ref={headerRef}
       data-tone={darkBehind ? 'dark' : 'light'}
       className={classnames(
         'fixed inset-x-0 top-0 z-[50] transition-transform duration-300',
-        hideHeader ? '-translate-y-full' : 'translate-y-0',
+        hideHeader || (isHome && !awake)
+          ? '-translate-y-full'
+          : 'translate-y-0',
         isHome
           ? 'home-header border-b border-[#111] bg-[#F7F7F5] py-3'
           : [

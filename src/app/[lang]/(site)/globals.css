@@ -835,3 +835,10 @@ header[data-tone='dark'] button[aria-haspopup='dialog'] svg path {
     animation: none;
   }
 }
+
+/* The home header waits for activity; without JavaScript nothing wakes it. */
+@media (scripting: none) {
+  .home-header {
+    transform: none !important;
+  }
+}
