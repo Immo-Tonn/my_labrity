@@ -167,10 +167,10 @@ float waveA(vec2 uv) {
   float a = 0.0;
   if (tt >= 0.0) {
     float u = fract(tt);
-    float up = clamp(u / 0.07, 0.0, 1.0);
-    float dn = clamp((u - 0.9) / 0.07, 0.0, 1.0);
-    a = u < 0.9 ? up * up * (3.0 - 2.0 * up) : 1.0 - dn * dn * (3.0 - 2.0 * dn);
-    if (u > 0.97) a = 0.0;
+    float up = clamp(u / 0.10, 0.0, 1.0);
+    float dn = clamp((u - 0.86) / 0.10, 0.0, 1.0);
+    a = u < 0.86 ? up * up * (3.0 - 2.0 * up) : 1.0 - dn * dn * (3.0 - 2.0 * dn);
+    if (u > 0.96) a = 0.0;
   }
   a = a + (1.0 - a) * uHold;
   return sqrt(a);
