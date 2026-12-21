@@ -13,7 +13,9 @@ import { LOCALES, withLocale } from '@/utils/localizedPath';
 
 import { COOKIE_TEXTS } from './cookieConsentTexts';
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+// Vercel stores the ID as NEXT_PUBLIC_GA_MEASUREMENT_ID; keep the short name as a fallback for local .env.
+const GA_ID =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || process.env.NEXT_PUBLIC_GA_ID;
 
 declare global {
   interface Window {
