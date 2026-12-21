@@ -843,7 +843,14 @@ export default function HelixRibbonHero({
 
       const bgOp = calm ? 1 - seg(p, 0.1, 0.4) : 1 - seg(hx.t, 0, 0.35);
       if (bgRef.current) bgRef.current.style.opacity = String(bgOp);
-      if (overlayRef.current) overlayRef.current.style.opacity = String(bgOp);
+      // The cursor glass stays through the spiral, the LAB mosaic and its scroll; only the
+      // overlay's own letters follow the backdrop out.
+      rootRef.current?.style.setProperty('--hrh-letters', bgOp.toFixed(3));
+      if (overlayRef.current) {
+        overlayRef.current.style.opacity = String(
+          calm ? bgOp : 1 - seg(p, PHASE.gridScroll[1], 1),
+        );
+      }
       if (liq) {
         const dx = liqWordLine.map((li, wi) => {
           if (li === 2) return calm ? 0 : -cT * 30;
