@@ -32,10 +32,10 @@ float stars(vec2 uv, float t){
   // more stars towards the middle of the sky, so it reads as space opening up inwards
   float mid = exp(-length((uv - vec2(0.5, 0.56)) * vec2(1.0, 1.4)) * 1.9);
   // each depth drifts at its own tiny speed (parallax), the far ones the least
-  float s = starLayer(uv + vec2(t * 0.0004, 0.0), t, 170.0, 0.93 - 0.09 * mid, 0.09, 31.0) * 0.38
-          + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.11 * mid, 0.10, 0.0) * 0.55
-          + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.10 * mid, 0.11, 11.0) * 0.8
-          + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.07 * mid, 0.13, 23.0) * 1.0;
+  float s = starLayer(uv + vec2(t * 0.0004, 0.0), t, 170.0, 0.93 - 0.11 * mid, 0.09, 31.0) * 0.38
+          + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.13 * mid, 0.10, 0.0) * 0.55
+          + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.12 * mid, 0.11, 11.0) * 0.8
+          + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.08 * mid, 0.13, 23.0) * 1.0;
   return s * smoothstep(0.16, 0.5, uv.y);
 }
 void main(){
@@ -70,9 +70,11 @@ void main(){
   vec3 col = vec3(0.0);
   // deep space: a very faint blue-violet nebula haze, darker at the top
   float neb = n(uv * vec2(3.0, 2.0) + vec2(uT * 0.01, 0.0)) * n(uv * vec2(6.0, 4.0) - 3.0);
-  col += vec3(0.006, 0.008, 0.02) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.6 + 0.8 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.0));
+  col += vec3(0.006, 0.008, 0.02) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.4 + 1.4 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.2));
   // depth: a faint deep-blue glow far back in the middle of the sky, darker towards the edges
-  col += vec3(0.011, 0.015, 0.026) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 2.6);
+  col += vec3(0.022, 0.028, 0.048) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 3.0);
+  // and a tighter, fainter core: the far end of the space
+  col += vec3(0.018, 0.024, 0.04) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.7)) * 8.0);
   // the cool haze above the rim
   col += vec3(0.008, 0.013, 0.03) * exp(-max(d, 0.0) * 3.0);
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
@@ -93,7 +95,7 @@ void main(){
   if (d < 0.0) col *= mix(0.35, 1.0, exp(d * 9.0));
   col += vec3(0.95, 0.97, 1.0) * stars(uv, uT);
   // soft vignette
-  col *= mix(0.6, 1.0, smoothstep(1.25, 0.35, length((uv - 0.5) * vec2(1.1, 1.0))));
+  col *= mix(0.42, 1.0, smoothstep(1.25, 0.3, length((uv - 0.5) * vec2(1.1, 1.0))));
   col += (h(gl_FragCoord.xy + uT) - 0.5) * 0.008;
   gl_FragColor = vec4(max(col, 0.0), 1.0);
 }`;
