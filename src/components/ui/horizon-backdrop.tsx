@@ -36,21 +36,27 @@ float stars(vec2 uv, float t){
           + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.13 * mid, 0.10, 0.0) * 0.55
           + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.12 * mid, 0.11, 11.0) * 0.8
           + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.08 * mid, 0.13, 23.0) * 1.0;
+  // phones (tall, narrow): keep only the stars in the middle of the sky
+  float mob = 1.0 - smoothstep(0.75, 1.05, uRes.x / uRes.y);
+  vec2 cp = (uv - vec2(0.5, 0.58)) * vec2(uRes.x / uRes.y, 1.0);
+  s *= mix(1.0, smoothstep(0.34, 0.12, length(cp)), mob);
   return s * smoothstep(0.16, 0.5, uv.y);
 }
 void main(){
   vec2 uv = gl_FragCoord.xy / uRes;
+  // a tall, narrow screen would turn the same arc into a ball: flatten it so it looks like it does on a wide one
+  float archK = clamp((uRes.x / uRes.y) / 1.9, 0.2, 1.0);
   float x = uv.x - 0.5;
   float ax = abs(x);
   // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
-  float arcY = 0.088 + 0.105 * (1.0 - pow(ax * 2.0, 2.0));
+  float arcY = 0.088 + 0.105 * archK * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
   // the sun's glint creeps slowly from left to right (about 45 seconds), fading at the ends, then starts over
   float ph = fract(uT / 45.0 + 0.4);
   float fx = 0.1 + 0.8 * ph;
   float fAmp = smoothstep(0.0, 0.07, ph) * smoothstep(1.0, 0.93, ph);
   float fAx = mix(0.5, abs(uv.x - fx), fAmp);
-  float fArc = 0.088 + 0.105 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
+  float fArc = 0.088 + 0.105 * archK * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
   // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
   float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
   float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
