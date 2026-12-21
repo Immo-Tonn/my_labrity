@@ -82,10 +82,10 @@ void main(){
   col += vec3(0.85, 0.93, 1.0) * exp(-ad * 420.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, fAx));
   // a bright white-blue flare where the sun grazes the rim, with a faint cross of light
   vec2 fp = (uv - vec2(fx, fArc + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
-  // smaller, and stretched along the horizon
-  float fr = length(fp * vec2(0.8, 1.2) * 1.55);
+  // narrower than before, same height
+  float fr = length(fp * vec2(1.7, 1.0));
   float flare = exp(-fr * 16.0) * 0.55 + exp(-fr * 70.0) * 0.9;
-  float cross = (exp(-abs(fp.y) * 90.0) * exp(-abs(fp.x) * 9.0) + exp(-abs(fp.x) * 90.0) * exp(-abs(fp.y) * 14.0)) * 0.28;
+  float cross = (exp(-abs(fp.y) * 90.0) * exp(-abs(fp.x) * 12.0) + exp(-abs(fp.x) * 90.0) * exp(-abs(fp.y) * 14.0)) * 0.28;
   col += vec3(0.65, 0.82, 1.0) * (flare + cross) * (0.85 + 0.15 * sin(uT * 0.8)) * fAmp;
   // the planet's body: nearly black, warm at the very edge
   if (d < 0.0) col *= mix(0.35, 1.0, exp(d * 9.0));
