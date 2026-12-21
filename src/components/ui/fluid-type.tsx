@@ -121,7 +121,7 @@ void main() {
 const DISPLAY = `${head}
 uniform sampler2D uPaint, uMask, uLow;
 uniform vec2 uPaintTexel, uMaskTexel;
-uniform float uDisp, uSeed, uTime, spill, still, tintK, outK, uWaveOn, uWaveT, uHold, uSplitY;
+uniform float uDisp, uSeed, uTime, spill, still, tintK, outK, uWaveOn, uWaveT, uHold, uSplitY, uMob;
 uniform vec3 outline, c0, c1, c2, c3;
 // A chrome ramp: black, into the deep colour, up to the light one, and a white highlight at the top.
 vec3 ramp(vec3 deep, vec3 light, float x) {
@@ -167,10 +167,13 @@ float waveA(vec2 uv) {
   float a = 0.0;
   if (tt >= 0.0) {
     float u = fract(tt);
-    float up = clamp(u / 0.10, 0.0, 1.0);
-    float dn = clamp((u - 0.86) / 0.10, 0.0, 1.0);
-    a = u < 0.86 ? up * up * (3.0 - 2.0 * up) : 1.0 - dn * dn * (3.0 - 2.0 * dn);
-    if (u > 0.96) a = 0.0;
+    // on phones the dark band is wider: slower fades
+    float fd = mix(0.10, 0.13, uMob);
+    float hd = mix(0.86, 0.82, uMob);
+    float up = clamp(u / fd, 0.0, 1.0);
+    float dn = clamp((u - hd) / fd, 0.0, 1.0);
+    a = u < hd ? up * up * (3.0 - 2.0 * up) : 1.0 - dn * dn * (3.0 - 2.0 * dn);
+    if (u > hd + fd) a = 0.0;
   }
   a = a + (1.0 - a) * uHold;
   return sqrt(a);
@@ -777,6 +780,7 @@ export function FluidType({
       gl.uniform1f(u.uWaveOn, letterWave && !still && waveBorn ? 1 : 0);
       gl.uniform1f(u.uWaveT, waveBorn ? performance.now() - waveBorn : 0);
       gl.uniform1f(u.uHold, letterWave ? waveHold() : 0);
+      gl.uniform1f(u.uMob, window.innerWidth < 768 ? 1 : 0);
       gl.uniform1f(u.uSplitY, splitY);
       // Aberration 50 is the original's dispersion of 0.1.
       gl.uniform1f(u.uDisp, (aberration / 100) * 0.2);
