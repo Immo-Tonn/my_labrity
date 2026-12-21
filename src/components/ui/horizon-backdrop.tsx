@@ -43,14 +43,14 @@ void main(){
   float x = uv.x - 0.5;
   float ax = abs(x);
   // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
-  float arcY = 0.02 + 0.15 * (1.0 - pow(ax * 2.0, 2.0));
+  float arcY = 0.026 + 0.105 * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
   // the sun's glint creeps slowly from left to right (about 45 seconds), fading at the ends, then starts over
   float ph = fract(uT / 45.0 + 0.4);
   float fx = 0.1 + 0.8 * ph;
   float fAmp = smoothstep(0.0, 0.07, ph) * smoothstep(1.0, 0.93, ph);
   float fAx = mix(0.5, abs(uv.x - fx), fAmp);
-  float fArc = 0.02 + 0.15 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
+  float fArc = 0.026 + 0.105 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
   // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
   float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
   float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
@@ -72,14 +72,16 @@ void main(){
   float neb = n(uv * vec2(3.0, 2.0) + vec2(uT * 0.01, 0.0)) * n(uv * vec2(6.0, 4.0) - 3.0);
   col += vec3(0.006, 0.008, 0.02) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.6 + 0.8 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.0));
   // depth: a faint deep-blue glow far back in the middle of the sky, darker towards the edges
-  col += vec3(0.004, 0.008, 0.022) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 3.2);
+  col += vec3(0.011, 0.015, 0.026) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 2.6);
   // the cool haze above the rim
   col += vec3(0.008, 0.013, 0.03) * exp(-max(d, 0.0) * 3.0);
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
   // the thin blue-white atmosphere right above the rim
   float atm = exp(-max(d - 0.004, 0.0) * 75.0) * smoothstep(-0.006, 0.0, d);
   col += vec3(0.30, 0.58, 1.0) * atm * 0.75 * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.5, fAx)));
-  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 620.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, fAx));
+  col += vec3(0.9, 0.95, 1.0) * exp(-ad * 620.0) * (0.35 + 0.6 * (1.0 - smoothstep(0.0, 0.5, fAx))) * k;
+  // a soft white sheen just above the rim, along its whole length
+  col += vec3(0.8, 0.88, 1.0) * exp(-max(d, 0.0) * 70.0) * smoothstep(-0.004, 0.0, d) * 0.22 * k;
   // a bright white-blue flare where the sun grazes the rim, with a faint cross of light
   vec2 fp = (uv - vec2(fx, fArc + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
   // narrower than before, same height
