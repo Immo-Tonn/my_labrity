@@ -413,7 +413,8 @@ export default function CurvedLensCarousel({
 
     // Black space is trimmed at the bottom only: cards are sized as if the stage were
     // `trim` px taller, and the stage itself is that much shorter.
-    const bendNow = () => (W < 640 ? bend * 0.5 : bend);
+    // phones: almost flat cards (a slight rounding), the full bend only on wide screens
+    const bendNow = () => (W < 640 ? bend * 0.1 : bend);
     const trim = () => (W < 640 ? 36 : 56);
     const lift = () => {
       const l0 = W < 640 ? 0 : -0.02;
