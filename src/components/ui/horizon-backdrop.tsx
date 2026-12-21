@@ -29,9 +29,13 @@ float starLayer(vec2 uv, float t, float cells, float thr, float size, float seed
   return on * smoothstep(size, 0.0, d) * tw * (0.3 + 0.7 * h(id + 9.1));
 }
 float stars(vec2 uv, float t){
-  float s = starLayer(uv, t, 90.0, 0.90, 0.10, 0.0) * 0.55
-          + starLayer(uv, t, 48.0, 0.945, 0.11, 11.0) * 0.8
-          + starLayer(uv, t, 22.0, 0.975, 0.13, 23.0) * 1.0;
+  // more stars towards the middle of the sky, so it reads as space opening up inwards
+  float mid = exp(-length((uv - vec2(0.5, 0.58)) * vec2(1.0, 1.5)) * 2.4);
+  // each depth drifts at its own tiny speed (parallax), the far ones the least
+  float s = starLayer(uv + vec2(t * 0.0004, 0.0), t, 170.0, 0.93 - 0.05 * mid, 0.09, 31.0) * 0.38
+          + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.07 * mid, 0.10, 0.0) * 0.55
+          + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.06 * mid, 0.11, 11.0) * 0.8
+          + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.035 * mid, 0.13, 23.0) * 1.0;
   return s * smoothstep(0.16, 0.5, uv.y);
 }
 void main(){
@@ -60,7 +64,9 @@ void main(){
   vec3 col = vec3(0.006, 0.008, 0.016);
   // deep space: a very faint blue-violet nebula haze, darker at the top
   float neb = n(uv * vec2(3.0, 2.0) + vec2(uT * 0.01, 0.0)) * n(uv * vec2(6.0, 4.0) - 3.0);
-  col += vec3(0.02, 0.03, 0.09) * neb * 1.3 * smoothstep(0.1, 0.7, uv.y);
+  col += vec3(0.02, 0.03, 0.09) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.6 + 0.8 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.0));
+  // depth: a faint deep-blue glow far back in the middle of the sky, darker towards the edges
+  col += vec3(0.012, 0.025, 0.07) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 3.2);
   // the cool haze above the rim
   col += vec3(0.03, 0.05, 0.11) * exp(-max(d, 0.0) * 3.0);
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
