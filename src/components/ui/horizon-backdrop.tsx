@@ -17,56 +17,74 @@ float n(vec2 p){
   vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
   return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y);
 }
-// a hint of stars: few, small, faint, twinkling slowly
-float stars(vec2 uv, float t){
-  vec2 g = uv * vec2(uRes.x / uRes.y, 1.0) * 46.0;
-  vec2 id = floor(g), f = fract(g) - 0.5;
+// stars in two depths: many small faint ones far away, a few bigger and brighter near, twinkling slowly
+float starLayer(vec2 uv, float t, float cells, float thr, float size, float seed){
+  vec2 g = uv * vec2(uRes.x / uRes.y, 1.0) * cells;
+  vec2 id = floor(g) + seed, f = fract(g) - 0.5;
   float r = h(id);
-  float on = step(0.972, r);
+  float on = step(thr, r);
   vec2 o = vec2(h(id + 3.1), h(id + 7.7)) - 0.5;
-  float d = length(f - o * 0.6);
-  float tw = 0.55 + 0.45 * sin(t * (0.4 + 2.0 * h(id + 1.3)) + r * 40.0);
-  float s = on * smoothstep(0.09, 0.0, d) * tw * (0.25 + 0.75 * h(id + 9.1));
-  return s * smoothstep(0.30, 0.75, uv.y);
+  float d = length(f - o * 0.7);
+  float tw = 0.6 + 0.4 * sin(t * (0.4 + 2.0 * h(id + 1.3)) + r * 40.0);
+  return on * smoothstep(size, 0.0, d) * tw * (0.3 + 0.7 * h(id + 9.1));
+}
+float stars(vec2 uv, float t){
+  float s = starLayer(uv, t, 90.0, 0.90, 0.10, 0.0) * 0.55
+          + starLayer(uv, t, 48.0, 0.945, 0.11, 11.0) * 0.8
+          + starLayer(uv, t, 22.0, 0.975, 0.13, 23.0) * 1.0;
+  return s * smoothstep(0.16, 0.5, uv.y);
 }
 void main(){
   vec2 uv = gl_FragCoord.xy / uRes;
-  float asp = uRes.x / uRes.y;
   float x = uv.x - 0.5;
-  // the horizon: a wide, shallow arc, highest a little left of centre
-  float arcY = 0.215 + 0.075 * (1.0 - pow(abs((x + 0.08) * 1.9), 2.0)) - 0.02 * abs(x);
+  float ax = abs(x);
+  // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
+  float arcY = 0.072 + 0.062 * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
-  // shimmer: the rim's colour drifts between copper, orange, rose and teal along the arc
-  float w = sin(uv.x * 3.0 - uT * 0.35) * 0.5 + 0.5;
-  float w2 = sin(uv.x * 7.0 + uT * 0.22 + n(vec2(uv.x * 4.0, uT * 0.15)) * 3.0) * 0.5 + 0.5;
-  vec3 orange = vec3(1.0, 0.43, 0.10);
-  vec3 copper = vec3(0.85, 0.30, 0.08);
-  vec3 rose = vec3(0.95, 0.30, 0.34);
-  vec3 teal = vec3(0.16, 0.55, 0.78);
-  vec3 rim = mix(copper, orange, w);
-  rim = mix(rim, rose, 0.45 * w2 * smoothstep(0.1, 0.5, abs(x) + 0.15 * w));
-  rim = mix(rim, teal, smoothstep(0.30, 0.62, abs(x)) * (0.5 + 0.5 * sin(uT * 0.3)));
-  // brighter in the middle, softer at the ends; breathes slowly
-  float k = (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.62, abs(x + 0.06)))) * (0.88 + 0.12 * sin(uT * 0.5 + uv.x * 4.0));
+  // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
+  float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
+  float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
+  vec3 gold = vec3(1.0, 0.80, 0.30);
+  vec3 orange = vec3(1.0, 0.45, 0.10);
+  vec3 copper = vec3(0.80, 0.27, 0.07);
+  vec3 rose = vec3(0.92, 0.28, 0.30);
+  float tpos = clamp(ax * 1.9 + (w - 0.5) * 0.35, 0.0, 1.0);
+  vec3 rim = mix(mix(gold, orange, smoothstep(0.0, 0.45, tpos)), copper, smoothstep(0.4, 1.0, tpos));
+  rim = mix(rim, rose, 0.35 * w2 * smoothstep(0.2, 0.9, tpos));
+  // same strength on the left and the right, a little brighter in the middle; breathes slowly
+  float k = (0.62 + 0.38 * (1.0 - smoothstep(0.0, 0.55, ax))) * (0.9 + 0.1 * sin(uT * 0.5 + ax * 6.0));
   float ad = abs(d);
   float line = exp(-ad * 130.0);
-  float halo = exp(-max(d, 0.0) * 11.0) * 0.30 + exp(-max(d, 0.0) * 40.0) * 0.5;
-  float below = d < 0.0 ? exp(d * 16.0) * 0.28 : 0.0;
-  vec3 col = vec3(0.008, 0.010, 0.020);
-  // a cool haze high above the rim
-  col += vec3(0.02, 0.035, 0.075) * exp(-max(d, 0.0) * 3.2) * 0.9;
+  float halo = exp(-max(d, 0.0) * 12.0) * 0.30 + exp(-max(d, 0.0) * 40.0) * 0.5;
+  float below = d < 0.0 ? exp(d * 15.0) * 0.30 : 0.0;
+  vec3 col = vec3(0.006, 0.008, 0.016);
+  // deep space: a very faint blue-violet nebula haze, darker at the top
+  float neb = n(uv * vec2(3.0, 2.0) + vec2(uT * 0.01, 0.0)) * n(uv * vec2(6.0, 4.0) - 3.0);
+  col += vec3(0.02, 0.03, 0.09) * neb * 1.3 * smoothstep(0.1, 0.7, uv.y);
+  // the cool haze above the rim
+  col += vec3(0.03, 0.05, 0.11) * exp(-max(d, 0.0) * 3.0);
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
+  // the thin blue-white atmosphere right above the rim
+  float atm = exp(-max(d - 0.004, 0.0) * 75.0) * smoothstep(-0.006, 0.0, d);
+  col += vec3(0.30, 0.58, 1.0) * atm * 0.75 * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.5, ax)));
+  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 420.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, ax));
+  // a bright white-blue flare where the sun grazes the rim, with a faint cross of light
+  vec2 fp = (uv - vec2(0.5, arcY + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
+  float fr = length(fp);
+  float flare = exp(-fr * 16.0) * 0.55 + exp(-fr * 70.0) * 0.9;
+  float cross = (exp(-abs(fp.y) * 90.0) * exp(-abs(fp.x) * 7.0) + exp(-abs(fp.x) * 90.0) * exp(-abs(fp.y) * 14.0)) * 0.28;
+  col += vec3(0.65, 0.82, 1.0) * (flare + cross) * (0.85 + 0.15 * sin(uT * 0.8));
   // the planet's body: nearly black, warm at the very edge
   if (d < 0.0) col *= mix(0.35, 1.0, exp(d * 9.0));
-  col += vec3(1.0, 0.95, 0.9) * stars(uv, uT);
+  col += vec3(0.95, 0.97, 1.0) * stars(uv, uT);
   // soft vignette
-  col *= mix(0.55, 1.0, smoothstep(1.25, 0.35, length((uv - 0.5) * vec2(1.1, 1.0))));
+  col *= mix(0.6, 1.0, smoothstep(1.25, 0.35, length((uv - 0.5) * vec2(1.1, 1.0))));
   col += (h(gl_FragCoord.xy + uT) - 0.5) * 0.008;
   gl_FragColor = vec4(max(col, 0.0), 1.0);
 }`;
 
 const STILL =
-  'radial-gradient(70% 22% at 44% 100%, rgba(255,110,25,0.5) 0%, rgba(200,70,20,0.22) 45%, rgba(0,0,0,0) 100%), radial-gradient(90% 40% at 50% 100%, rgba(30,50,110,0.18) 0%, rgba(0,0,0,0) 100%), #020306';
+  'radial-gradient(70% 16% at 50% 100%, rgba(255,150,40,0.5) 0%, rgba(200,70,20,0.22) 45%, rgba(0,0,0,0) 100%), radial-gradient(90% 40% at 50% 100%, rgba(30,50,110,0.18) 0%, rgba(0,0,0,0) 100%), #020306';
 
 export default function HorizonBackdrop() {
   const ref = useRef<HTMLCanvasElement>(null);
