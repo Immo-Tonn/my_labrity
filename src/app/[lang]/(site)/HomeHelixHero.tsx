@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 
 // import DataRain from '@/components/ui/DataRain'; // mouse-following particles, replaced by FluidType
 import FluidType from '@/components/ui/fluid-type';
+import HorizonBackdrop from '@/components/ui/horizon-backdrop';
 import HelixRibbonHero from '@/components/ui/HelixRibbonHero/HelixRibbonHero';
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 import { useLanguage } from '@/utils/LanguageContext';
@@ -93,6 +94,7 @@ export default function HomeHelixHero({
           outline="rgba(255,255,255,0.4)"
         />
       }
+      backdrop={<HorizonBackdrop />}
       /* Old backdrop (mouse-following particles), kept for rollback:
       backdrop={
         <div
@@ -125,7 +127,7 @@ export default function HomeHelixHero({
       bio={hero.description}
       scrollHint={scrollLabel}
       bioToggleLabel={BIO_TOGGLE_LABEL[lang] ?? BIO_TOGGLE_LABEL.en}
-      background="#111111"
+      background="#000000"
       foreground="#F7F7F5"
       fontHref={null}
       headlineFont="var(--font-intertight)"

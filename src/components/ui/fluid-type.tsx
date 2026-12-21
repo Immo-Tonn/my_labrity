@@ -121,7 +121,7 @@ void main() {
 const DISPLAY = `${head}
 uniform sampler2D uPaint, uMask, uLow;
 uniform vec2 uPaintTexel, uMaskTexel;
-uniform float uDisp, uSeed, uTime, spill, still, tintK, outK;
+uniform float uDisp, uSeed, uTime, spill, still, tintK, outK, uWaveOn, uWaveT, uHold, uSplitY;
 uniform vec3 outline, c0, c1, c2, c3;
 // A chrome ramp: black, into the deep colour, up to the light one, and a white highlight at the top.
 vec3 ramp(vec3 deep, vec3 light, float x) {
@@ -158,11 +158,30 @@ float edgeAt(vec2 p) {
   float ey = texture(uMask, p + vec2(0.0, t.y)).r - texture(uMask, p - vec2(0.0, t.y)).r;
   return smoothstep(0.15, 0.8, length(vec2(ex, ey)));
 }
+// The letter wave: every pixel's own phase follows its place across the screen (the lower line a little later),
+// so the letters fade in and out one after another, smoothly, from left to right.
+float waveA(vec2 uv) {
+  if (uWaveOn < 0.5) return 1.0;
+  float delay = uv.x * 3200.0 + (uv.y < uSplitY ? 250.0 : 0.0);
+  float tt = (uWaveT - delay) / 10000.0;
+  float a = 0.0;
+  if (tt >= 0.0) {
+    float u = fract(tt);
+    float up = clamp(u / 0.10, 0.0, 1.0);
+    float dn = clamp((u - 0.86) / 0.10, 0.0, 1.0);
+    a = u < 0.86 ? up * up * (3.0 - 2.0 * up) : 1.0 - dn * dn * (3.0 - 2.0 * dn);
+    if (u > 0.96) a = 0.0;
+  }
+  a = a + (1.0 - a) * uHold;
+  return sqrt(a);
+}
 void main() {
   float inside = texture(uMask, vUv).r;
   float ex = texture(uMask, vUv + vec2(uMaskTexel.x, 0.0)).r - texture(uMask, vUv - vec2(uMaskTexel.x, 0.0)).r;
   float ey = texture(uMask, vUv + vec2(0.0, uMaskTexel.y)).r - texture(uMask, vUv - vec2(0.0, uMaskTexel.y)).r;
-  float edge = smoothstep(0.2, 0.8, length(vec2(ex, ey)));
+  float wa = waveA(vUv);
+  inside *= wa;
+  float edge = smoothstep(0.2, 0.8, length(vec2(ex, ey))) * wa;
   vec4 data = paint(vUv);
   float weight = (data.z + data.w) * 0.5;
   vec3 rgb = vec3(0.0);
@@ -219,7 +238,7 @@ void main() {
     vec2 rq = vUv - n.xy * uMaskTexel * 3.0;
     vec2 rd = (n.xy * 2.0 + normalize(vel + 1e-5) * 1.5) * uMaskTexel * (0.5 + uDisp * 10.0) * mix(0.3, 1.0, body);
     vec3 rgbRim = vec3(edgeAt(rq + rd), edgeAt(rq), edgeAt(rq - rd));
-    rim = mix(vec3(dot(rgbRim, vec3(0.333))), rgbRim, 0.6) * smoothstep(0.03, 0.3, weight) * (0.5 + fres);
+    rim = mix(vec3(dot(rgbRim, vec3(0.333))), rgbRim, 0.6) * smoothstep(0.03, 0.3, weight) * (0.5 + fres) * wa;
     // Inside the letters the glass shows in full; outside it's a dark, tinted smoke (the same light, mostly drained of
     // colour) that thins out towards its edges.
     float show = mix(spill * smoothstep(0.02, 0.45, weight), 1.0, inside);
@@ -233,8 +252,9 @@ void main() {
   // tint on its soft edges; outside it the outline all but disappears.
   float w = fract((vUv.x - uTime * 0.25) / 1.5);
   float sweep = smoothstep(0.0, 0.14, w) * (1.0 - smoothstep(0.44, 0.6, w));
-  vec3 tint = mix(vec3(1.0, 0.8, 0.74), vec3(1.0), sweep);
-  float lineK = mix(0.1, 1.0, sweep);
+  // a steady outline (the travelling band made letters blink while they faded in and out)
+  vec3 tint = vec3(1.0);
+  float lineK = 0.8;
   vec3 line = outline * tint * lineK;
   rgb += line * edge * (1.0 - cover);
   // Under the glass the outline becomes a lit bevel.
@@ -324,6 +344,7 @@ export function FluidType({
     const box = host.current!;
     const el = canvas.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const coarse = matchMedia('(pointer: coarse)').matches;
     const gl = el.getContext('webgl2', {
       premultipliedAlpha: true,
       alpha: true,
@@ -471,33 +492,16 @@ export function FluidType({
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     };
 
-    // Letter by letter: each letter fades in slowly, holds a long time, fades out slowly and is gone only briefly,
-    // and the letters are offset in time, so the end of the line is still there while its start comes back.
-    const waveBorn = performance.now();
-    const waveDelays: number[] = [];
-    const waveAlpha = (delay: number) => {
-      if (!letterWave || still) return 1;
+    // Letter by letter, in the shader: each letter fades in, holds a long time, fades out and is gone only briefly,
+    // offset in time by its place across the screen, so the wave runs smoothly from left to right.
+    let waveBorn = 0; // starts with the first letters drawn, so they begin to appear right away
+    let splitY = -1; // between the two headline lines (uv, from the bottom)
+    // The first bit of scroll (either way) draws the whole line in at once; it slides apart only later (from 0.08).
+    const waveHold = () => {
       const root = box.closest('.hrh-root') as HTMLElement | null;
       const p = parseFloat(root?.style.getPropertyValue('--hrh-p') ?? '0') || 0;
-      const tt = (performance.now() - waveBorn - 500 - delay) / 10000;
-      let a = 0;
-      if (tt >= 0) {
-        const u = tt - Math.floor(tt);
-        const sm = (x: number) => x * x * (3 - 2 * x);
-        a =
-          u < 0.07
-            ? sm(u / 0.07)
-            : u < 0.9
-              ? 1
-              : u < 0.97
-                ? 1 - sm((u - 0.9) / 0.07)
-                : 0;
-      }
-      // The first bit of scroll (either way) draws the whole line in at once; it slides apart only later (from 0.08).
       const hx = Math.min(1, Math.max(0, p / 0.02));
-      const hold = hx * hx * (3 - 2 * hx);
-      // The outline only shows once a letter is mostly there, so lift the low end: a fading letter reads sooner.
-      return Math.round(Math.sqrt(a + (1 - a) * hold) * 32) / 32;
+      return hx * hx * (3 - 2 * hx);
     };
 
     // The words as a texture, filled, at the screen's own size. The shader traces the outline from its edge.
@@ -518,8 +522,7 @@ export function FluidType({
         g.fillStyle = 'rgb(255,0,0)';
         g.textAlign = 'left';
         g.textBaseline = 'alphabetic';
-        let wave = 0;
-        let lineNo = -1;
+        const mids: number[] = [];
         els.forEach(e => {
           const r = e.getBoundingClientRect();
           const label = (e.textContent ?? '').trim();
@@ -539,24 +542,13 @@ export function FluidType({
           const base =
             (r.top - bb.top) * ky + (r.height * ky - (asc + desc)) / 2 + asc;
           const left = (r.left - bb.left) * kx;
-          lineNo++;
-          if (!letterWave) {
-            g.fillText(label, left, base);
-            return;
-          }
-          for (let i = 0; i < label.length; i++) {
-            const ch = label[i];
-            const x = left + g.measureText(label.slice(0, i)).width;
-            // The delay follows the letter's place across the screen, so every line is wiped from left to right.
-            const idx = wave++;
-            waveDelays[idx] = (x / c.width) * 3200 + lineNo * 250;
-            const a = waveAlpha(waveDelays[idx]);
-            if (ch === ' ' || a <= 0) continue;
-            g.globalAlpha = a;
-            g.fillText(ch, x, base);
-          }
-          g.globalAlpha = 1;
+          g.fillText(label, left, base);
+          mids.push(
+            1 - (r.top - bb.top + r.height / 2) / Math.max(1, bb.height),
+          );
         });
+        splitY = mids.length > 1 ? (mids[0] + mids[1]) / 2 : -1;
+        if (mids.length && !waveBorn) waveBorn = performance.now();
         uploadMask(c);
         return;
       }
@@ -680,6 +672,11 @@ export function FluidType({
       idle = moved > 0.5 ? 0 : idle + dt;
       // The original's brush: 0 to 70 CSS pixels, full size at 90 pixels a frame.
       let radius = brush * Math.min(moved / (brush > 70 ? 45 : 90), 1);
+      // On a touch screen the finger moves in short bursts: a bigger brush that never drops to nothing while touching.
+      if (coarse) {
+        radius *= 1.3;
+        if (pointing) radius = Math.max(radius, brush * 0.6);
+      }
       // a very fast flick gets a slightly smaller brush, so it doesn't swallow the screen
       radius *= 1 - 0.3 * Math.min(Math.max((moved - 60) / 100, 0), 1);
       if (!seen) radius = 0;
@@ -777,6 +774,10 @@ export function FluidType({
       gl.uniform1f(u.spill, spill);
       gl.uniform1f(u.tintK, tint);
       gl.uniform1f(u.outK, spillColor);
+      gl.uniform1f(u.uWaveOn, letterWave && !still && waveBorn ? 1 : 0);
+      gl.uniform1f(u.uWaveT, waveBorn ? performance.now() - waveBorn : 0);
+      gl.uniform1f(u.uHold, letterWave ? waveHold() : 0);
+      gl.uniform1f(u.uSplitY, splitY);
       // Aberration 50 is the original's dispersion of 0.1.
       gl.uniform1f(u.uDisp, (aberration / 100) * 0.2);
       gl.uniform1f(u.uSeed, still ? 0 : Math.random() * 100);
@@ -816,12 +817,8 @@ export function FluidType({
             return `${Math.round(r.left)},${Math.round(r.top)},${Math.round(r.width)}`;
           })
           .join('|');
-        let waveSig = '';
-        if (letterWave && !still) {
-          for (const d of waveDelays) waveSig += waveAlpha(d) + ',';
-        }
-        if (sig + waveSig !== anchorSig) {
-          anchorSig = sig + waveSig;
+        if (sig !== anchorSig) {
+          anchorSig = sig;
           paintMask();
         }
       }
@@ -907,6 +904,23 @@ export function FluidType({
       if (inside) onMove(pe);
       else if (pointing) onLeave();
     };
+    // Touch: a finger that scrolls the page cancels its pointer events, so follow the touches themselves too.
+    const onTouch = (e: TouchEvent) => {
+      const t = e.touches[0];
+      if (t)
+        onGlobal({
+          clientX: t.clientX,
+          clientY: t.clientY,
+        } as unknown as Event);
+    };
+    const onTouchEnd = () => {
+      if (pointing) onLeave();
+    };
+    if (globalPointer) {
+      window.addEventListener('touchstart', onTouch, { passive: true });
+      window.addEventListener('touchmove', onTouch, { passive: true });
+      window.addEventListener('touchend', onTouchEnd, { passive: true });
+    }
     const pointerHost: EventTarget = globalPointer ? window : box;
     const moveHandler = (globalPointer ? onGlobal : onMove) as EventListener;
     pointerHost.addEventListener('pointermove', moveHandler);
@@ -930,6 +944,11 @@ export function FluidType({
       io.disconnect();
       ro.disconnect();
       pointerHost.removeEventListener('pointermove', moveHandler);
+      if (globalPointer) {
+        window.removeEventListener('touchstart', onTouch);
+        window.removeEventListener('touchmove', onTouch);
+        window.removeEventListener('touchend', onTouchEnd);
+      }
       if (!globalPointer) box.removeEventListener('pointerleave', onLeave);
       // Free what we made, but keep the context: React's dev double mount hands the same canvas back.
       freeTargets();
