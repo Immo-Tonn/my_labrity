@@ -121,7 +121,7 @@ void main() {
 const DISPLAY = `${head}
 uniform sampler2D uPaint, uMask, uLow;
 uniform vec2 uPaintTexel, uMaskTexel;
-uniform float uDisp, uSeed, uTime, spill, still, tintK, outK, uWaveOn, uWaveT, uHold, uSplitY, uMob;
+uniform float uDisp, uSeed, uTime, spill, still, tintK, outK, uWaveOn, uWaveT, uHold, uSplitY, uMob, uLetters;
 uniform vec3 outline, c0, c1, c2, c3;
 // A chrome ramp: black, into the deep colour, up to the light one, and a white highlight at the top.
 vec3 ramp(vec3 deep, vec3 light, float x) {
@@ -182,7 +182,7 @@ void main() {
   float inside = texture(uMask, vUv).r;
   float ex = texture(uMask, vUv + vec2(uMaskTexel.x, 0.0)).r - texture(uMask, vUv - vec2(uMaskTexel.x, 0.0)).r;
   float ey = texture(uMask, vUv + vec2(0.0, uMaskTexel.y)).r - texture(uMask, vUv - vec2(0.0, uMaskTexel.y)).r;
-  float wa = waveA(vUv);
+  float wa = waveA(vUv) * uLetters;
   inside *= wa;
   float edge = smoothstep(0.2, 0.8, length(vec2(ex, ey))) * wa;
   vec4 data = paint(vUv);
@@ -781,6 +781,16 @@ export function FluidType({
       gl.uniform1f(u.uWaveT, waveBorn ? performance.now() - waveBorn : 0);
       gl.uniform1f(u.uHold, letterWave ? waveHold() : 0);
       gl.uniform1f(u.uMob, window.innerWidth < 768 ? 1 : 0);
+      gl.uniform1f(
+        u.uLetters,
+        anchorTo
+          ? parseFloat(
+              (
+                box.closest('.hrh-root') as HTMLElement | null
+              )?.style.getPropertyValue('--hrh-letters') || '1',
+            )
+          : 1,
+      );
       gl.uniform1f(u.uSplitY, splitY);
       // Aberration 50 is the original's dispersion of 0.1.
       gl.uniform1f(u.uDisp, (aberration / 100) * 0.2);
