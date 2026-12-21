@@ -43,14 +43,14 @@ void main(){
   float x = uv.x - 0.5;
   float ax = abs(x);
   // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
-  float arcY = 0.036 + 0.106 * (1.0 - pow(ax * 2.0, 2.0));
+  float arcY = 0.02 + 0.15 * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
   // the sun's glint creeps slowly from left to right (about 45 seconds), fading at the ends, then starts over
   float ph = fract(uT / 45.0 + 0.4);
   float fx = 0.1 + 0.8 * ph;
   float fAmp = smoothstep(0.0, 0.07, ph) * smoothstep(1.0, 0.93, ph);
   float fAx = mix(0.5, abs(uv.x - fx), fAmp);
-  float fArc = 0.036 + 0.106 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
+  float fArc = 0.02 + 0.15 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
   // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
   float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
   float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
@@ -64,7 +64,7 @@ void main(){
   // same strength on the left and the right, a little brighter in the middle; breathes slowly
   float k = (0.62 + 0.38 * (1.0 - smoothstep(0.0, 0.55, ax))) * (0.9 + 0.1 * sin(uT * 0.5 + ax * 6.0));
   float ad = abs(d);
-  float line = exp(-ad * 130.0);
+  float line = exp(-ad * 260.0);
   float halo = exp(-max(d, 0.0) * 12.0) * 0.30 + exp(-max(d, 0.0) * 40.0) * 0.5;
   float below = d < 0.0 ? exp(d * 15.0) * 0.30 : 0.0;
   vec3 col = vec3(0.006, 0.008, 0.016);
@@ -79,7 +79,7 @@ void main(){
   // the thin blue-white atmosphere right above the rim
   float atm = exp(-max(d - 0.004, 0.0) * 75.0) * smoothstep(-0.006, 0.0, d);
   col += vec3(0.30, 0.58, 1.0) * atm * 0.75 * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.5, fAx)));
-  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 420.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, fAx));
+  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 620.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, fAx));
   // a bright white-blue flare where the sun grazes the rim, with a faint cross of light
   vec2 fp = (uv - vec2(fx, fArc + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
   // narrower than before, same height
