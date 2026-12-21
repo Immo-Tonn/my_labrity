@@ -67,14 +67,14 @@ void main(){
   float line = exp(-ad * 260.0);
   float halo = exp(-max(d, 0.0) * 12.0) * 0.30 + exp(-max(d, 0.0) * 40.0) * 0.5;
   float below = d < 0.0 ? exp(d * 15.0) * 0.30 : 0.0;
-  vec3 col = vec3(0.006, 0.008, 0.016);
+  vec3 col = vec3(0.0);
   // deep space: a very faint blue-violet nebula haze, darker at the top
   float neb = n(uv * vec2(3.0, 2.0) + vec2(uT * 0.01, 0.0)) * n(uv * vec2(6.0, 4.0) - 3.0);
-  col += vec3(0.02, 0.03, 0.09) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.6 + 0.8 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.0));
+  col += vec3(0.006, 0.008, 0.02) * neb * 1.5 * smoothstep(0.1, 0.7, uv.y) * (0.6 + 0.8 * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.4)) * 2.0));
   // depth: a faint deep-blue glow far back in the middle of the sky, darker towards the edges
-  col += vec3(0.012, 0.025, 0.07) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 3.2);
+  col += vec3(0.004, 0.008, 0.022) * exp(-length((uv - vec2(0.5, 0.6)) * vec2(1.0, 1.5)) * 3.2);
   // the cool haze above the rim
-  col += vec3(0.03, 0.05, 0.11) * exp(-max(d, 0.0) * 3.0);
+  col += vec3(0.008, 0.013, 0.03) * exp(-max(d, 0.0) * 3.0);
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
   // the thin blue-white atmosphere right above the rim
   float atm = exp(-max(d - 0.004, 0.0) * 75.0) * smoothstep(-0.006, 0.0, d);
@@ -97,7 +97,7 @@ void main(){
 }`;
 
 const STILL =
-  'radial-gradient(70% 16% at 50% 100%, rgba(255,150,40,0.5) 0%, rgba(200,70,20,0.22) 45%, rgba(0,0,0,0) 100%), radial-gradient(90% 40% at 50% 100%, rgba(30,50,110,0.18) 0%, rgba(0,0,0,0) 100%), #020306';
+  'radial-gradient(70% 16% at 50% 100%, rgba(255,150,40,0.5) 0%, rgba(200,70,20,0.22) 45%, rgba(0,0,0,0) 100%), radial-gradient(90% 40% at 50% 100%, rgba(30,50,110,0.06) 0%, rgba(0,0,0,0) 100%), #000000';
 
 export default function HorizonBackdrop() {
   const ref = useRef<HTMLCanvasElement>(null);

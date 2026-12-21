@@ -525,7 +525,7 @@ export default function HelixRibbonHero({
       );
       const capH = cap * f;
       const left = -(bw * f) / 2 + (mobile ? 0 : W * 0.015);
-      const topY = H * (mobile ? -0.05 : -0.015) - (bh * f) / 2;
+      const topY = H * (mobile ? -0.1 : -0.015) - (bh * f) / 2;
       const place = (el: HTMLElement, x: number, capTop: number) => {
         el.style.fontSize = px(f / s);
         el.dataset.x = String(x / s);

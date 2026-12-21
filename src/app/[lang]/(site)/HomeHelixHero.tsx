@@ -127,7 +127,7 @@ export default function HomeHelixHero({
       bio={hero.description}
       scrollHint={scrollLabel}
       bioToggleLabel={BIO_TOGGLE_LABEL[lang] ?? BIO_TOGGLE_LABEL.en}
-      background="#020306"
+      background="#000000"
       foreground="#F7F7F5"
       fontHref={null}
       headlineFont="var(--font-intertight)"

@@ -344,6 +344,7 @@ export function FluidType({
     const box = host.current!;
     const el = canvas.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const coarse = matchMedia('(pointer: coarse)').matches;
     const gl = el.getContext('webgl2', {
       premultipliedAlpha: true,
       alpha: true,
@@ -671,6 +672,11 @@ export function FluidType({
       idle = moved > 0.5 ? 0 : idle + dt;
       // The original's brush: 0 to 70 CSS pixels, full size at 90 pixels a frame.
       let radius = brush * Math.min(moved / (brush > 70 ? 45 : 90), 1);
+      // On a touch screen the finger moves in short bursts: a bigger brush that never drops to nothing while touching.
+      if (coarse) {
+        radius *= 1.3;
+        if (pointing) radius = Math.max(radius, brush * 0.6);
+      }
       // a very fast flick gets a slightly smaller brush, so it doesn't swallow the screen
       radius *= 1 - 0.3 * Math.min(Math.max((moved - 60) / 100, 0), 1);
       if (!seen) radius = 0;
@@ -898,6 +904,23 @@ export function FluidType({
       if (inside) onMove(pe);
       else if (pointing) onLeave();
     };
+    // Touch: a finger that scrolls the page cancels its pointer events, so follow the touches themselves too.
+    const onTouch = (e: TouchEvent) => {
+      const t = e.touches[0];
+      if (t)
+        onGlobal({
+          clientX: t.clientX,
+          clientY: t.clientY,
+        } as unknown as Event);
+    };
+    const onTouchEnd = () => {
+      if (pointing) onLeave();
+    };
+    if (globalPointer) {
+      window.addEventListener('touchstart', onTouch, { passive: true });
+      window.addEventListener('touchmove', onTouch, { passive: true });
+      window.addEventListener('touchend', onTouchEnd, { passive: true });
+    }
     const pointerHost: EventTarget = globalPointer ? window : box;
     const moveHandler = (globalPointer ? onGlobal : onMove) as EventListener;
     pointerHost.addEventListener('pointermove', moveHandler);
@@ -921,6 +944,11 @@ export function FluidType({
       io.disconnect();
       ro.disconnect();
       pointerHost.removeEventListener('pointermove', moveHandler);
+      if (globalPointer) {
+        window.removeEventListener('touchstart', onTouch);
+        window.removeEventListener('touchmove', onTouch);
+        window.removeEventListener('touchend', onTouchEnd);
+      }
       if (!globalPointer) box.removeEventListener('pointerleave', onLeave);
       // Free what we made, but keep the context: React's dev double mount hands the same canvas back.
       freeTargets();
