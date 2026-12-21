@@ -43,14 +43,14 @@ void main(){
   float x = uv.x - 0.5;
   float ax = abs(x);
   // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
-  float arcY = 0.026 + 0.105 * (1.0 - pow(ax * 2.0, 2.0));
+  float arcY = 0.088 + 0.105 * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
   // the sun's glint creeps slowly from left to right (about 45 seconds), fading at the ends, then starts over
   float ph = fract(uT / 45.0 + 0.4);
   float fx = 0.1 + 0.8 * ph;
   float fAmp = smoothstep(0.0, 0.07, ph) * smoothstep(1.0, 0.93, ph);
   float fAx = mix(0.5, abs(uv.x - fx), fAmp);
-  float fArc = 0.026 + 0.105 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
+  float fArc = 0.088 + 0.105 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
   // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
   float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
   float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
