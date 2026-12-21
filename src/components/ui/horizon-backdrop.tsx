@@ -30,12 +30,12 @@ float starLayer(vec2 uv, float t, float cells, float thr, float size, float seed
 }
 float stars(vec2 uv, float t){
   // more stars towards the middle of the sky, so it reads as space opening up inwards
-  float mid = exp(-length((uv - vec2(0.5, 0.58)) * vec2(1.0, 1.5)) * 2.4);
+  float mid = exp(-length((uv - vec2(0.5, 0.56)) * vec2(1.0, 1.4)) * 1.9);
   // each depth drifts at its own tiny speed (parallax), the far ones the least
-  float s = starLayer(uv + vec2(t * 0.0004, 0.0), t, 170.0, 0.93 - 0.05 * mid, 0.09, 31.0) * 0.38
-          + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.07 * mid, 0.10, 0.0) * 0.55
-          + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.06 * mid, 0.11, 11.0) * 0.8
-          + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.035 * mid, 0.13, 23.0) * 1.0;
+  float s = starLayer(uv + vec2(t * 0.0004, 0.0), t, 170.0, 0.93 - 0.09 * mid, 0.09, 31.0) * 0.38
+          + starLayer(uv + vec2(t * 0.0007, 0.0), t, 90.0, 0.90 - 0.11 * mid, 0.10, 0.0) * 0.55
+          + starLayer(uv + vec2(t * 0.0011, 0.0), t, 48.0, 0.945 - 0.10 * mid, 0.11, 11.0) * 0.8
+          + starLayer(uv + vec2(t * 0.0016, 0.0), t, 22.0, 0.975 - 0.07 * mid, 0.13, 23.0) * 1.0;
   return s * smoothstep(0.16, 0.5, uv.y);
 }
 void main(){
@@ -45,6 +45,12 @@ void main(){
   // the horizon: a wide arc, level on both sides, highest in the middle, under the kicker line
   float arcY = 0.072 + 0.062 * (1.0 - pow(ax * 2.0, 2.0));
   float d = uv.y - arcY;
+  // the sun's glint creeps slowly from left to right (about two minutes), fading at the ends, then starts over
+  float ph = fract(uT / 120.0 + 0.4);
+  float fx = 0.1 + 0.8 * ph;
+  float fAmp = smoothstep(0.0, 0.07, ph) * smoothstep(1.0, 0.93, ph);
+  float fAx = mix(0.5, abs(uv.x - fx), fAmp);
+  float fArc = 0.072 + 0.062 * (1.0 - pow(abs(fx - 0.5) * 2.0, 2.0));
   // shimmer: the rim's colour drifts along the arc (gold, orange, copper, a little rose)
   float w = sin(ax * 5.0 - uT * 0.45) * 0.5 + 0.5;
   float w2 = sin(ax * 11.0 + uT * 0.3 + n(vec2(ax * 5.0, uT * 0.18)) * 3.0) * 0.5 + 0.5;
@@ -72,14 +78,14 @@ void main(){
   col += rim * (line * 1.25 + halo * 0.7 + below * 0.5) * k;
   // the thin blue-white atmosphere right above the rim
   float atm = exp(-max(d - 0.004, 0.0) * 75.0) * smoothstep(-0.006, 0.0, d);
-  col += vec3(0.30, 0.58, 1.0) * atm * 0.75 * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.5, ax)));
-  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 420.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, ax));
+  col += vec3(0.30, 0.58, 1.0) * atm * 0.75 * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.5, fAx)));
+  col += vec3(0.85, 0.93, 1.0) * exp(-ad * 420.0) * 0.55 * (1.0 - smoothstep(0.0, 0.5, fAx));
   // a bright white-blue flare where the sun grazes the rim, with a faint cross of light
-  vec2 fp = (uv - vec2(0.5, arcY + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
+  vec2 fp = (uv - vec2(fx, fArc + 0.012)) * vec2(uRes.x / uRes.y, 1.0);
   float fr = length(fp);
   float flare = exp(-fr * 16.0) * 0.55 + exp(-fr * 70.0) * 0.9;
   float cross = (exp(-abs(fp.y) * 90.0) * exp(-abs(fp.x) * 7.0) + exp(-abs(fp.x) * 90.0) * exp(-abs(fp.y) * 14.0)) * 0.28;
-  col += vec3(0.65, 0.82, 1.0) * (flare + cross) * (0.85 + 0.15 * sin(uT * 0.8));
+  col += vec3(0.65, 0.82, 1.0) * (flare + cross) * (0.85 + 0.15 * sin(uT * 0.8)) * fAmp;
   // the planet's body: nearly black, warm at the very edge
   if (d < 0.0) col *= mix(0.35, 1.0, exp(d * 9.0));
   col += vec3(0.95, 0.97, 1.0) * stars(uv, uT);

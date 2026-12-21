@@ -233,8 +233,9 @@ void main() {
   // tint on its soft edges; outside it the outline all but disappears.
   float w = fract((vUv.x - uTime * 0.25) / 1.5);
   float sweep = smoothstep(0.0, 0.14, w) * (1.0 - smoothstep(0.44, 0.6, w));
-  vec3 tint = mix(vec3(1.0, 0.8, 0.74), vec3(1.0), sweep);
-  float lineK = mix(0.1, 1.0, sweep);
+  // a steady outline (the travelling band made letters blink while they faded in and out)
+  vec3 tint = vec3(1.0);
+  float lineK = 0.8;
   vec3 line = outline * tint * lineK;
   rgb += line * edge * (1.0 - cover);
   // Under the glass the outline becomes a lit bevel.
@@ -473,13 +474,14 @@ export function FluidType({
 
     // Letter by letter: each letter fades in slowly, holds a long time, fades out slowly and is gone only briefly,
     // and the letters are offset in time, so the end of the line is still there while its start comes back.
-    const waveBorn = performance.now();
+    let waveBorn = 0; // starts with the first letters drawn, so they begin to appear right away
     const waveDelays: number[] = [];
     const waveAlpha = (delay: number) => {
       if (!letterWave || still) return 1;
       const root = box.closest('.hrh-root') as HTMLElement | null;
       const p = parseFloat(root?.style.getPropertyValue('--hrh-p') ?? '0') || 0;
-      const tt = (performance.now() - waveBorn - 500 - delay) / 10000;
+      if (!waveBorn) waveBorn = performance.now();
+      const tt = (performance.now() - waveBorn - delay) / 10000;
       let a = 0;
       if (tt >= 0) {
         const u = tt - Math.floor(tt);
