@@ -343,30 +343,6 @@ function StatsCounters({ items }: { items: StatItem[] }) {
 // Projects kept in the portfolio but not shown in the home hero/carousel.
 const HOME_HIDDEN = new Set(['/images/projects/privateD.webp']);
 
-const MOBILE_SHOTS = new Set([
-  'Granat.webp',
-  'apartament-demo.webp',
-  'auto-detailing.webp',
-  'beauty-salon-landing.webp',
-  'beautytime.webp',
-  'billyard.webp',
-  'hausarztpraxis-weber.webp',
-  'immo-tonn-hero.webp',
-  'lash-studio-demo.webp',
-  'logoped.webp',
-  'massage.webp',
-  'noform.webp',
-  'pizza-doner.webp',
-  'pizzeria.webp',
-  'privateD.webp',
-  'premium-consulting.webp',
-  'relax-massage.webp',
-  'seniorenbegleitung.webp',
-  'techfix.webp',
-  'tlsg.webp',
-  'werk.webp',
-]);
-
 const arrowCls =
   'transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5';
 
@@ -587,9 +563,9 @@ export default function HomePageClient({
                     kicker: `${String(i + 1).padStart(2, '0')}`,
                     href: project.href,
                     alt: `${project.title} Website Projekt`,
-                    image: MOBILE_SHOTS.has(base)
-                      ? `/images/projects/mobile/${base}`
-                      : project.image,
+                    // The cards are portrait: every project needs its own
+                    // 600x984 phone screenshot under the same file name.
+                    image: `/images/projects/mobile/${base}`,
                   };
                 })}
               footer={

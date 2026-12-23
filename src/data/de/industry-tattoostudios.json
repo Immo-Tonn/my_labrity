@@ -1,0 +1,188 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Tattoostudios in Münster | Labrity",
+    "description": "Website für Ihr Tattoostudio erstellen lassen: Artist-Portfolios, Stilfilter und Terminanfrage. Vergleichen Sie drei Designs als Live-Demo."
+  },
+  "hero": {
+    "kicker": "Website für Tattoostudios in Münster",
+    "title": "Ihr Stil soll schon vor der ersten Nachricht klar sein",
+    "description": "Wir gestalten und entwickeln Websites für Tattoostudios und einzelne Tätowierer in Münster und ganz Deutschland. Drei Konzepte zeigen, wie unterschiedlich ein Studio auftreten kann."
+  },
+  "imageAlt": "Startseite des Konzepts FORM INK mit orangefarbener Libelle zwischen hellen Buchstaben über einer dunklen Landschaft",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Was gehört auf die Homepage eines Tattoostudios?",
+    "description": "Auf Instagram rutscht eine gute Arbeit schnell nach unten. Auf der eigenen Website bleibt sie auffindbar, zusammen mit dem Stil, dem Namen des Artists und dem Weg zur Anfrage.",
+    "items": [
+      {
+        "title": "Portfolio nach Stil",
+        "description": "Fine Line, Blackwork oder Realism getrennt zeigen, mit frischen und abgeheilten Arbeiten"
+      },
+      {
+        "title": "Artists mit Profil",
+        "description": "Jeder Tätowierer bekommt eine eigene Seite, auch Gäste mit ihren Terminen"
+      },
+      {
+        "title": "Anfrage mit Substanz",
+        "description": "Motiv, Körperstelle, ungefähre Größe und Referenzbild gleich im Formular abfragen"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "FORM INK, MASSE und BLEIBT",
+    "description": "Drei eigene Designkonzepte für Tattoostudios. Öffnen Sie die Demos und vergleichen Sie, welcher Aufbau zu Ihrer Arbeitsweise passt.",
+    "facts": [
+      {
+        "title": "Mehrere Artists unter einem Dach",
+        "description": "FORM INK ordnet die Arbeiten nach Fine Line, Blackwork, Abstract und Micro Realism. Drei Artist-Profile führen zur passenden Person."
+      },
+      {
+        "title": "Großflächige Tattoos",
+        "description": "MASSE zeigt Sleeves und Backpieces bildfüllend in Schwarz-Weiß und erklärt, was vor einem Cover-up zu besprechen ist."
+      },
+      {
+        "title": "Fine Line im Magazinstil",
+        "description": "BLEIBT verbindet ruhige Bildseiten mit einem kleinen Tattoo-Lexikon für Menschen vor ihrem ersten Termin."
+      }
+    ],
+    "button": "Demo öffnen",
+    "note": "Eigene Konzepte zur Veranschaulichung, keine Kundenaufträge."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Bausteine für Ihre Tattoo-Website",
+    "description": "Ein einzelner Artist braucht weniger als ein Studio mit Gastplätzen. Wir stellen zusammen, was zu Ihnen passt.",
+    "items": [
+      {
+        "title": "Galerie mit Filter",
+        "description": "Arbeiten nach Stil, Artist oder Körperstelle finden, mit Bildern in guter Auflösung und kurzen Ladezeiten"
+      },
+      {
+        "title": "Terminanfrage",
+        "description": "Alle Angaben in einem Formular statt in vielen Direktnachrichten. Auf Wunsch binden wir Ihren Buchungskalender ein"
+      },
+      {
+        "title": "Flash und Wannados",
+        "description": "Freie Motive zeigen und vergebene kennzeichnen"
+      },
+      {
+        "title": "Guest Spots",
+        "description": "Zeiträume, Profile und Links Ihrer Gäste an einem Ort"
+      },
+      {
+        "title": "Ablauf und Nachsorge",
+        "description": "Beratung, Anzahlung, Terminverschiebung und Pflege nach Ihren Studioregeln erklären"
+      },
+      {
+        "title": "Lokale Suche",
+        "description": "Seitentitel, Texte und strukturierte Daten, abgestimmt auf Ihr Google-Unternehmensprofil"
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Ihre Arbeiten bleiben die Hauptsache",
+    "description": "Wir verwenden Ihre eigenen Fotos und keine fremden Tattoos als Referenz. Für erkennbare Personen brauchen Sie deren Einwilligung. Einen bestimmten Platz bei Google kann niemand seriös garantieren."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Weitere Möglichkeiten",
+    "items": [
+      {
+        "label": "Sie führen ein Beauty- oder Lash-Studio?",
+        "linkLabel": "Website für Beauty-Studio",
+        "href": "/website-fuer-beauty-studio"
+      },
+      {
+        "label": "Webdesign in Münster",
+        "linkLabel": "Mehr zum Design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Fragen zur Website für Tattoostudios",
+    "items": [
+      {
+        "question": "Was kostet eine Website für ein Tattoostudio?",
+        "answer": "Das hängt davon ab, wie viele Artists, Galerien und Sprachen Sie brauchen. Eine einzelne Seite mit Portfolio und Anfrage ist schneller umgesetzt als eine Website mit Filtern und Buchungskalender. Unsere Pakete stehen auf der Preisseite, ein Angebot erhalten Sie nach dem ersten Gespräch."
+      },
+      {
+        "question": "Wer erstellt Websites für Tätowierer in Münster?",
+        "answer": "Labrity ist ein Webstudio in Münster. Wir übernehmen Webdesign, Entwicklung und die technische Grundlage für Google. Mit Studios in anderen Städten arbeiten wir online zusammen."
+      },
+      {
+        "question": "Brauche ich als Tätowierer neben Instagram eine eigene Homepage?",
+        "answer": "Instagram zeigt, was gerade aktuell ist. Auf Ihrer Homepage finden Interessierte alle Arbeiten eines Stils, Ihre Regeln und das Anfrageformular, auch ohne Konto. Der Link in Ihrer Bio kann direkt dorthin führen."
+      },
+      {
+        "question": "Ich eröffne ein Tattoostudio. Kann die Website vorher online gehen?",
+        "answer": "Ja. Für den Anfang reichen Studioname, Stadt, Eröffnungstermin, einige eigene Arbeiten und ein Kontaktformular. Räume und Anfahrt ergänzen wir, sobald alles fertig ist."
+      },
+      {
+        "question": "Können Kunden online einen Tattoo-Termin buchen?",
+        "answer": "Für individuelle Motive empfehlen wir eine Anfrage, weil Sie den Aufwand erst einschätzen müssen. Beratungstermine mit fester Dauer lassen sich über einen eingebundenen Kalender direkt buchen."
+      },
+      {
+        "question": "Kann ich eines der drei Tattoo-Designs übernehmen?",
+        "answer": "Ja. Wir passen Schrift, Farben und Aufbau an Ihr Studio an und verwenden Ihre Arbeiten. Sie können Elemente auch kombinieren, etwa den Stilfilter von FORM INK mit dem ruhigen Layout von BLEIBT."
+      },
+      {
+        "question": "Wie wird mein Tattoostudio in Münster bei Google gefunden?",
+        "answer": "Wir beschreiben Ihre Stile auf eigenen Seiten, nennen Stadt und Stadtteil und gleichen die Angaben mit Ihrem Google-Unternehmensprofil ab. Aussagekräftige Bildbeschreibungen helfen auch in der Bildersuche."
+      },
+      {
+        "question": "Sind FORM INK, MASSE und BLEIBT echte Studios?",
+        "answer": "Nein. Es sind drei Konzeptprojekte, mit denen wir verschiedene Richtungen für Tattoo-Websites zeigen."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Passende Ratgeber",
+    "items": [
+      {
+        "label": "Wie Buchungs- und Verwaltungssoftware kleinen Betrieben hilft",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/terminbuchung-verwaltung-software-kleine-betriebe"
+      },
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihre Tattoo-Website planen",
+    "description": "Schicken Sie uns Ihren Studionamen, Ihre Stadt und einige Arbeiten. Sagen Sie uns auch, welches der drei Konzepte Ihrem Stil am nächsten kommt.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  },
+  "answer": "Eine Website für ein Tattoostudio zeigt Arbeiten nach Stil und Artist, erklärt den Ablauf bis zum Termin und sammelt in der Anfrage Motiv, Körperstelle und Größe. So lässt sich der Aufwand vor der Beratung besser einschätzen."
+}

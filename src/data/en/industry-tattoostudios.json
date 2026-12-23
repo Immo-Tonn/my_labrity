@@ -1,0 +1,188 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Websites for Tattoo Studios in Münster | Labrity",
+    "description": "Tattoo studio web design in Germany: artist portfolios, style filters and appointment requests. Compare three live design concepts."
+  },
+  "hero": {
+    "kicker": "Website for tattoo studios in Münster",
+    "title": "Make your style clear before the first message",
+    "description": "We design and build websites for tattoo studios and independent artists in Münster and across Germany. Three concepts show how differently a studio can present itself."
+  },
+  "imageAlt": "Homepage of the FORM INK concept with an orange dragonfly between pale letters above a dark landscape",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What belongs on a tattoo studio website?",
+    "description": "On Instagram, a good piece soon slips down the feed. On your own website people can still find it, along with the style, the artist’s name and a way to ask about it.",
+    "items": [
+      {
+        "title": "Portfolio by style",
+        "description": "Show fine line, blackwork or realism separately, with fresh and healed work"
+      },
+      {
+        "title": "Artist profiles",
+        "description": "Give each artist a page, including guests and their dates"
+      },
+      {
+        "title": "Useful requests",
+        "description": "Ask for the idea, placement, approximate size and reference image in the form"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "FORM INK, MASSE and BLEIBT",
+    "description": "Three design concepts of our own for tattoo studios. Open the demos and see which structure suits the way you work.",
+    "facts": [
+      {
+        "title": "Several artists under one roof",
+        "description": "FORM INK sorts work into Fine Line, Blackwork, Abstract and Micro Realism. Three artist profiles lead to the right person."
+      },
+      {
+        "title": "Large-scale tattoos",
+        "description": "MASSE shows sleeves and back pieces full screen in black and white and explains what to discuss before a cover-up."
+      },
+      {
+        "title": "Fine line with a magazine feel",
+        "description": "BLEIBT pairs quiet picture pages with a short tattoo glossary for people planning their first appointment."
+      }
+    ],
+    "button": "Open demo",
+    "note": "Our own demonstration concepts, not client commissions."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for your tattoo website",
+    "description": "An independent artist needs less than a studio with guest spots. We put together what suits you.",
+    "items": [
+      {
+        "title": "Filterable gallery",
+        "description": "Find work by style, artist or placement, with sharp images and short loading times"
+      },
+      {
+        "title": "Appointment requests",
+        "description": "All the details in one form instead of many direct messages. We can add your booking calendar"
+      },
+      {
+        "title": "Flash designs",
+        "description": "Show available designs and mark the ones already taken"
+      },
+      {
+        "title": "Guest spots",
+        "description": "Dates, profiles and links for your guests in one place"
+      },
+      {
+        "title": "Process and aftercare",
+        "description": "Explain consultations, deposits, rescheduling and aftercare according to your studio rules"
+      },
+      {
+        "title": "Local search",
+        "description": "Page titles, copy and structured data that match your Google Business Profile"
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be clear",
+    "title": "Your work stays in focus",
+    "description": "We use your own photos and never present someone else’s tattoos as your work. You need consent from anyone who can be recognised. Nobody can seriously guarantee a specific position on Google."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Other options",
+    "items": [
+      {
+        "label": "Do you run a beauty or lash studio?",
+        "linkLabel": "Website for a beauty studio",
+        "href": "/website-fuer-beauty-studio"
+      },
+      {
+        "label": "Web design in Münster",
+        "linkLabel": "Explore web design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions about tattoo studio websites",
+    "items": [
+      {
+        "question": "How much does a tattoo studio website cost?",
+        "answer": "It depends on how many artists, galleries and languages you need. A single page with a portfolio and request form takes less time than a site with filters and a booking calendar. Our packages are on the pricing page, and you receive a quote after the first call."
+      },
+      {
+        "question": "Who builds websites for tattoo artists in Münster?",
+        "answer": "Labrity is a web studio in Münster. We handle web design, development and the technical basis for Google. We work online with studios in other cities."
+      },
+      {
+        "question": "Do I need a website as well as Instagram?",
+        "answer": "Instagram shows what is new. On your website people can find all your work in one style, your rules and the request form, even without an account. The link in your bio can lead straight there."
+      },
+      {
+        "question": "I am opening a tattoo studio. Can the website go live first?",
+        "answer": "Yes. A studio name, city, opening date, a few of your own pieces and a contact form are enough to begin. We add photos of the space and directions once everything is ready."
+      },
+      {
+        "question": "Can clients book a tattoo appointment online?",
+        "answer": "For custom work we recommend a request, because you need to estimate the time first. Consultations with a fixed length can be booked directly through an embedded calendar."
+      },
+      {
+        "question": "Can I use one of the three tattoo designs?",
+        "answer": "Yes. We adapt the type, colours and structure to your studio and use your work. You can also combine elements, such as the FORM INK style filter with the quieter BLEIBT layout."
+      },
+      {
+        "question": "How will people find my tattoo studio on Google?",
+        "answer": "We describe your styles on their own pages, name your city and district and match the details with your Google Business Profile. Meaningful image descriptions also help in image search."
+      },
+      {
+        "question": "Are FORM INK, MASSE and BLEIBT real studios?",
+        "answer": "No. They are three concept projects that show different directions for tattoo websites."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "Further reading",
+    "items": [
+      {
+        "label": "How booking and management software helps small businesses",
+        "linkLabel": "Read article",
+        "href": "/blog/terminbuchung-verwaltung-software-kleine-betriebe"
+      },
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Plan your tattoo website",
+    "description": "Send us your studio name, your city and a few pieces of your work. Tell us which of the three concepts feels closest to your style.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "A tattoo studio website shows work by style and artist, explains the steps before an appointment and collects the idea, placement and size in one request. This makes it easier to estimate the work before a consultation."
+}
