@@ -11,6 +11,9 @@ export type IndustryConfig = {
   // Alternatively a fixed address without language versions (real site or a
   // demo that has no /de, /en ... paths).
   demoBase?: string;
+  // Pages with several concept projects: one entry per item of
+  // `example.facts`, in the same order. Same language versions as demoLangs.
+  showcase?: ReadonlyArray<{ name: string; image: string; demoHost: string }>;
 };
 
 // Niche landing pages for industries. Each page targets "website for <industry>
@@ -155,6 +158,37 @@ export const INDUSTRIES = {
     demoHost: 'clima-pi-ten',
     demoLangs: ['de', 'en', 'ru'],
   },
+  pflegedienste: {
+    path: '/website-fuer-pflegedienste',
+    dataFile: 'industry-pflegedienste',
+    image: { src: '/images/projects/handwarm.webp', width: 1600, height: 900 },
+    demoHost: 'handwarm',
+    demoLangs: ['de', 'en', 'ru'],
+  },
+  tattoostudios: {
+    path: '/website-fuer-tattoostudios',
+    dataFile: 'industry-tattoostudios',
+    image: { src: '/images/projects/form-ink.webp', width: 1600, height: 900 },
+    demoHost: 'form-ink',
+    demoLangs: ['de', 'en', 'ru'],
+    showcase: [
+      {
+        name: 'FORM INK',
+        image: '/images/projects/form-ink.webp',
+        demoHost: 'form-ink',
+      },
+      {
+        name: 'MASSE',
+        image: '/images/projects/masse.webp',
+        demoHost: 'masse-film',
+      },
+      {
+        name: 'BLEIBT',
+        image: '/images/projects/bleibt.webp',
+        demoHost: 'bleibt-magazin',
+      },
+    ],
+  },
 } as const satisfies Record<string, IndustryConfig>;
 
 export type IndustrySlug = keyof typeof INDUSTRIES;
@@ -166,11 +200,23 @@ const DEMO_LANG: Record<Language, 'de' | 'en' | 'ru' | 'uk'> = {
   ua: 'uk',
 };
 
+function demoPath(config: IndustryConfig, lang: Language) {
+  const want = DEMO_LANG[lang];
+  return (config.demoLangs ?? []).includes(want) ? want : 'de';
+}
+
 export function industryDemoUrl(slug: IndustrySlug, lang: Language) {
   const config: IndustryConfig = INDUSTRIES[slug];
   if (config.demoBase) return config.demoBase;
 
-  const want = DEMO_LANG[lang];
-  const path = (config.demoLangs ?? []).includes(want) ? want : 'de';
-  return `https://${config.demoHost}.vercel.app/${path}`;
+  return `https://${config.demoHost}.vercel.app/${demoPath(config, lang)}`;
+}
+
+export function industryShowcase(slug: IndustrySlug, lang: Language) {
+  const config: IndustryConfig = INDUSTRIES[slug];
+  return config.showcase?.map(({ name, image, demoHost }) => ({
+    name,
+    image,
+    href: `https://${demoHost}.vercel.app/${demoPath(config, lang)}`,
+  }));
 }

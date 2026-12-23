@@ -78,10 +78,13 @@ export default function IndustryPageClient({
   initialData,
   demoUrl,
   image,
+  showcase,
 }: {
   initialData: IndustryPageData;
   demoUrl: string;
   image: { src: string; width: number; height: number };
+  // Several concept projects, matched to `example.facts` by position.
+  showcase?: { name: string; image: string; href: string }[];
 }) {
   const content = initialData;
 
@@ -224,8 +227,30 @@ export default function IndustryPageClient({
           </div>
 
           <div className="mt-12 grid gap-8 md:grid-cols-3">
-            {content.example.facts.map(item => (
+            {content.example.facts.map((item, index) => (
               <div key={item.title} className="border-t border-white/20 pt-6">
+                {showcase?.[index] && (
+                  <a
+                    href={showcase[index].href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${content.example.button}: ${showcase[index].name}`}
+                    className="group relative mb-6 block overflow-hidden border border-white/20"
+                  >
+                    <Image
+                      src={showcase[index].image}
+                      alt={`${showcase[index].name}: ${item.title}`}
+                      width={1600}
+                      height={900}
+                      sizes="(min-width: 768px) 33vw, 100vw"
+                      className="h-auto w-full transition duration-700 group-hover:scale-[1.015]"
+                    />
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-2 bg-white px-3 py-2 font-montserrat text-[11px] font-semibold uppercase tracking-[0.12em] text-black">
+                      {showcase[index].name}
+                      <ArrowUpRight size={14} strokeWidth={1.8} />
+                    </span>
+                  </a>
+                )}
                 <h3 className="font-tenor text-[24px] leading-[1.1] tracking-[-0.02em]">
                   {item.title}
                 </h3>
@@ -237,15 +262,17 @@ export default function IndustryPageClient({
           </div>
 
           <div className="mt-12 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
-            <a
-              href={demoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[56px] items-center justify-center gap-2 border border-white bg-white px-8 font-montserrat text-[14px] font-semibold uppercase tracking-[0.08em] text-black transition duration-300 hover:-translate-y-[1px]"
-            >
-              {content.example.button}
-              <ArrowUpRight size={16} strokeWidth={1.8} />
-            </a>
+            {!showcase && (
+              <a
+                href={demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[56px] items-center justify-center gap-2 border border-white bg-white px-8 font-montserrat text-[14px] font-semibold uppercase tracking-[0.08em] text-black transition duration-300 hover:-translate-y-[1px]"
+              >
+                {content.example.button}
+                <ArrowUpRight size={16} strokeWidth={1.8} />
+              </a>
+            )}
             <p className="font-montserrat text-[12px] uppercase leading-6 tracking-[0.14em] text-white/50">
               {content.example.note}
             </p>

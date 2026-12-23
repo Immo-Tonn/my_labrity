@@ -42,6 +42,8 @@ const INDUSTRIES = [
     'parfuemmarken',
     'solarteure',
     'klimaanlagenbauer',
+    'pflegedienste',
+    'tattoostudios',
     'malerbetrieb',
     'immobilienmakler',
     'unternehmensberater',

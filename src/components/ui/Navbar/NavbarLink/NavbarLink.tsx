@@ -25,6 +25,8 @@ const PARENT_SECTION: Record<string, string> = {
   '/website-fuer-parfuemmarken': '/services',
   '/website-fuer-solarteure': '/services',
   '/website-fuer-klimaanlagenbauer': '/services',
+  '/website-fuer-pflegedienste': '/services',
+  '/website-fuer-tattoostudios': '/services',
   '/website-fuer-malerbetrieb': '/services',
   '/website-fuer-immobilienmakler': '/services',
   '/website-fuer-unternehmensberater': '/services',
