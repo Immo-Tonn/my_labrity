@@ -199,7 +199,8 @@
       "Handwarm": "Догляд удома",
       "FORM INK": "Тату-студія",
       "MASSE": "Тату-студія",
-      "BLEIBT": "Тату-студія"
+      "BLEIBT": "Тату-студія",
+      "ERKER Immobilien": "Нерухомість"
     },
     "blackSection": {
       "kicker": "У розробці",
@@ -482,6 +483,16 @@
         "kind": "concept",
         "detailLabel": "Сайт для тату-студії",
         "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "ERKER Immobilien",
+        "description": "Концепт для агентства нерухомості: власник дізнається приблизний діапазон ціни, покупець рахує витрати й фінансування та фільтрує об’єкти. Три мови.",
+        "imageVariant": "second",
+        "image": "/images/projects/erker.webp",
+        "href": "https://immobilien-demo-rouge.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайти для рієлторів",
+        "detailHref": "/website-fuer-immobilienmakler"
       }
     ],
     "h1": "Портфоліо: приклади вебдизайну та проєкти"

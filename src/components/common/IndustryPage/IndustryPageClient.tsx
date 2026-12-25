@@ -234,7 +234,7 @@ export default function IndustryPageClient({
                     href={showcase[index].href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`${content.example.button}: ${showcase[index].name}`}
+                    aria-label={`${showcase[index].name}: ${item.title}`}
                     className="group relative mb-6 block overflow-hidden border border-white/20"
                   >
                     <Image
@@ -243,7 +243,7 @@ export default function IndustryPageClient({
                       width={1600}
                       height={900}
                       sizes="(min-width: 768px) 33vw, 100vw"
-                      className="h-auto w-full transition duration-700 group-hover:scale-[1.015]"
+                      className="aspect-video w-full object-cover object-left-top transition duration-700 group-hover:scale-[1.015]"
                     />
                     <span className="absolute bottom-3 right-3 inline-flex items-center gap-2 bg-white px-3 py-2 font-montserrat text-[11px] font-semibold uppercase tracking-[0.12em] text-black">
                       {showcase[index].name}

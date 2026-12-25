@@ -176,7 +176,8 @@
       "Handwarm": "Ambulante Pflege",
       "FORM INK": "Tattoostudio",
       "MASSE": "Tattoostudio",
-      "BLEIBT": "Tattoostudio"
+      "BLEIBT": "Tattoostudio",
+      "ERKER Immobilien": "Immobilien"
     },
     "blackSection": {
       "kicker": "In Entwicklung",
@@ -459,6 +460,16 @@
         "kind": "concept",
         "detailLabel": "Website für Tattoostudios",
         "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "ERKER Immobilien",
+        "description": "Konzept für ein Immobilienbüro: Eigentümer ermitteln eine grobe Preisspanne, Käufer rechnen Nebenkosten und Finanzierung durch und filtern Objekte, in drei Sprachen.",
+        "imageVariant": "second",
+        "image": "/images/projects/erker.webp",
+        "href": "https://immobilien-demo-rouge.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Websites für Immobilienmakler",
+        "detailHref": "/website-fuer-immobilienmakler"
       }
     ],
     "h1": "Portfolio: Webdesign-Beispiele und Referenzprojekte"
