@@ -114,6 +114,11 @@
         "label": "How should I organise my homepage?",
         "linkLabel": "Web design in Münster",
         "href": "/webdesign"
+      },
+      {
+        "label": "Do you run a home care service?",
+        "linkLabel": "Websites for home care services",
+        "href": "/website-fuer-pflegedienste"
       }
     ]
   },

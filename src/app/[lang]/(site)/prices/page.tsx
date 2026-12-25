@@ -13,11 +13,10 @@ const PATH = '/prices';
 
 type PageParams = { lang: string };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const prices = await getData('prices', params.lang);
@@ -44,7 +43,10 @@ export async function generateMetadata({
   };
 }
 
-export default async function PricesPage({ params }: { params: PageParams }) {
+export default async function PricesPage(props: {
+  params: Promise<PageParams>;
+}) {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const initialData: PricesData = await getData('prices', params.lang);

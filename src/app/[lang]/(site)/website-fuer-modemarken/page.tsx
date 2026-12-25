@@ -51,11 +51,10 @@ const META: Record<Language, { title: string; description: string }> = {
 
 type PageParams = { lang: string };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const { title, description } = META[params.lang];
@@ -73,11 +72,10 @@ export async function generateMetadata({
   };
 }
 
-export default async function FashionBrandsPage({
-  params,
-}: {
-  params: PageParams;
+export default async function FashionBrandsPage(props: {
+  params: Promise<PageParams>;
 }) {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const initialData: FashionBrandsData = await getData(

@@ -50,11 +50,10 @@ const META: Record<
 
 type PageParams = { lang: string };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const { title, description } = META[params.lang];
@@ -72,7 +71,10 @@ export async function generateMetadata({
   };
 }
 
-export default async function ProcessPage({ params }: { params: PageParams }) {
+export default async function ProcessPage(props: {
+  params: Promise<PageParams>;
+}) {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const initialData: ProcessData = await getData('process', params.lang);

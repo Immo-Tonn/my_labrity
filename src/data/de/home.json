@@ -172,7 +172,12 @@
       "Malerarbeiten und Böden": "Handwerk & Malerei",
       "NÉBULE": "Parfümerie",
       "Sone": "Photovoltaik",
-      "Frostwerk": "Kälte- und Klimatechnik"
+      "Frostwerk": "Kälte- und Klimatechnik",
+      "Handwarm": "Ambulante Pflege",
+      "FORM INK": "Tattoostudio",
+      "MASSE": "Tattoostudio",
+      "BLEIBT": "Tattoostudio",
+      "ERKER Immobilien": "Immobilien"
     },
     "blackSection": {
       "kicker": "In Entwicklung",
@@ -415,6 +420,56 @@
         "kind": "concept",
         "detailLabel": "Website für Klimaanlagenbauer",
         "detailHref": "/website-fuer-klimaanlagenbauer"
+      },
+      {
+        "title": "Handwarm",
+        "description": "Konzept für einen ambulanten Pflegedienst mit Hilfe-Finder, Kostenrechner nach Pflegegrad, vergrößerbarer Schrift und Karriereseite, in drei Sprachen.",
+        "imageVariant": "second",
+        "image": "/images/projects/handwarm.webp",
+        "href": "https://handwarm.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Pflegedienste",
+        "detailHref": "/website-fuer-pflegedienste"
+      },
+      {
+        "title": "FORM INK",
+        "description": "Konzept für ein Tattoostudio mit mehreren Artists: Arbeiten nach Stil filtern, drei Profile kennenlernen und einen Termin anfragen.",
+        "imageVariant": "first",
+        "image": "/images/projects/form-ink.webp",
+        "href": "https://form-ink.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Tattoostudios",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "MASSE",
+        "description": "Konzept für großflächige Tattoos: bildfüllendes Schwarz-Weiß-Porträt, Sleeves, Backpieces und Cover-ups mit Weg zur Beratung.",
+        "imageVariant": "second",
+        "image": "/images/projects/masse.webp",
+        "href": "https://masse-film.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Tattoostudios",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "BLEIBT",
+        "description": "Konzept für ein Fine-Line-Atelier im Magazinstil, mit ruhigen Bildseiten und einem kleinen Tattoo-Lexikon.",
+        "imageVariant": "first",
+        "image": "/images/projects/bleibt.webp",
+        "href": "https://bleibt-magazin.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Website für Tattoostudios",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "ERKER Immobilien",
+        "description": "Konzept für ein Immobilienbüro: Eigentümer ermitteln eine grobe Preisspanne, Käufer rechnen Nebenkosten und Finanzierung durch und filtern Objekte, in drei Sprachen.",
+        "imageVariant": "second",
+        "image": "/images/projects/erker.webp",
+        "href": "https://immobilien-demo-rouge.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Websites für Immobilienmakler",
+        "detailHref": "/website-fuer-immobilienmakler"
       }
     ],
     "h1": "Portfolio: Webdesign-Beispiele und Referenzprojekte"

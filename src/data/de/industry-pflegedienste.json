@@ -1,0 +1,188 @@
+{
+  "breadcrumbParentLabel": "Leistungen",
+  "meta": {
+    "title": "Website für Pflegedienste in Münster | Labrity",
+    "description": "Website für Ihren Pflegedienst erstellen lassen: verständliche Leistungen, gut lesbare Seiten, Rückruf und Karriereseite. Mit dem Konzept Handwarm."
+  },
+  "hero": {
+    "kicker": "Website für Pflegedienste in Münster",
+    "title": "Angehörige finden Hilfe, Pflegekräfte einen Arbeitgeber",
+    "description": "Sie gründen einen ambulanten Pflegedienst oder möchten Ihre Homepage erneuern? Wir gestalten und entwickeln Websites für Pflegedienste in Münster, im Münsterland und in ganz Deutschland."
+  },
+  "imageAlt": "Startseite des Konzepts Handwarm: Eine Pflegerin hält die Hand einer lachenden Seniorin",
+  "needs": {
+    "kicker": "Worauf es ankommt",
+    "title": "Was muss die Homepage eines Pflegedienstes leisten?",
+    "description": "Viele Angehörige suchen erst, wenn es schnell gehen muss, etwa nach einem Krankenhausaufenthalt. Sie möchten wissen, ob Sie in ihrem Stadtteil arbeiten, was Sie übernehmen und wen sie anrufen können.",
+    "items": [
+      {
+        "title": "Leistungen in klarer Sprache",
+        "description": "Grundpflege, Behandlungspflege und Betreuung so beschreiben, dass Familien sie ohne Vorwissen verstehen"
+      },
+      {
+        "title": "Gut lesbar für alle",
+        "description": "Große Schrift, kräftige Kontraste und Bedienung per Tastatur, auf dem Smartphone wie am Rechner"
+      },
+      {
+        "title": "Zwei klare Wege",
+        "description": "Familien kommen zum Rückruf, Pflegekräfte zur Karriereseite"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Konzeptprojekt",
+    "title": "Handwarm",
+    "description": "Handwarm ist unser Konzept für die Website eines ambulanten Pflegedienstes. Es zeigt, wie Angehörige Schritt für Schritt zur passenden Hilfe finden.",
+    "facts": [
+      {
+        "title": "Hilfe-Finder",
+        "description": "Besucher tippen an, was gerade schwerfällt, und sehen, welche Unterstützung dazu passt"
+      },
+      {
+        "title": "Kostenrechner",
+        "description": "Ein Rechner zeigt nach Pflegegrad, welche Beträge die Pflegekasse übernimmt"
+      },
+      {
+        "title": "Schrift vergrößern",
+        "description": "Eine Taste macht den Text auf jeder Seite größer"
+      }
+    ],
+    "button": "Handwarm ansehen",
+    "note": "Konzept zur Veranschaulichung, kein Kundenauftrag. Die Personenbilder sind KI-Symbolbilder."
+  },
+  "offer": {
+    "kicker": "Was wir umsetzen",
+    "title": "Bausteine für Ihre Pflegedienst-Website",
+    "description": "Sie wählen, was Sie zum Start brauchen. Weitere Seiten lassen sich später ergänzen.",
+    "items": [
+      {
+        "title": "Leistungsseiten",
+        "description": "Eigene Seiten für Grundpflege, Behandlungspflege, Verhinderungspflege oder Betreuung, passend zu Ihrem Angebot"
+      },
+      {
+        "title": "Einsatzgebiet",
+        "description": "Orte und Stadtteile, die Ihr Team wirklich anfährt, etwa Gievenbeck, Hiltrup oder Telgte"
+      },
+      {
+        "title": "Pflegegrade und Kosten",
+        "description": "Verständliche Erklärungen, auf Wunsch mit Rechner. Die Beträge prüfen wir vor dem Start gemeinsam mit Ihnen"
+      },
+      {
+        "title": "Rückruf",
+        "description": "Ein kurzes Formular mit Name, Telefonnummer und Wunschzeit, ohne Gesundheitsdaten abzufragen"
+      },
+      {
+        "title": "Karriereseite",
+        "description": "Arbeitszeiten, Touren und Team zeigen, dazu eine Bewerbung in wenigen Schritten"
+      },
+      {
+        "title": "Lokale Suche",
+        "description": "Seitentitel, Texte und strukturierte Daten, abgestimmt auf Ihr Google-Unternehmensprofil"
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "Ehrlich gesagt",
+    "title": "Echte Menschen schaffen Vertrauen",
+    "description": "Fotos Ihres Teams und die Namen der Ansprechpersonen sagen mehr als jedes Werbeversprechen. Bewertungen und Auszeichnungen zeigen wir nur, wenn es sie wirklich gibt. Einen bestimmten Platz bei Google kann niemand seriös garantieren."
+  },
+  "disambiguation": {
+    "kicker": "Sie suchen etwas anderes?",
+    "title": "Weitere Möglichkeiten",
+    "items": [
+      {
+        "label": "Sie führen eine Arztpraxis?",
+        "linkLabel": "Website für Arztpraxis",
+        "href": "/website-fuer-arztpraxis"
+      },
+      {
+        "label": "Webdesign in Münster",
+        "linkLabel": "Mehr zum Design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Sie brauchen eine allgemeine Unternehmenswebsite?",
+        "linkLabel": "Mehr zu Website erstellen lassen",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interessiert an Preisen und Paketen?",
+        "linkLabel": "Preise & Pakete ansehen",
+        "href": "/prices"
+      },
+      {
+        "label": "Sie möchten weitere Arbeiten sehen?",
+        "linkLabel": "Portfolio ansehen",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Häufige Fragen",
+    "title": "Fragen zur Website für Pflegedienste",
+    "items": [
+      {
+        "question": "Was kostet eine Website für einen Pflegedienst?",
+        "answer": "Das hängt von Seitenzahl, Sprachen und Funktionen ab. Eine Startseite mit Leistungen, Einsatzgebiet und Rückruf ist ein kleineres Projekt als eine Website mit Karrierebereich und Kostenrechner. Unsere Pakete finden Sie auf der Preisseite, ein Angebot erhalten Sie nach dem ersten Gespräch."
+      },
+      {
+        "question": "Wer erstellt Websites für Pflegedienste in Münster?",
+        "answer": "Labrity ist ein Webstudio in Münster. Wir übernehmen Konzept, Webdesign, Entwicklung und die technische Grundlage für Google. Mit Pflegediensten außerhalb des Münsterlands arbeiten wir online zusammen."
+      },
+      {
+        "question": "Ich möchte einen Pflegedienst gründen. Wann brauche ich eine Homepage?",
+        "answer": "Am besten, bevor Sie die ersten Familien und Pflegekräfte ansprechen. Für den Anfang genügt oft eine kompakte Seite mit Leistungen, Einsatzgebiet und Kontakt. Wächst Ihr Dienst, bauen wir sie aus."
+      },
+      {
+        "question": "Kann die Website bei der Suche nach Pflegekräften helfen?",
+        "answer": "Ja. Eine Karriereseite beantwortet Fragen zu Schichten, Touren, Einarbeitung und Team. Interessierte melden sich über ein kurzes Formular, ohne sofort alle Unterlagen hochzuladen. Wie viele Bewerbungen kommen, können wir nicht zusagen."
+      },
+      {
+        "question": "Muss die Website eines Pflegedienstes barrierefrei sein?",
+        "answer": "Gut lesbare Texte, starke Kontraste und Tastaturbedienung helfen vielen Ihrer Besucher, unabhängig von einer gesetzlichen Pflicht. Ob das Barrierefreiheitsstärkungsgesetz für Ihren Dienst gilt, klären Sie bitte rechtlich."
+      },
+      {
+        "question": "Wie finden Angehörige unseren Pflegedienst bei Google?",
+        "answer": "Wir nennen Ihr tatsächliches Einsatzgebiet, geben wichtigen Leistungen eigene Seiten und gleichen Adresse und Telefonnummer mit Ihrem Google-Unternehmensprofil ab. So können Suchmaschinen Ihr Angebot dem Ort zuordnen."
+      },
+      {
+        "question": "Können Sie unsere bestehende Pflegedienst-Website überarbeiten?",
+        "answer": "Ja. Wir prüfen zuerst, welche Seiten bereits gefunden werden, und behalten gute Inhalte. Geänderte Adressen leiten wir weiter, damit vorhandene Links weiter funktionieren."
+      },
+      {
+        "question": "Ist Handwarm ein echter Pflegedienst?",
+        "answer": "Nein. Handwarm ist ein Konzeptprojekt. Aufbau und Funktionen passen wir an Ihren Dienst an, Ihre eigenen Fotos ersetzen die Symbolbilder."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Weiterlesen",
+    "title": "Passende Ratgeber",
+    "items": [
+      {
+        "label": "Kunden gewinnen über die Website: Wie Leadgenerierung wirklich funktioniert",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-kunden-gewinnen-leadgenerierung"
+      },
+      {
+        "label": "Landingpage oder Website: Was brauche ich wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "Was kostet eine professionelle Website wirklich?",
+        "linkLabel": "Artikel lesen",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Nächster Schritt",
+    "title": "Ihre Pflegedienst-Website planen",
+    "description": "Nennen Sie uns Ihr Einsatzgebiet, Ihre wichtigsten Leistungen und wen Sie zuerst erreichen möchten: Familien, Pflegekräfte oder beide.",
+    "primaryButton": "Projekt anfragen",
+    "secondaryButton": "Portfolio ansehen",
+    "backToServicesLabel": "Alle Leistungen ansehen"
+  },
+  "answer": "Eine Website für einen Pflegedienst erklärt Leistungen, Einsatzgebiet und Kosten in einfacher Sprache und führt mit wenigen Angaben zum Rückruf. Eine eigene Karriereseite spricht Pflegekräfte an."
+}
