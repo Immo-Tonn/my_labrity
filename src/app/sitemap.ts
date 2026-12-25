@@ -136,7 +136,7 @@ const PAGES: {
 // changes; pages without an entry keep no lastModified rather than a fake one.
 // Blog articles use the `updatedDate` of their own JSON instead.
 const contentUpdated: Record<string, string> = {
-  '/': '2026-12-23',
+  '/': '2026-12-25',
   '/services': '2026-12-23',
   '/website-erstellen-lassen': '2026-11-22',
   '/webdesign': '2026-12-20',
@@ -152,7 +152,7 @@ const contentUpdated: Record<string, string> = {
   '/website-fuer-handwerker': '2026-12-20',
   '/website-fuer-autowerkstatt': '2026-12-12',
   '/website-fuer-malerbetrieb': '2026-12-12',
-  '/website-fuer-immobilienmakler': '2026-12-12',
+  '/website-fuer-immobilienmakler': '2026-12-25',
   '/website-fuer-unternehmensberater': '2026-12-12',
   '/website-fuer-fahrzeugaufbereitung': '2026-12-12',
   '/landingpage-erstellen-lassen': '2026-11-22',
@@ -161,7 +161,7 @@ const contentUpdated: Record<string, string> = {
   '/website-fuer-klimaanlagenbauer': '2026-12-20',
   '/website-fuer-pflegedienste': '2026-12-23',
   '/website-fuer-tattoostudios': '2026-12-23',
-  '/portfolio': '2026-12-23',
+  '/portfolio': '2026-12-25',
   '/prices': '2026-11-22',
   '/process': '2026-12-12',
   '/contact': '2026-12-12',

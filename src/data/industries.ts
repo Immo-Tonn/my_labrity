@@ -13,7 +13,14 @@ export type IndustryConfig = {
   demoBase?: string;
   // Pages with several concept projects: one entry per item of
   // `example.facts`, in the same order. Same language versions as demoLangs.
-  showcase?: ReadonlyArray<{ name: string; image: string; demoHost: string }>;
+  showcase?: ReadonlyArray<{
+    name: string;
+    image: string;
+    demoHost?: string;
+    demoHash?: string;
+    // Fixed address of a published site, used instead of demoHost.
+    demoBase?: string;
+  }>;
 };
 
 // Niche landing pages for industries. Each page targets "website for <industry>
@@ -116,6 +123,25 @@ export const INDUSTRIES = {
       height: 1077,
     },
     demoBase: 'https://immo-tonn.com',
+    demoLangs: ['de', 'en', 'ru'],
+    showcase: [
+      {
+        name: 'ERKER',
+        image: '/images/projects/erker.webp',
+        demoHost: 'immobilien-demo-rouge',
+      },
+      {
+        name: 'ERKER',
+        image: '/images/projects/erker-rechner.webp',
+        demoHost: 'immobilien-demo-rouge',
+        demoHash: '#rechner',
+      },
+      {
+        name: 'Immo Tonn',
+        image: '/images/projects/immo-tonn-hero.webp',
+        demoBase: 'https://immo-tonn.com',
+      },
+    ],
   },
   unternehmensberater: {
     path: '/website-fuer-unternehmensberater',
@@ -214,9 +240,13 @@ export function industryDemoUrl(slug: IndustrySlug, lang: Language) {
 
 export function industryShowcase(slug: IndustrySlug, lang: Language) {
   const config: IndustryConfig = INDUSTRIES[slug];
-  return config.showcase?.map(({ name, image, demoHost }) => ({
-    name,
-    image,
-    href: `https://${demoHost}.vercel.app/${demoPath(config, lang)}`,
-  }));
+  return config.showcase?.map(
+    ({ name, image, demoHost, demoHash, demoBase }) => ({
+      name,
+      image,
+      href:
+        demoBase ??
+        `https://${demoHost}.vercel.app/${demoPath(config, lang)}${demoHash ?? ''}`,
+    }),
+  );
 }

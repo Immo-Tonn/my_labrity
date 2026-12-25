@@ -642,33 +642,42 @@ Ja. Das Beispielprojekt zeigt Innenarbeiten und Böden. Bietet Ihr Betrieb Fassa
 ## Website für Immobilienmakler in Münster
 URL: https://www.labrity.com/website-fuer-immobilienmakler
 
-Eine Website für Immobilienmakler zeigt Leistungen, Objekte und Ansprechpartner klar und schafft Vertrauen, bevor das erste Gespräch stattfindet. Labrity erstellt solche Websites in Münster und deutschlandweit. Das Portfolio-Projekt Immo Tonn zeigt, wie das aussehen kann.
+Eine Website für Immobilienmakler führt Eigentümer zur Wertermittlung und Käufer zu passenden Objekten, zeigt Leistungen und Ansprechpartner und schafft Vertrauen vor dem ersten Gespräch. Labrity erstellt solche Websites für Maklerbüros und Immobilienagenturen in Münster und deutschlandweit. Zwei Beispiele aus dem Portfolio: Immo Tonn und das Konzept ERKER mit sechs Immobilienrechnern.
 
-Wer eine Immobilie kaufen, verkaufen oder bewerten lassen will, sucht einen Makler, dem er vertraut. Ihre Website zeigt Leistungen, Objekte und Ansprechpartner klar und führt auf dem Handy direkt zur Anfrage.
+Eigentümer möchten wissen, was ihre Immobilie wert ist. Käufer suchen ein passendes Objekt. Wir gestalten und entwickeln Websites für Immobilienmakler und Immobilienagenturen, die beide direkt zum richtigen Angebot und zur Anfrage führen.
 
-### Was eine Makler-Website leisten muss.
-- Vertrauen vor dem ersten Gespräch: Leistungen, Ansprechpartner und Arbeitsweise sind klar dargestellt, ohne große Versprechen.
-- Objekte ansprechend gezeigt: Gute Bilder, klare Eckdaten und eine einfache Anfrage pro Objekt.
-- Auffindbar in Münster: Region, Leistungen und Kontakt sind sauber aufgebaut, damit Suchmaschinen Ihr Büro richtig zuordnen.
+### Worauf Eigentümer bei der Maklerwahl achten
+- Vertrauen vor dem ersten Gespräch: Leistungen, Ansprechpartner und Ablauf des Verkaufs sind Schritt für Schritt erklärt, ohne große Versprechen.
+- Getrennte Wege für Verkauf und Suche: „Immobilie bewerten“ und „Besichtigung anfragen“ führen zu eigenen Formularen. So ist beim ersten Kontakt klar, worum es geht.
+- Auffindbar in Münster und Ihrer Region: Leistungen, Einsatzgebiet und Kontakt sind sauber aufgebaut, damit Suchmaschinen Ihr Büro richtig zuordnen.
 
-### Bausteine für eine Makler-Website.
-- Startseite mit Leistungen: Ein Einstieg, der Verkauf, Vermietung und Bewertung verständlich macht.
-- Objektseiten: Bilder, Eckdaten und eine einfache Anfrage je Objekt.
-- Wertermittlung und Kontakt: Ein klarer Weg für Eigentümer, die ihre Immobilie bewerten lassen möchten.
-- Über das Büro: Team, Arbeitsweise und Einsatzgebiet, ohne erfundene Zahlen oder Bewertungen.
-- Mehrsprachigkeit: Auf Wunsch in mehreren Sprachen, sauber für Suchmaschinen strukturiert.
-- Technik und Sichtbarkeit: Schnelle Seiten, lokale Grundlagen für die Suche und Platz für echte Bewertungen.
+### Was gehört auf eine Makler-Website?
+- Wertermittlung als Einstieg: Ein gut sichtbarer Weg für Eigentümer: Formular oder Rechner mit grober Preisspanne und anschließender Anfrage.
+- Immobilienangebote und Exposés: Bilder, Eckdaten, Filter und eine einfache Anfrage je Objekt.
+- Rechner für Käufer: Kaufnebenkosten, Budget und Finanzierung: ein Grund, auf Ihrer Seite zu bleiben und wiederzukommen.
+- Leistungen, Team und Region: Verkauf, Vermietung und Bewertung auf eigenen Seiten, dazu Ansprechpartner und Einsatzgebiet.
+- Landingpage für Eigentümer: Eine einzelne Seite für eine Kampagne zur Immobilienbewertung, mit nur einem Ziel: der Anfrage.
+- Mehrsprachigkeit und Technik: Auf Wunsch mehrere Sprachen, schnelle Ladezeiten und saubere Grundlagen für die lokale Suche.
 
 ### Häufige Fragen
 
 **Brauche ich als Makler eine eigene Website neben den Portalen?**
 Ja, wenn Sie direkte Anfragen und Vertrauen aufbauen möchten. Portale zeigen viele Anbieter nebeneinander, Ihre Website zeigt nur Sie, Ihre Leistungen und Ihre Arbeitsweise.
 
-**Was kostet eine Website für einen Immobilienmakler?**
-Das hängt vom Umfang ab: Anzahl der Seiten, Objektdarstellung, Sprachen und Funktionen. Eine Orientierung geben unsere Pakete und Preise. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch, ohne Verpflichtung.
+**Was kostet eine Website für Immobilienmakler?**
+Das hängt vom Umfang ab. Für eine Kampagne zur Immobilienbewertung reicht oft eine Landingpage. Objekte, Team und Leistungen auf eigenen Seiten, Rechner, Sprachen oder eine Anbindung an Ihre Maklersoftware erhöhen den Aufwand. Eine Orientierung geben unsere Pakete und Preise, ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch.
+
+**Kann ich eine Online-Wertermittlung auf meiner Website anbieten?**
+Ja. Möglich ist ein Formular, das Objektdaten abfragt, oder ein Rechner, der sofort eine grobe Preisspanne zeigt. In unserem Konzept ERKER können Sie einen solchen Rechner ausprobieren. Er dient der Orientierung, die genaue Bewertung übernehmen Sie persönlich.
+
+**Wie trenne ich Anfragen von Eigentümern und Kaufinteressenten?**
+Mit zwei klaren Wegen auf der Startseite: Eigentümer kommen zur Bewertung, Käufer zur Besichtigungsanfrage für ein bestimmtes Objekt. Jedes Formular fragt nur ab, was Sie für den nächsten Schritt brauchen.
+
+**Funktioniert das auch für eine Immobilienagentur mit mehreren Standorten?**
+Ja. Anfragen lassen sich nach Ort oder Anliegen aufteilen, und jeder Standort kann eine eigene Seite mit Team und Region bekommen. Wer welche Anfragen erhält, legen wir zu Beginn gemeinsam fest.
 
 **Kann die Website Objekte aus meiner Maklersoftware anzeigen?**
-Das hängt von Ihrer Software und deren Schnittstellen ab. Wir besprechen im Gespräch, ob Objekte automatisch übernommen oder gepflegt werden und was für Ihr Büro sinnvoll ist.
+Das hängt von Ihrer Software und deren Schnittstellen ab, zum Beispiel bei onOffice, FLOWFACT oder Propstack. Wir klären vor dem Angebot, ob Objekte automatisch übernommen oder von Hand gepflegt werden und was für Ihr Büro sinnvoll ist.
 
 **Wird die Website bei Google in Münster gefunden?**
 Das Ziel ist, dass Kunden Sie bei Suchen wie „Makler Münster“ finden. Dafür sorgen klare Leistungsseiten, genannte Einsatzorte, saubere Technik, ein Google-Unternehmensprofil und echte Bewertungen. Eine Platzierung kann niemand garantieren.

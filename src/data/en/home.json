@@ -199,7 +199,8 @@
       "Handwarm": "Home care",
       "FORM INK": "Tattoo studio",
       "MASSE": "Tattoo studio",
-      "BLEIBT": "Tattoo studio"
+      "BLEIBT": "Tattoo studio",
+      "ERKER Immobilien": "Real Estate"
     },
     "blackSection": {
       "kicker": "In Development",
@@ -482,6 +483,16 @@
         "kind": "concept",
         "detailLabel": "Websites for tattoo studios",
         "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "ERKER Immobilien",
+        "description": "Concept for an estate agency: owners get a rough price range, buyers work out purchase costs and financing and filter properties, in three languages.",
+        "imageVariant": "second",
+        "image": "/images/projects/erker.webp",
+        "href": "https://immobilien-demo-rouge.vercel.app/en",
+        "kind": "concept",
+        "detailLabel": "Websites for estate agents",
+        "detailHref": "/website-fuer-immobilienmakler"
       }
     ],
     "h1": "Portfolio: Web Design Examples and Reference Projects"
