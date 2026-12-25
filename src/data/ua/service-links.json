@@ -127,6 +127,18 @@
       "description": "Прохолодна спальня чи холодильна камера для ресторану?",
       "href": "/website-fuer-klimaanlagenbauer",
       "linkLabel": "Детальніше"
+    },
+    {
+      "title": "Сайт для служби догляду",
+      "description": "Зрозумілі послуги, заявка на дзвінок і сторінка вакансій",
+      "href": "/website-fuer-pflegedienste",
+      "linkLabel": "Детальніше"
+    },
+    {
+      "title": "Сайт для тату-студії",
+      "description": "Три дизайни з портфоліо майстрів і заявкою на сеанс",
+      "href": "/website-fuer-tattoostudios",
+      "linkLabel": "Детальніше"
     }
   ],
   "description": "Ми працюємо з компаніями по всій землі Північний Рейн-Вестфалія та за її межами.",

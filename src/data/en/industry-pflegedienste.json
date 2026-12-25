@@ -1,0 +1,188 @@
+{
+  "breadcrumbParentLabel": "Services",
+  "meta": {
+    "title": "Websites for Home Care Services in Münster | Labrity",
+    "description": "Web design for home care services in Germany: clear services, readable pages, callback requests and a careers page. See our Handwarm concept."
+  },
+  "hero": {
+    "kicker": "Website for home care services in Münster",
+    "title": "Families find help, carers find an employer",
+    "description": "Are you starting a home care service or replacing an outdated website? We design and build websites for care providers in Münster, the surrounding region and across Germany."
+  },
+  "imageAlt": "Homepage of the Handwarm concept: a carer holding the hand of a laughing older woman",
+  "needs": {
+    "kicker": "What matters",
+    "title": "What does a home care website need to do?",
+    "description": "Many families start looking when time is short, for example after a hospital stay. They want to know whether you cover their area, what you can take on and whom to call.",
+    "items": [
+      {
+        "title": "Services in plain language",
+        "description": "Describe personal care, nursing care and companionship so that families understand them without prior knowledge"
+      },
+      {
+        "title": "Readable for everyone",
+        "description": "Large type, strong contrast and keyboard access on phones and computers"
+      },
+      {
+        "title": "Two clear routes",
+        "description": "Families reach the callback form, carers reach the careers page"
+      }
+    ]
+  },
+  "example": {
+    "kicker": "Concept project",
+    "title": "Handwarm",
+    "description": "Handwarm is our website concept for a home care service. It shows how relatives can find the right support step by step.",
+    "facts": [
+      {
+        "title": "Help finder",
+        "description": "Visitors tap what has become difficult and see which support fits"
+      },
+      {
+        "title": "Cost calculator",
+        "description": "A calculator shows what German care insurance covers at each care level"
+      },
+      {
+        "title": "Larger text",
+        "description": "One button increases the text size on every page"
+      }
+    ],
+    "button": "View Handwarm",
+    "note": "A demonstration concept, not a client commission. The people shown are AI-generated images."
+  },
+  "offer": {
+    "kicker": "What we build",
+    "title": "Building blocks for your care website",
+    "description": "Choose what you need for launch. Further pages can follow later.",
+    "items": [
+      {
+        "title": "Service pages",
+        "description": "Separate pages for personal care, nursing care, respite care or companionship, based on what you offer"
+      },
+      {
+        "title": "Coverage area",
+        "description": "The towns and districts your team really visits, such as Gievenbeck, Hiltrup or Telgte"
+      },
+      {
+        "title": "Care levels and costs",
+        "description": "Clear explanations, with a calculator if you wish. We check the amounts with you before launch"
+      },
+      {
+        "title": "Callback",
+        "description": "A short form for name, phone number and preferred time, without asking for health data"
+      },
+      {
+        "title": "Careers page",
+        "description": "Working hours, routes and team, with an application in a few steps"
+      },
+      {
+        "title": "Local search",
+        "description": "Page titles, copy and structured data that match your Google Business Profile"
+      }
+    ]
+  },
+  "disclaimerStatement": {
+    "kicker": "To be clear",
+    "title": "Real people build trust",
+    "description": "Photos of your team and named contacts say more than any advertising promise. We only show reviews and awards that really exist. Nobody can seriously guarantee a specific position on Google."
+  },
+  "disambiguation": {
+    "kicker": "Looking for something else?",
+    "title": "Other options",
+    "items": [
+      {
+        "label": "Do you run a medical practice?",
+        "linkLabel": "Website for a medical practice",
+        "href": "/website-fuer-arztpraxis"
+      },
+      {
+        "label": "Web design in Münster",
+        "linkLabel": "Explore web design",
+        "href": "/webdesign"
+      },
+      {
+        "label": "Do you need a general company website?",
+        "linkLabel": "More on Website creation",
+        "href": "/website-erstellen-lassen"
+      },
+      {
+        "label": "Interested in prices and packages?",
+        "linkLabel": "View prices & packages",
+        "href": "/prices"
+      },
+      {
+        "label": "Would you like to see more of our work?",
+        "linkLabel": "View portfolio",
+        "href": "/portfolio"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Questions about home care websites",
+    "items": [
+      {
+        "question": "How much does a website for a home care service cost?",
+        "answer": "It depends on the number of pages, languages and features. A single page with services, coverage area and callback is a smaller project than a site with a careers section and cost calculator. Our packages are on the pricing page, and you receive a quote after the first call."
+      },
+      {
+        "question": "Who builds websites for care services in Münster?",
+        "answer": "Labrity is a web studio in Münster. We handle concept, web design, development and the technical basis for Google. We work online with care services outside the region."
+      },
+      {
+        "question": "I am starting a care service. When do I need a website?",
+        "answer": "Ideally before you approach your first families and carers. A compact page with services, coverage area and contact details is often enough at first. We can extend it as you grow."
+      },
+      {
+        "question": "Can the website help us recruit carers?",
+        "answer": "Yes. A careers page answers questions about shifts, routes, induction and the team. People can get in touch through a short form without uploading every document at once. We cannot promise a number of applications."
+      },
+      {
+        "question": "Does a care service website have to be accessible?",
+        "answer": "Readable text, strong contrast and keyboard access help many of your visitors, whether or not the law requires it. Please seek legal advice on whether the German accessibility act (BFSG) applies to you."
+      },
+      {
+        "question": "How will families find us on Google?",
+        "answer": "We name your real coverage area, give important services their own pages and match your address and phone number with your Google Business Profile. This helps search engines connect your services with the location."
+      },
+      {
+        "question": "Can you redesign our existing website?",
+        "answer": "Yes. We first check which pages people already find and keep good content. We redirect changed addresses so that existing links keep working."
+      },
+      {
+        "question": "Is Handwarm a real care service?",
+        "answer": "No. Handwarm is a concept project. We adapt its structure and features to your service, and your own photos replace the sample images."
+      }
+    ]
+  },
+  "relatedArticles": {
+    "kicker": "Further reading",
+    "title": "Further reading",
+    "items": [
+      {
+        "label": "Winning customers through your website: how lead generation really works",
+        "linkLabel": "Read article",
+        "href": "/blog/website-kunden-gewinnen-leadgenerierung"
+      },
+      {
+        "label": "Landing page or website: what do you actually need?",
+        "linkLabel": "Read article",
+        "href": "/blog/landingpage-oder-website"
+      },
+      {
+        "label": "What does a professional website really cost?",
+        "linkLabel": "Read article",
+        "href": "/blog/website-erstellen-lassen-kosten"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Next step",
+    "title": "Plan your care service website",
+    "description": "Tell us your coverage area, your main services and whom you want to reach first: families, carers or both.",
+    "primaryButton": "Request a project",
+    "secondaryButton": "View portfolio",
+    "backToServicesLabel": "View all services"
+  },
+  "answer": "A home care website explains services, coverage area and costs in plain language and makes it easy to request a callback. A separate careers page speaks to nurses and carers."
+}

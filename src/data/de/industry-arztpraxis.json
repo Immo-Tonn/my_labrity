@@ -114,6 +114,11 @@
         "label": "Wie lassen sich die Inhalte auf der Startseite anordnen?",
         "linkLabel": "Webdesign in Münster",
         "href": "/webdesign"
+      },
+      {
+        "label": "Sie betreiben einen ambulanten Pflegedienst?",
+        "linkLabel": "Website für Pflegedienste",
+        "href": "/website-fuer-pflegedienste"
       }
     ]
   },
