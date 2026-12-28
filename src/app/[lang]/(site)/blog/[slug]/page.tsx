@@ -20,11 +20,10 @@ export async function generateStaticParams() {
   return LOCALES.flatMap(lang => BLOG_SLUGS.map(slug => ({ lang, slug })));
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
   if (!(BLOG_SLUGS as readonly string[]).includes(params.slug)) notFound();
 
@@ -56,11 +55,10 @@ export async function generateMetadata({
   };
 }
 
-export default async function BlogArticlePage({
-  params,
-}: {
-  params: PageParams;
+export default async function BlogArticlePage(props: {
+  params: Promise<PageParams>;
 }) {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
   if (!(BLOG_SLUGS as readonly string[]).includes(params.slug)) notFound();
 

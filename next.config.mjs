@@ -2,7 +2,6 @@
 
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: false,
   poweredByHeader: false,
 
   images: {

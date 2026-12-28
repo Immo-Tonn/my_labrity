@@ -11,7 +11,7 @@ const TABBABLE_ELEMS =
   'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), area[href], form, audio[controls], video[controls], [tabindex="0"]';
 
 const useFocusTrap = <T extends HTMLElement>(
-  ref: RefObject<T>,
+  ref: RefObject<T | null>,
   isActive: boolean,
   options: Options = {},
 ) => {

@@ -12,11 +12,10 @@ const PATH = '/';
 
 type PageParams = { lang: string };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const canonical = withLocale(PATH, params.lang);
@@ -41,7 +40,8 @@ export async function generateMetadata({
   };
 }
 
-export default async function Home({ params }: { params: PageParams }) {
+export default async function Home(props: { params: Promise<PageParams> }) {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const homeData = await getData('home', params.lang);

@@ -4,14 +4,14 @@ import { generateIndustryMetadata, IndustryPage } from '@/utils/industryPage';
 
 type PageParams = { lang: string };
 
-export function generateMetadata({
-  params,
-}: {
-  params: PageParams;
+export async function generateMetadata(props: {
+  params: Promise<PageParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   return generateIndustryMetadata('billardclub', params);
 }
 
-export default function Page({ params }: { params: PageParams }) {
+export default async function Page(props: { params: Promise<PageParams> }) {
+  const params = await props.params;
   return <IndustryPage slug="billardclub" params={params} />;
 }

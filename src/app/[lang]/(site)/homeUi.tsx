@@ -1,4 +1,4 @@
-import type { ComponentProps, ReactNode } from 'react';
+import type { ComponentProps, JSX, ReactNode } from 'react';
 
 import { LocalizedLink } from '@/components/ui/LocalizedLink';
 

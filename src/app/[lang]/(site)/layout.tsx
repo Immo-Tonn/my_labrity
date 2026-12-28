@@ -128,11 +128,10 @@ export async function generateStaticParams() {
 
 type LayoutParams = { lang: string };
 
-export async function generateMetadata({
-  params,
-}: {
-  params: LayoutParams;
+export async function generateMetadata(props: {
+  params: Promise<LayoutParams>;
 }): Promise<Metadata> {
+  const params = await props.params;
   if (!isLanguage(params.lang)) notFound();
 
   const meta = await getData('meta', params.lang);
@@ -161,13 +160,15 @@ export async function generateMetadata({
   };
 }
 
-export default async function RootLayout({
-  children,
-  params,
-}: Readonly<{
-  children: React.ReactNode;
-  params: LayoutParams;
-}>) {
+export default async function RootLayout(
+  props: Readonly<{
+    children: React.ReactNode;
+    params: Promise<LayoutParams>;
+  }>,
+) {
+  const { children } = props;
+  const params = await props.params;
+
   if (!isLanguage(params.lang)) notFound();
 
   const lang: Language = params.lang;
