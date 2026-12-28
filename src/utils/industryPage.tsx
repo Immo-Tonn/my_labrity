@@ -7,6 +7,7 @@ import IndustryPageClient, {
 import {
   INDUSTRIES,
   industryDemoUrl,
+  industryShowcase,
   type IndustrySlug,
 } from '@/data/industries';
 import { getData } from '@/utils/getData';
@@ -106,6 +107,7 @@ export async function IndustryPage({
         initialData={initialData}
         demoUrl={industryDemoUrl(slug, params.lang)}
         image={image}
+        showcase={industryShowcase(slug, params.lang)}
       />
     </>
   );

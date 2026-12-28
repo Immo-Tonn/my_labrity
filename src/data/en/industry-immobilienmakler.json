@@ -2,93 +2,93 @@
   "breadcrumbParentLabel": "Services",
   "meta": {
     "title": "Web Design for Estate Agents in Münster | Labrity",
-    "description": "Web design for estate agents in Münster: a website with property presentation, services and contact. Example: Immo Tonn."
+    "description": "Websites for estate agents and property agencies in Münster: valuation, calculators, listings and contact. With the ERKER live demo and the Immo Tonn example."
   },
   "hero": {
     "kicker": "Website for estate agents in Münster",
-    "title": "Credible and clear: properties, services and contact at a glance.",
-    "description": "Anyone who wants to buy, sell or value a property looks for an agent they trust. Your website shows services, properties and contacts clearly and leads straight to an enquiry on mobile."
+    "title": "More enquiries from owners, clear routes for buyers",
+    "description": "Owners want to know what their property is worth. Buyers are looking for the right home. We design and build websites for estate agents and property agencies that take both straight to the right offer and the enquiry."
   },
   "imageAlt": "Immo Tonn from the Labrity portfolio: a property website with a clear structure and professional property presentation",
   "needs": {
     "kicker": "What matters",
-    "title": "What an estate agent's website has to do.",
-    "description": "Clients compare agents before the first call. The page decides whether they entrust their property to you.",
+    "title": "What owners look for when choosing an agent",
+    "description": "Anyone selling a house compares agents before the first call. Your website answers the key questions before they are asked.",
     "items": [
       {
         "title": "Trust before the first conversation",
-        "description": "Services, contacts and way of working are presented clearly, without big promises."
+        "description": "Services, contacts and the sales process are explained step by step, without big promises."
       },
       {
-        "title": "Properties shown attractively",
-        "description": "Good images, clear key facts and a simple enquiry for each property."
+        "title": "Separate routes for selling and searching",
+        "description": "“Value my property” and “Request a viewing” lead to their own forms, so the purpose is clear from the first contact."
       },
       {
-        "title": "Findable in Münster",
-        "description": "Region, services and contact are structured cleanly, so search engines match your office correctly."
+        "title": "Findable in Münster and your region",
+        "description": "Services, service area and contact are structured cleanly, so search engines match your office correctly."
       }
     ]
   },
   "example": {
-    "kicker": "Portfolio project",
-    "title": "Immo Tonn: a property website from our portfolio.",
-    "description": "Immo Tonn is a project from our portfolio: a multi-page website with a clear structure, a high-quality look and a clear property presentation.",
+    "kicker": "From the portfolio",
+    "title": "ERKER and Immo Tonn",
+    "description": "ERKER is our concept for a fictional estate agency and shows what an agent’s website can do. Immo Tonn is a published website from our portfolio.",
     "facts": [
       {
-        "title": "Clear structure",
-        "description": "Properties, services and contact are easy to find in a tidy structure."
+        "title": "Home page with two clear starting points",
+        "description": "ERKER puts property valuation and property search right at the top. Listings can be filtered by purchase or rent and saved to a list."
       },
       {
-        "title": "High-quality presence",
-        "description": "A calm, professional look that builds trust."
+        "title": "Six property calculators",
+        "description": "Property value, sale proceeds, purchase costs, budget, financing and rental yield. The result appears immediately, then a button leads to a detailed valuation."
       },
       {
-        "title": "Multi-page and mobile",
-        "description": "Several pages with their own structure, easy to read on mobile and desktop."
+        "title": "Multi-page with a clear structure",
+        "description": "Immo Tonn arranges properties, services and contact in a tidy structure that reads well on mobile and desktop."
       }
     ],
     "button": "View Immo Tonn",
-    "note": "Project from the Labrity portfolio."
+    "note": "ERKER is a concept project with made-up details, not client work."
   },
   "offer": {
     "kicker": "What we build",
-    "title": "Building blocks for an estate agent's website.",
+    "title": "What belongs on an estate agent’s website?",
     "description": "Which building blocks you need depends on your office. This is a selection, not a fixed package.",
     "items": [
       {
-        "title": "Home page with services",
-        "description": "An opening that makes sales, lettings and valuations clear."
+        "title": "Valuation as a starting point",
+        "description": "A clearly visible route for owners: a form or a calculator with a rough price range, followed by an enquiry."
       },
       {
-        "title": "Property pages",
-        "description": "Images, key facts and a simple enquiry for each property."
+        "title": "Property listings",
+        "description": "Images, key facts, filters and a simple enquiry for each property."
       },
       {
-        "title": "Valuation and contact",
-        "description": "A clear route for owners who want their property valued."
+        "title": "Calculators for buyers",
+        "description": "Purchase costs, budget and financing: a reason to stay on your site and come back."
       },
       {
-        "title": "About the office",
-        "description": "Team, way of working and service area, without invented figures or reviews."
+        "title": "Services, team and region",
+        "description": "Sales, lettings and valuations on their own pages, plus contacts and service area."
       },
       {
-        "title": "Multiple languages",
-        "description": "In several languages if you wish, cleanly structured for search engines."
+        "title": "Landing page for owners",
+        "description": "A single page for a property valuation campaign with just one goal: the enquiry."
       },
       {
-        "title": "Technology and visibility",
-        "description": "Fast pages, local foundations for search and room for genuine reviews."
+        "title": "Languages and technology",
+        "description": "Several languages if you wish, fast loading and clean foundations for local search."
       }
     ]
   },
   "disclaimerStatement": {
     "kicker": "To be honest",
-    "title": "Your own website alongside the portals.",
-    "description": "Property portals bring reach, your own website brings trust and direct enquiries. Have mandatory details and listing content checked legally. And: nobody can seriously guarantee Google rankings."
+    "title": "Your own website alongside the portals",
+    "description": "Property portals bring reach, your own website brings trust and direct enquiries. An online calculator gives a rough guide and does not replace a valuation. Have mandatory details and listing content checked legally. And: nobody can seriously guarantee Google rankings."
   },
   "disambiguation": {
     "kicker": "Looking for something else?",
-    "title": "Maybe one of these pages fits better.",
+    "title": "Maybe one of these pages fits better",
     "items": [
       {
         "label": "Are you a consultant or financial adviser?",
@@ -114,7 +114,7 @@
   },
   "faq": {
     "kicker": "Common questions",
-    "title": "What you'd want to know beforehand.",
+    "title": "What you’d want to know beforehand",
     "items": [
       {
         "question": "Do I need my own website as an estate agent alongside the portals?",
@@ -122,11 +122,23 @@
       },
       {
         "question": "How much does a website for an estate agent cost?",
-        "answer": "It depends on the scope: number of pages, property presentation, languages and features. Our packages and prices give you a guide. You receive a concrete quote after a short conversation, with no obligation."
+        "answer": "It depends on the scope. A landing page is often enough for a valuation campaign. Separate pages for properties, team and services, calculators, languages or a connection to your agency software take more work. Our packages and prices give you a guide, and you receive a concrete quote after a short conversation."
+      },
+      {
+        "question": "Can I offer an online property valuation on my website?",
+        "answer": "Yes. It can be a form that collects the property details or a calculator that shows a rough price range straight away. You can try such a calculator in our ERKER concept. It is a guide only, and you provide the detailed valuation in person."
+      },
+      {
+        "question": "How do I separate enquiries from owners and buyers?",
+        "answer": "With two clear routes on the home page: owners go to the valuation, buyers to a viewing request for a specific property. Each form only asks for what you need for the next step."
+      },
+      {
+        "question": "Does this also work for an agency with several offices?",
+        "answer": "Yes. Enquiries can be split by location or topic, and each office can have its own page with team and region. We agree at the start who receives which enquiries."
       },
       {
         "question": "Can the website show properties from my agency software?",
-        "answer": "That depends on your software and its interfaces. In a conversation we discuss whether properties are imported automatically or maintained by hand and what suits your office."
+        "answer": "That depends on your software and its interfaces, for example with onOffice, FLOWFACT or Propstack. Before the quote we clarify whether properties are imported automatically or maintained by hand and what suits your office."
       },
       {
         "question": "Will the website be found on Google in Münster?",
@@ -144,7 +156,7 @@
   },
   "relatedArticles": {
     "kicker": "Further reading",
-    "title": "More on this in our blog.",
+    "title": "More on this in our blog",
     "items": [
       {
         "label": "Landing page or website: what do you actually need?",
@@ -160,11 +172,11 @@
   },
   "cta": {
     "kicker": "Next step",
-    "title": "Your business deserves a strong presence.",
-    "description": "Tell us briefly about your business and your plans. We will get back to you with an honest assessment.",
+    "title": "Which enquiries would you like to receive?",
+    "description": "Sales instructions, valuations or viewings? Tell us briefly about your office. We will get back to you with an honest assessment.",
     "primaryButton": "Request a project",
     "secondaryButton": "View portfolio",
     "backToServicesLabel": "View all services"
   },
-  "answer": "A website for estate agents shows services, properties and contacts clearly and builds trust before the first conversation takes place. Labrity builds such websites in Münster and across Germany. The Immo Tonn portfolio project shows what this can look like."
+  "answer": "A website for estate agents leads owners to a valuation and buyers to suitable properties, shows services and contacts, and builds trust before the first conversation. Labrity builds such websites for estate agents and property agencies in Münster and across Germany. Two examples from the portfolio: Immo Tonn and the ERKER concept with six property calculators."
 }

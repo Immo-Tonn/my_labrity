@@ -127,6 +127,18 @@
       "description": "Охлаждение спальни или холодильная камера для ресторана?",
       "href": "/website-fuer-klimaanlagenbauer",
       "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для службы ухода",
+      "description": "Понятные услуги, заявка на звонок и страница вакансий",
+      "href": "/website-fuer-pflegedienste",
+      "linkLabel": "Подробнее"
+    },
+    {
+      "title": "Сайт для тату-студии",
+      "description": "Три дизайна с портфолио мастеров и заявкой на сеанс",
+      "href": "/website-fuer-tattoostudios",
+      "linkLabel": "Подробнее"
     }
   ],
   "description": "Мы работаем с компаниями по всей земле Северный Рейн-Вестфалия и за её пределами.",

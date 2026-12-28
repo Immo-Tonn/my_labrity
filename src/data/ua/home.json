@@ -195,7 +195,12 @@
       "Малярні роботи та підлога": "Малярні роботи та підлога",
       "NÉBULE": "Парфумерія",
       "Sone": "Сонячна енергетика",
-      "Frostwerk": "Кондиціонування та холодопостачання"
+      "Frostwerk": "Кондиціонування та холодопостачання",
+      "Handwarm": "Догляд удома",
+      "FORM INK": "Тату-студія",
+      "MASSE": "Тату-студія",
+      "BLEIBT": "Тату-студія",
+      "ERKER Immobilien": "Нерухомість"
     },
     "blackSection": {
       "kicker": "У розробці",
@@ -438,6 +443,56 @@
         "kind": "concept",
         "detailLabel": "Сайт для монтажників кондиціонерів",
         "detailHref": "/website-fuer-klimaanlagenbauer"
+      },
+      {
+        "title": "Handwarm",
+        "description": "Концепт сайту амбулаторної служби догляду: добір допомоги, калькулятор витрат за Pflegegrad, збільшення шрифту та сторінка вакансій. Три мови.",
+        "imageVariant": "second",
+        "image": "/images/projects/handwarm.webp",
+        "href": "https://handwarm.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для служби догляду",
+        "detailHref": "/website-fuer-pflegedienste"
+      },
+      {
+        "title": "FORM INK",
+        "description": "Концепт для тату-студії з кількома майстрами: фільтр робіт за стилем, три профілі та заявка на сеанс.",
+        "imageVariant": "first",
+        "image": "/images/projects/form-ink.webp",
+        "href": "https://form-ink.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для тату-студії",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "MASSE",
+        "description": "Концепт для великих татуювань: чорно-білий портрет на весь екран, рукави, роботи на спину й перекриття, шлях до консультації.",
+        "imageVariant": "second",
+        "image": "/images/projects/masse.webp",
+        "href": "https://masse-film.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для тату-студії",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "BLEIBT",
+        "description": "Концепт студії тонких ліній у журнальному стилі: спокійні сторінки з фото й невеликий тату-словник.",
+        "imageVariant": "first",
+        "image": "/images/projects/bleibt.webp",
+        "href": "https://bleibt-magazin.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайт для тату-студії",
+        "detailHref": "/website-fuer-tattoostudios"
+      },
+      {
+        "title": "ERKER Immobilien",
+        "description": "Концепт для агентства нерухомості: власник дізнається приблизний діапазон ціни, покупець рахує витрати й фінансування та фільтрує об’єкти. Три мови.",
+        "imageVariant": "second",
+        "image": "/images/projects/erker.webp",
+        "href": "https://immobilien-demo-rouge.vercel.app/de",
+        "kind": "concept",
+        "detailLabel": "Сайти для рієлторів",
+        "detailHref": "/website-fuer-immobilienmakler"
       }
     ],
     "h1": "Портфоліо: приклади вебдизайну та проєкти"

@@ -109,6 +109,11 @@
         "label": "Sie möchten weitere Arbeiten sehen?",
         "linkLabel": "Portfolio ansehen",
         "href": "/portfolio"
+      },
+      {
+        "label": "Sie führen ein Tattoostudio?",
+        "linkLabel": "Website für Tattoostudios",
+        "href": "/website-fuer-tattoostudios"
       }
     ]
   },

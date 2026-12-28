@@ -109,6 +109,11 @@
         "label": "Хотите посмотреть другие работы?",
         "linkLabel": "Смотреть портфолио",
         "href": "/portfolio"
+      },
+      {
+        "label": "У вас тату-студия?",
+        "linkLabel": "Сайт для тату-студии",
+        "href": "/website-fuer-tattoostudios"
       }
     ]
   },
